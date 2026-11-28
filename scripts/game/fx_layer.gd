@@ -19,11 +19,16 @@ const MUZZLE_ANCHOR_DEFAULT := Vector2(29, 69)
 const MUZZLE_SCALE := 0.3
 const MUZZLE_LIFE := 0.07
 var low_quality := false
+var glow: GlowLayer
+var casings: Array = []       # гильзы: {pos, vel, t, ang, spin}
 var game
 
 
 func _ready() -> void:
 	z_index = 40
+	glow = GlowLayer.new()
+	add_child(glow)
+	glow.top_level = false
 
 
 func configure(g) -> void:
@@ -112,11 +117,55 @@ func step(dt: float) -> void:
 	for m in muzzles:
 		m.t += dt
 	muzzles = muzzles.filter(func(m): return m.t < MUZZLE_LIFE)
+	for c in casings:
+		c.t += dt
+		c.vel *= maxf(1.0 - 5.0 * dt, 0.0)
+		c.pos += c.vel * dt
+		c.ang += c.spin * dt * maxf(1.0 - c.t * 1.6, 0.0)
+	casings = casings.filter(func(c): return c.t < 2.2)
+	_update_glow()
 	queue_redraw()
+
+
+## Гильза: вылетает вбок от дула, тормозит и лежит ~2 с, затем исчезает.
+func casing(pos: Vector2, aim: Vector2) -> void:
+	if low_quality or casings.size() >= 36:
+		return
+	var side := Vector2(-aim.y, aim.x) * (1.0 if randf() < 0.85 else -1.0)
+	casings.append({"pos": pos + Vector2(0, -ProjectileManager.HEIGHT + 6.0), "vel": side * randf_range(70.0, 130.0) + aim * randf_range(-30.0, 10.0), "t": 0.0, "ang": randf() * TAU, "spin": randf_range(-18.0, 18.0)})
+
+
+func _update_glow() -> void:
+	if glow == null:
+		return
+	if low_quality:
+		glow.set_items([])
+		return
+	var list: Array = []
+	for m in muzzles:
+		var k: float = 1.0 - m.t / MUZZLE_LIFE
+		list.append({"pos": m.pos, "r": 70.0, "col": Color(1.0, 0.65, 0.3, 0.55 * k)})
+	for a in anims:
+		if a.id == "fx.explosion":
+			var f: float = clampf(float(a.t) * float(a.fps) / maxf(float(a.frames), 1.0), 0.0, 1.0)
+			var s: float = a.scale
+			list.append({"pos": a.pos, "r": 150.0 * s, "col": Color(1.0, 0.55, 0.2, 0.6 * (1.0 - f))})
+		elif a.id == "fx.hit_spark":
+			list.append({"pos": a.pos, "r": 34.0, "col": Color(1.0, 0.7, 0.35, 0.35)})
+	for fl in flashes:
+		var k2: float = 1.0 - fl.t / 0.12
+		list.append({"pos": fl.pos, "r": float(fl.r) * 3.0, "col": Color(fl.color.r, fl.color.g, fl.color.b, 0.35 * k2)})
+	glow.set_items(list)
 
 
 func _draw() -> void:
 	_draw_ambient()
+	for c in casings:
+		var a2: float = clampf((2.2 - c.t) / 0.6, 0.0, 1.0)
+		draw_set_transform(c.pos, c.ang, Vector2.ONE)
+		draw_rect(Rect2(-2.5, -1.2, 5.0, 2.4), Color(0.85, 0.65, 0.25, a2))
+		draw_rect(Rect2(1.0, -1.2, 1.5, 2.4), Color(1.0, 0.85, 0.45, a2))
+		draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 	for a in anims:
 		var fr := AssetRegistry.strip_frame(a.id, int(a.t * a.fps))
 		var fp: Vector2 = fr.frame_px

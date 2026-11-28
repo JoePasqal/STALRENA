@@ -9,6 +9,7 @@ var _tex: Texture2D
 var _marks: Array = []
 var _decals: Array = []
 var _water_nodes: Array = []
+var _blotches: Array = []
 
 
 func setup(m: ArenaModel, location_id: String, p_tint: Color, seed_v: int) -> void:
@@ -36,6 +37,10 @@ func setup(m: ArenaModel, location_id: String, p_tint: Color, seed_v: int) -> vo
 			"pumping": col = [Color(0.05, 0.05, 0.07, 0.25), Color(0.4, 0.3, 0.2, 0.14), Color(0.02, 0.02, 0.03, 0.22), Color(0.55, 0.55, 0.55, 0.12)][kind]
 			"flooded": col = [Color(0.12, 0.16, 0.08, 0.28), Color(0.2, 0.25, 0.12, 0.2), Color(0.05, 0.08, 0.05, 0.25), Color(0.3, 0.32, 0.2, 0.14)][kind]
 		_decals.append({"p": p, "rx": rng.randf_range(14, 60), "ry": rng.randf_range(8, 34), "a": rng.randf() * PI, "col": col, "crack": kind == 3 and rng.randf() < 0.6, "seed": rng.randi()})
+	_blotches.clear()
+	for i in int(16 * area_k):
+		var warm := rng.randf() < 0.5
+		_blotches.append([Vector2(rng.randf_range(0, m.size.x), rng.randf_range(0, m.size.y)), rng.randf_range(160.0, 340.0), Color(0.0, 0.0, 0.0, 0.07) if warm else Color(1.0, 0.95, 0.8, 0.035)])
 	for c in _water_nodes:
 		c.queue_free()
 	_water_nodes.clear()
@@ -67,6 +72,13 @@ func _draw() -> void:
 			draw_texture_rect_region(_tex, Rect2(x, y, w, h), Rect2(0, 0, w, h), tint)
 			x += ts.x
 		y += ts.y
+	# крупные мягкие пятна света/тени: ломают повтор плитки пола на большой арене
+	for bl in _blotches:
+		for ring in 4:
+			var rr: float = float(bl[1]) * (1.0 - ring * 0.2)
+			var bc: Color = bl[2]
+			bc.a *= 0.5
+			draw_circle(bl[0], rr, bc)
 	# мелкие пятна/трещины — только для разнообразия, без собственного света
 	for m in _marks:
 		var p: Vector2 = m[0]

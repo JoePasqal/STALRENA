@@ -13,6 +13,7 @@ var player: Player
 var projectiles: ProjectileManager
 var hazards: HazardLayer
 var fx: FxLayer
+var blood: BloodLayer
 var coord := CombatCoordinator.new()
 var modifier := ModifierController.new()
 var entities: Node2D
@@ -95,9 +96,11 @@ func _build_world() -> void:
 	player = Player.new()
 	cam = Camera2D.new()
 	arena_view = ArenaView.new()
+	blood = BloodLayer.new()
 	grade = CanvasModulate.new()
 	add_child(grade)
 	add_child(arena_view)
+	add_child(blood)
 	add_child(hazards)
 	add_child(entities)
 	entities.add_child(player)
@@ -255,6 +258,8 @@ func _corpses_tick(dt: float) -> void:
 
 
 func _clear_arena_nodes() -> void:
+	if blood != null:
+		blood.clear()
 	for c in corpses:
 		if is_instance_valid(c):
 			c.queue_free()
@@ -693,6 +698,7 @@ func on_player_hurt(amount: float, source: String) -> void:
 func on_enemy_died(e: Enemy) -> void:
 	enemies.erase(e)
 	_spawn_corpse(e)
+	blood.splat(e.position, e.radius, e.id, e.is_boss)
 	_kill_count_wave += 1
 	run.stats["kills"] = int(run.stats.get("kills", 0)) + 1
 	fx.flash(e.position, Color(1.0, 0.7, 0.4), e.radius + 6.0)

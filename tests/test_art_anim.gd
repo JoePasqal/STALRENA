@@ -110,7 +110,7 @@ func _ready() -> void:
 		life += 1.0 / 60.0
 		if game.corpses.is_empty():
 			break
-	check(life > 6.0 and life < 9.5, "труп лежит ~7 с и исчезает", str(life))
+	check(life > 12.0 and life < 16.0, "труп лежит ~14 с и исчезает", str(life))
 	# лимит трупов
 	for i in 40:
 		var z := spawn("drifter", game.arena.start + Vector2(200 + i * 5, 200))

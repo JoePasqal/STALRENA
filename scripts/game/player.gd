@@ -300,6 +300,7 @@ func _fire() -> void:
 		game.fx.muzzle(mz, aim_dir.angle(), aim_dir.x < 0.0)
 	else:
 		game.fx.flash(mz + Vector2(0, -ProjectileManager.HEIGHT), Color(1.0, 0.9, 0.6), 12.0)
+	game.fx.casing(position + _hand_offset() + Vector2(0, ProjectileManager.HEIGHT), aim_dir)
 	Sfx.play("shot_" + str(weapon_def.id))
 
 

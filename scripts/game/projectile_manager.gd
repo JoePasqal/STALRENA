@@ -224,10 +224,14 @@ func _draw() -> void:
 	for p in _active:
 		var c: Vector2 = p.pos + off
 		if p.friendly:
-			var tail: Vector2 = c - p.vel.normalized() * (14.0 if p.kind != "pellet" else 7.0)
+			var dir_n: Vector2 = p.vel.normalized()
+			var tail: Vector2 = c - dir_n * (14.0 if p.kind != "pellet" else 7.0)
 			var col := Color(0.8, 0.95, 1.0, 0.95)
 			if p.crit:
 				col = Color(1.0, 0.95, 0.55, 1.0)
+			if p.kind != "pellet":
+				var tail2: Vector2 = c - dir_n * 34.0       # длинный бледный хвост-трассер
+				draw_line(tail2, tail, Color(col.r, col.g, col.b, 0.18), 2.0)
 			draw_line(tail, c, col, 3.0 if p.kind != "pellet" else 2.0)
 			draw_circle(c, 2.0, Color(1, 1, 1))
 		else:

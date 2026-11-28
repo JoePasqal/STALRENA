@@ -4,8 +4,8 @@ extends Node2D
 ## Лежит CORPSE_LIFE секунд, плавно исчезает; число трупов на арене ограничено в Game.
 
 const DEATH_FPS := 8.0
-const CORPSE_LIFE := 7.0
-const FADE := 1.5
+const CORPSE_LIFE := 14.0
+const FADE := 2.5
 
 var game
 var visual_id := ""

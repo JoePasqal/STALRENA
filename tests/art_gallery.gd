@@ -34,6 +34,7 @@ func _ready() -> void:
 	if mode in ["death", "all"]: await death_frames()
 	if mode == "locations": await locations_shots()
 	if mode == "pipes": await pipes_shots()
+	if mode == "fight": await fight_shots()
 	if mode == "hitbox": await hitbox_shot()
 	if mode == "enemyanim": await enemy_anim_sheet()
 	if mode == "corpses": await corpse_frames()
@@ -534,3 +535,31 @@ func hitbox_shot() -> void:
 	dbg.queue_redraw()
 	await _f(3)
 	get_viewport().get_texture().get_image().save_png("%s/hitbox_enemies.png" % out)
+
+
+## Живой бой ботом: свет от выстрелов, кровь, гильзы, трупы (снимки каждые ~1,3 с симуляции).
+func fight_shots() -> void:
+	game.player.visible = true
+	game.cam.zoom = Vector2(1.6, 1.6)
+	var s: Vector2 = game.arena.start
+	game.player.position = s
+	game.bot = BotInput.new()
+	Settings.data.autoaim = true
+	game.set_physics_process(false)
+	var ids := ["drifter", "runner", "drifter", "gunner", "brute", "flanker", "charger", "drifter"]
+	for i in ids.size():
+		var a := TAU * i / ids.size()
+		var p: Vector2 = s + Vector2.from_angle(a) * (260.0 + 20.0 * (i % 3))
+		if game.arena.is_point_free(p, 20.0):
+			var e: Enemy = game._spawn_enemy(ids[i], "", p, false)
+			e.state = Enemy.S.MOVE
+			e.sprite.visible = true
+	var shot_n := 0
+	for i in 1500:
+		game.player.hp = game.player.max_hp
+		game.sim_step(1.0 / 60.0)
+		game.cam.position = game.player.position
+		if i % 70 == 40 and shot_n < 14:
+			await _f(2)
+			get_viewport().get_texture().get_image().save_png("%s/fight_%02d.png" % [out, shot_n])
+			shot_n += 1
