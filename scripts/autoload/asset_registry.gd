@@ -279,6 +279,33 @@ func strip_frame(id: String, idx: int) -> Dictionary:
 	return {"texture": tex, "region": Rect2(Vector2(clampi(idx, 0, cols - 1), 0) * fp, fp), "frames": cols, "frame_px": fp}
 
 
+## Видимая высота фигуры в мировых единицах для направления (0=S, 1=E/W, 2=N): опорная высота × world_scale
+## из метаданных ходьбы; 0, если данных нет.
+func body_height(visual_id: String, dir_idx: int = 0) -> float:
+	var key := visual_id + ".walk"
+	if meta.has("assets") and meta.assets.has(key):
+		var a: Dictionary = meta.assets[key]
+		var hs: Array = a.get("reference_height_px_by_direction", [])
+		if hs.size() > 0:
+			return float(hs[clampi(dir_idx, 0, hs.size() - 1)]) * float(a.get("world_scale", 0.5))
+	return 0.0
+
+
+## Видимая ширина фигуры (мировые единицы) для ракурса "S"/"E"/"N": максимум по кадрам ходьбы; 0, если данных нет.
+func body_width(visual_id: String, dname: String) -> float:
+	var key := visual_id + ".walk"
+	if not (meta.has("assets") and meta.assets.has(key)):
+		return 0.0
+	var a: Dictionary = meta.assets[key]
+	var want := "E" if dname == "W" else dname
+	var w := 0.0
+	for fr in a.get("frames", []):
+		if str(fr.get("direction", "")) == want:
+			var bb: Array = fr.get("bbox_px", [0, 0, 0, 0])
+			w = maxf(w, float(bb[2]) - float(bb[0]))
+	return w * float(a.get("world_scale", 0.5))
+
+
 ## Смещение трупа относительно позиции актёра (мировые единицы) из метаданных партии 5.
 func corpse_offset(corpse_id: String) -> Vector2:
 	if meta.has("assets") and meta.assets.has(corpse_id):

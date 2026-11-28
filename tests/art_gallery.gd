@@ -34,6 +34,7 @@ func _ready() -> void:
 	if mode in ["death", "all"]: await death_frames()
 	if mode == "locations": await locations_shots()
 	if mode == "pipes": await pipes_shots()
+	if mode == "hitbox": await hitbox_shot()
 	if mode == "enemyanim": await enemy_anim_sheet()
 	if mode == "corpses": await corpse_frames()
 	if mode == "fxsheet": await fx_shot()
@@ -490,3 +491,46 @@ func pipes_shots() -> void:
 			game.cam.position = wr.get_center()
 			await _f(4)
 			get_viewport().get_texture().get_image().save_png("%s/water_%s.png" % [out, lid])
+
+
+## Область попадания поверх моделей: экранные круги = центры «капсулы тела» из ProjectileManager.seg_body_t.
+class HitDbg extends Node2D:
+	var list: Array = []
+	func _draw() -> void:
+		for e in list:
+			var r: float = float(e.radius) + 3.0
+			var top: float = ProjectileManager.HEIGHT - float(e.body_h) + r
+			var bottom: float = maxf(ProjectileManager.HEIGHT - 6.0 - r, top)
+			var n := int(ceil((bottom - top) / maxf(r * 0.9, 1.0))) + 1
+			var rx: float = maxf(r, float(e.body_w) * 0.42)
+			for k in n:
+				var f := 0.0 if n == 1 else float(k) / float(n - 1)
+				draw_set_transform(e.position + Vector2(0.0, lerpf(top, bottom, f) - ProjectileManager.HEIGHT), 0.0, Vector2(rx / r, 1.0))
+				draw_arc(Vector2.ZERO, r, 0.0, TAU, 24, Color(1, 0.1, 0.9, 0.9), 1.5)
+			draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
+			draw_circle(e.position, 2.5, Color(0.2, 1, 0.2))
+
+
+func hitbox_shot() -> void:
+	game.player.visible = false
+	game.cam.zoom = Vector2(2.2, 2.2)
+	var s: Vector2 = game.arena.start
+	var dbg := HitDbg.new()
+	game.add_child(dbg)
+	dbg.z_index = 100
+	var ids := ["drifter", "runner", "charger", "spitter", "gunner", "brute", "flanker", "carrier"]
+	var faces := [Vector2.DOWN, Vector2.RIGHT]
+	for fi in faces.size():
+		for i in ids.size():
+			var e: Enemy = game._spawn_enemy(ids[i], "", s + Vector2(-380 + i * 110, -60 + fi * 150), false)
+			e.state = Enemy.S.MOVE
+			e.sprite.visible = true
+			e.face = faces[fi]
+			dbg.list.append(e)
+	await _f(3)
+	for e in dbg.list:
+		e._frame_key = ""
+		e._update_visual(0.0)
+	dbg.queue_redraw()
+	await _f(3)
+	get_viewport().get_texture().get_image().save_png("%s/hitbox_enemies.png" % out)

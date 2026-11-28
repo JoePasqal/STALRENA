@@ -95,14 +95,26 @@ func spawn(friendly: bool, pos: Vector2, dir: Vector2, speed: float, damage: flo
 	return true
 
 
-## Область попадания по врагу — «вертикальная капсула»: от точки у ног вверх к голове (вид сверху под углом:
-## спрайт стоит выше своей точки на земле, и прицел «в голову» проходит выше круга у ног). Берём наименьшее t.
+## Область попадания по врагу = видимая модель. Пуля рисуется на HEIGHT выше своей точки на земле, поэтому пуля
+## попадает, если её экранная позиция (точка − HEIGHT) лежит в теле: от ног (pos) до макушки (pos − body_h).
+## В координатах земли это вертикальная полоса [pos + HEIGHT − body_h, pos + HEIGHT − 6] — покрываем её кругами радиуса
+## хитбокса. Прицел «в голову» (по экрану от дула) попадает; автоприцел по точке у ног — тоже.
 static func seg_body_t(a: Vector2, b: Vector2, e) -> float:
-	var up: float = clampf(float(e.radius) * 1.2, 14.0, 30.0)
 	var r: float = float(e.radius) + 3.0
+	var top: float = HEIGHT - float(e.body_h) + r
+	var bottom: float = HEIGHT - 6.0 - r
+	if bottom < top:
+		bottom = top
+	var n := int(ceil((bottom - top) / maxf(r * 0.9, 1.0))) + 1
+	# по горизонтали область растягивается до видимой ширины модели (зверь сбоку: голова и хвост тоже попадание)
+	var rx: float = maxf(r, float(e.body_w) * 0.42)
+	var kx: float = r / rx
 	var best := -1.0
-	for k in [0.0, 0.5, 1.0]:
-		var t := seg_circle_t(a, b, e.position + Vector2(0.0, -up * k), r)
+	for k in n:
+		var f := 0.0 if n == 1 else float(k) / float(n - 1)
+		var c: Vector2 = e.position + Vector2(0.0, lerpf(top, bottom, f))
+		# эллипс rx × r → круг радиуса r сжатием по X (параметр t сохраняется)
+		var t := seg_circle_t(Vector2(c.x + (a.x - c.x) * kx, a.y), Vector2(c.x + (b.x - c.x) * kx, b.y), c, r)
 		if t >= 0.0 and (best < 0.0 or t < best):
 			best = t
 	return best
@@ -169,7 +181,7 @@ func step(dt: float) -> void:
 			wall_hit = true
 		if p.friendly:
 			var hits: Array = []
-			for e in game.enemies_along(p.pos, np, p.radius):
+			for e in game.enemies_along(p.pos, np, p.radius + 90.0):
 				if p.hit_ids.has(e.get_instance_id()) or not e.targetable():
 					continue
 				var t := seg_body_t(p.pos, np, e)

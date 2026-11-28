@@ -16,6 +16,8 @@ var max_hp := 1.0
 var dmg := 1.0
 var speed := 50.0
 var radius := 12.0
+var body_w := 0.0       # видимая ширина модели в текущем ракурсе
+var body_h := 60.0      # видимая высота модели (для области попадания пуль)
 var state: int = S.SPAWN_WARNING
 var t_state := 0.0
 var warn_total := 1.0
@@ -78,6 +80,8 @@ func setup(g, p_id: String, p_trait: String, gw: int, pos: Vector2, p_summoned: 
 	dmg = float(def.base_damage) * WaveMath.damage_mult(gw)
 	speed = float(def.base_move_speed) * WaveMath.speed_mult(gw)
 	radius = float(def.hit_radius)
+	body_h = _body_h_for("S")
+	body_w = AssetRegistry.body_width(str(def.get("visual_id", "")), "S")
 	if elite_trait != "":
 		for tr in GameData.B.elites.traits:
 			if tr.id != elite_trait:
@@ -109,12 +113,20 @@ func _build_sprite() -> void:
 	_set_dir_frame("S")
 
 
+## Высота области попадания = видимая высота модели в текущем ракурсе (зверь сбоку ниже, чем спереди).
+func _body_h_for(dname: String) -> float:
+	var h := AssetRegistry.body_height(str(def.get("visual_id", "")), 0 if dname == "S" else (2 if dname == "N" else 1))
+	return h if h > 0.0 else radius * 5.0
+
+
 func _set_dir_frame(dname: String, kind: String = "idle", idx: int = 0) -> void:
 	var key := "%s|%s|%d" % [kind, dname, idx]
 	if key == _frame_key:
 		return
 	_frame_key = key
 	_frame_dir = dname
+	body_h = _body_h_for(dname)
+	body_w = AssetRegistry.body_width(str(def.get("visual_id", "")), dname)
 	var vid := str(def.visual_id)
 	var fr: Dictionary = {}
 	if kind != "idle":
