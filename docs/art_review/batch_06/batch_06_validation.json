@@ -1,7 +1,7 @@
 {
   "batch": 6,
   "status": "passed",
-  "png_count": 45,
+  "png_count": 59,
   "nonempty_unique_frames": 60,
   "exact_rgba_canvases": true,
   "metadata_hashes_bbox_alpha": true,
@@ -53,6 +53,20 @@
     "fx.impact.wood",
     "fx.casing.pistol",
     "fx.casing.rifle",
-    "fx.casing.shotgun"
+    "fx.casing.shotgun",
+    "decal.blood_01",
+    "decal.blood_02",
+    "decal.blood_03",
+    "decal.blood_04",
+    "decal.blood_05",
+    "decal.blood_06",
+    "decal.acid_01",
+    "decal.acid_02",
+    "decal.acid_03",
+    "decal.scorch_01",
+    "decal.scorch_02",
+    "decal.scorch_03",
+    "decal.crater_01",
+    "decal.crater_02"
   ]
 }

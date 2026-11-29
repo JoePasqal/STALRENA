@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 229,
+  "asset_count": 243,
   "assets": [
     {
       "id": "hero.body",
@@ -4133,6 +4133,244 @@
       "pivot_px": [
         16,
         16
+      ]
+    },
+    {
+      "id": "decal.blood_01",
+      "target_path": "res://assets/art/decals/blood_01.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.blood_02",
+      "target_path": "res://assets/art/decals/blood_02.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.blood_03",
+      "target_path": "res://assets/art/decals/blood_03.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.blood_04",
+      "target_path": "res://assets/art/decals/blood_04.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.blood_05",
+      "target_path": "res://assets/art/decals/blood_05.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.blood_06",
+      "target_path": "res://assets/art/decals/blood_06.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.acid_01",
+      "target_path": "res://assets/art/decals/acid_01.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.acid_02",
+      "target_path": "res://assets/art/decals/acid_02.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.acid_03",
+      "target_path": "res://assets/art/decals/acid_03.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.scorch_01",
+      "target_path": "res://assets/art/decals/scorch_01.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.scorch_02",
+      "target_path": "res://assets/art/decals/scorch_02.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.scorch_03",
+      "target_path": "res://assets/art/decals/scorch_03.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": "decal.crater_01",
+      "target_path": "res://assets/art/decals/crater_01.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        512
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "decal.crater_02",
+      "target_path": "res://assets/art/decals/crater_02.png",
+      "kind": "decal",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        512
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        256,
+        256
       ]
     }
   ]

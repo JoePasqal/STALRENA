@@ -178,5 +178,61 @@
   "fx.casing.shotgun": {
     "prompt": "Use case: stylized-concept. Production STALRENA hand-painted realistic detailed 2D weapon VFX with drawn volume, top-down slight angle, clean translucent edges. NO copper UI frames, NO writing, numbers, letters, watermark, characters or guns. Pure effect on genuinely transparent RGBA background, no black/gray/white matte, no floor, no cast shadow. One standalone asset with transparent padding all around, render large native detail at least 1024px long edge. one red plastic shotgun spent shell with brass base and open mouth, top-down view slight angle, lying diagonally, whole object, no shadow no floor.",
     "generator": "built-in imagegen"
+  },
+  "decal.blood_01": {
+    "prompt": "Use case: stylized-concept. STALRENA production hand-painted detailed 2D game art/visual effect. Genuinely transparent RGBA background. NO text, numbers, letters, symbols with writing, watermark, UI borders, copper frames, objects unrelated to requested effect. One standalone irregular floor decal seen exactly from above, NO surrounding floor plane, no tile or frame. Whole design within image with at least 10% transparent margin, broken organic feathered irregular edges. Detailed painterly material, subdued gray/green/brown environment palette except red blood and green acid. No cast shadow, no perspective slab or raised prop. Native large art at least 1024px square. irregular small thick dark red pooled blood puddle",
+    "generator": "built-in imagegen"
+  },
+  "decal.acid_01": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. irregular acidic green puddle with small pale bubbles. ONLY GREEN acidic liquid, emerald to yellow-green tonal palette with a few pale green bubbles. Absolutely NO red or brown liquid, no blood, no underlying soil or floor. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.blood_03": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. long diagonal dark red blood smear, uneven streaky edges. ONLY dark crimson RED blood liquid, deep red to burgundy tonal palette. Absolutely NO green, yellow, gray, beige, brown dirt, foam or underlying ground. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.blood_04": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. two overlapping dark crimson blood pools with sparse droplets. ONLY dark crimson RED blood liquid, deep red to burgundy tonal palette. Absolutely NO green, yellow, gray, beige, brown dirt, foam or underlying ground. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.blood_05": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. fan of red impact splatter pointing toward upper right. ONLY dark crimson RED blood liquid, deep red to burgundy tonal palette. Absolutely NO green, yellow, gray, beige, brown dirt, foam or underlying ground. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.blood_02": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. asymmetrical scattered blood spray with many fine satellites. ONLY dark crimson RED blood liquid, deep red to burgundy tonal palette. Absolutely NO green, yellow, gray, beige, brown dirt, foam or underlying ground. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.blood_06": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. thin curved blood drag streak with droplets. ONLY dark crimson RED blood liquid, deep red to burgundy tonal palette. Absolutely NO green, yellow, gray, beige, brown dirt, foam or underlying ground. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.acid_02": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. asymmetric splashed chartreuse corrosive liquid with satellite droplets. ONLY GREEN acidic liquid, emerald to yellow-green tonal palette with a few pale green bubbles. Absolutely NO red or brown liquid, no blood, no underlying soil or floor. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.crater_01": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. small asymmetrical shallow blast crater, fractured gray concrete and charcoal rubble, exposed earthy center. ONLY gray fractured concrete chips and dark brown earth in an irregular shallow crater. Absolutely NO red, no green, no colored liquids, no blood or acid. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.scorch_02": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. long asymmetrical black fire soot smear with ash flecks. ONLY charcoal BLACK/GRAY soot and ash, monochrome burnt material. Absolutely NO red, no green, no liquids, no blood, no acid, no underlying floor patch. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.scorch_03": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. broken overlapping burnt soot patches with scattered charcoal specks. ONLY charcoal BLACK/GRAY soot and ash, monochrome burnt material. Absolutely NO red, no green, no liquids, no blood, no acid, no underlying floor patch. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.crater_02": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. larger irregular muddy explosion depression, jagged concrete chips and dark brown disturbed earth. ONLY gray fractured concrete chips and dark brown earth in an irregular shallow crater. Absolutely NO red, no green, no colored liquids, no blood or acid. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.scorch_01": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. irregular circular charcoal-black burn scorch, ragged fading edges. ONLY charcoal BLACK/GRAY soot and ash, monochrome burnt material. Absolutely NO red, no green, no liquids, no blood, no acid, no underlying floor patch. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "decal.acid_03": {
+    "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. curved green acid smear with uneven eroded edges. ONLY GREEN acidic liquid, emerald to yellow-green tonal palette with a few pale green bubbles. Absolutely NO red or brown liquid, no blood, no underlying soil or floor. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
   }
 }

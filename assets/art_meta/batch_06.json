@@ -3010,6 +3010,454 @@
         255
       ],
       "runtime_verified": false
+    },
+    "decal.blood_01": {
+      "target_path": "res://assets/art/decals/blood_01.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        8,
+        35,
+        248,
+        220
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.242914979757085,
+      "upscaled": false,
+      "sha256": "80c38f8221f15be01fbf9c5a256ec676540a03dac43e750b35234e7f8812165f",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.blood_02": {
+      "target_path": "res://assets/art/decals/blood_02.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        8,
+        10,
+        248,
+        246
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.21164021164021163,
+      "upscaled": false,
+      "sha256": "d5bca69476fe3094fba4708735ef7aeb345af807280447e698f8536092cf54cf",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.blood_03": {
+      "target_path": "res://assets/art/decals/blood_03.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        9,
+        8,
+        246,
+        248
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.20270270270270271,
+      "upscaled": false,
+      "sha256": "f48f78f680b3dc54caa8b353313adc759fd96ecbc820fa60ffe9adeac0100769",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.blood_04": {
+      "target_path": "res://assets/art/decals/blood_04.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        8,
+        25,
+        248,
+        231
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1333,
+        1180
+      ],
+      "source_to_png_scale": 0.19230769230769232,
+      "upscaled": false,
+      "sha256": "0be5a728d8f2084dd9f96f56ad40e18d52d2a2ddbe6ae625a874b35d338a3a61",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.blood_05": {
+      "target_path": "res://assets/art/decals/blood_05.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        8,
+        9,
+        248,
+        247
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.20321761219305673,
+      "upscaled": false,
+      "sha256": "ddfbe695d2b6a3f5757f80f69dc3c4c0b5dc0967e9a2dab3d75f51438e4c9a3e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.blood_06": {
+      "target_path": "res://assets/art/decals/blood_06.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        8,
+        55,
+        248,
+        200
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.1717967072297781,
+      "upscaled": false,
+      "sha256": "cd3f83b316fd84d1ddd3b2e9041178e2933a4f80747df2a372f0a7a1ef72cb70",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.acid_01": {
+      "target_path": "res://assets/art/decals/acid_01.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        8,
+        16,
+        248,
+        240
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.20408163265306123,
+      "upscaled": false,
+      "sha256": "830383b686669317dc1a0fb09898b057d371722e355e776814a1da14700e25c3",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.acid_02": {
+      "target_path": "res://assets/art/decals/acid_02.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        8,
+        17,
+        248,
+        239
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1312,
+        1199
+      ],
+      "source_to_png_scale": 0.19607843137254902,
+      "upscaled": false,
+      "sha256": "d421a920a4e1a6226a631f760a41c51f934435840e81c184328cfc2e3097bc80",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.acid_03": {
+      "target_path": "res://assets/art/decals/acid_03.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        8,
+        48,
+        248,
+        207
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.16494845360824742,
+      "upscaled": false,
+      "sha256": "6e8e3ae2229cce034de55cbf7a7f6479395af3f5972bbd7ef4f68ad0e01fe7fe",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.scorch_01": {
+      "target_path": "res://assets/art/decals/scorch_01.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        9,
+        8,
+        246,
+        248
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.20743301642178047,
+      "upscaled": false,
+      "sha256": "8e44c58acc69486b0b38da774e35484e2d4815cc7bb28561879fb108679ef2d8",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.scorch_02": {
+      "target_path": "res://assets/art/decals/scorch_02.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        8,
+        88,
+        248,
+        168
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.1142313184198001,
+      "upscaled": false,
+      "sha256": "0a80ce829cad6cb730981b33c6ea084ff34df26123acdf01ca0f69db8a8773ee",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.scorch_03": {
+      "target_path": "res://assets/art/decals/scorch_03.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        9,
+        8,
+        247,
+        248
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.20761245674740483,
+      "upscaled": false,
+      "sha256": "342bb9b91c82b398ea3060efb1f864888e86b7f9466d64d2b89b82d18349273a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.crater_01": {
+      "target_path": "res://assets/art/decals/crater_01.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        512
+      ],
+      "bbox_px": [
+        8,
+        57,
+        504,
+        455
+      ],
+      "pivot_px": [
+        256,
+        256
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.4517304189435337,
+      "upscaled": false,
+      "sha256": "1f68dffb9464b669e00c2cf56275b42c04c65ee201c8072c5d7543ec2c7c937a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "decal.crater_02": {
+      "target_path": "res://assets/art/decals/crater_02.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        512
+      ],
+      "bbox_px": [
+        8,
+        23,
+        504,
+        488
+      ],
+      "pivot_px": [
+        256,
+        256
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.41230257689110555,
+      "upscaled": false,
+      "sha256": "6d3f2d26c132e1b402a2ea45b6a53159f96f88cadc2ae883985fb21c533a458d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
     }
   },
   "priorities": {
@@ -3021,6 +3469,11 @@
     "2": {
       "status": "prepared",
       "png_count": 17,
+      "runtime_verified": false
+    },
+    "3": {
+      "status": "prepared",
+      "png_count": 14,
       "runtime_verified": false
     }
   },
