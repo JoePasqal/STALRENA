@@ -4012,6 +4012,552 @@
       "runtime_verified": false,
       "white_alpha_mask": true,
       "alpha_normalization": "angular average of generated profile; smooth monotonic radial falloff"
+    },
+    "fx.elite.swift": {
+      "target_path": "res://assets/art/fx/elite/swift.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        17,
+        38,
+        752,
+        91
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.2265625,
+      "upscaled": false,
+      "sha256": "57b2225a81fadd417816a66e386cbe0a491e8c5d0ef0f38f666d0c1b529cba26",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            17,
+            38,
+            113,
+            91
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "1b199d3255f448071ff23b194ede82a33116cfcc2550d6c207aabbc7257d3539",
+          "effect_core_center_px": [
+            64.5,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            9
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            16,
+            38,
+            112,
+            91
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "48e95485a4dc7f6a47fcfbd87407319e044392fa383fce57991de4a02d67827c",
+          "effect_core_center_px": [
+            63.5,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            9
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            16,
+            38,
+            112,
+            91
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "18aec4480396da90d8059fe86fa0bf0dc0e77382d78bf9443b100223ed201026",
+          "effect_core_center_px": [
+            63.5,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            9
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            16,
+            38,
+            113,
+            90
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "57ee4a70e92318da260d821f727b35c23f0b0ad04a3307642d2374d636795b1a",
+          "effect_core_center_px": [
+            64.5,
+            63.5
+          ],
+          "registration_offset_px": [
+            6,
+            8
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            16,
+            38,
+            112,
+            90
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "c7a622567060f64c38257f3cd590fbf4c47ddf8889813aef42633adbd46f4e34",
+          "effect_core_center_px": [
+            63.5,
+            63.5
+          ],
+          "registration_offset_px": [
+            6,
+            8
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            16,
+            38,
+            112,
+            90
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "1ece01138237e45f01faf5380e89e5f3e918074de905c1c51878779c1533f414",
+          "effect_core_center_px": [
+            63.5,
+            63.5
+          ],
+          "registration_offset_px": [
+            6,
+            8
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 6,
+      "frame_origin_px": [
+        64,
+        64
+      ],
+      "loop": true,
+      "fps_hint": 14,
+      "source_grid": [
+        3,
+        2
+      ]
+    },
+    "fx.elite.sturdy": {
+      "target_path": "res://assets/art/fx/elite/sturdy.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        15,
+        31,
+        755,
+        98
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.2265625,
+      "upscaled": false,
+      "sha256": "af08a10a6ea788c4c33d0c894593dbee4c15202133b132f8b54e07ba8f59f753",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            15,
+            31,
+            115,
+            98
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "7d24c7f38f6949dae738bb3005d15f9f92756e35b28288f7fee999cb8696ddd1",
+          "effect_core_center_px": [
+            64.0,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            6
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            14,
+            31,
+            115,
+            98
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "89c6c27edfe66a712bc52b71c042b632174d9c874209ccc87c662f2c33e9b8de",
+          "effect_core_center_px": [
+            64.0,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            6
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            14,
+            31,
+            115,
+            98
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "390540abe51c1abdb15cfd8463da99a1836c24fdbe5e9da9db4644466722fd71",
+          "effect_core_center_px": [
+            64.0,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            6
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            15,
+            31,
+            115,
+            98
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "2b7711e45ab74f478b64cec73a2dccb893c610acdd609cd4e548d500b2e4dbd6",
+          "effect_core_center_px": [
+            64.0,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            6
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            14,
+            31,
+            115,
+            98
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "ca1b399b4c6b6f0f8f26d6075efc8c0c762e5df4fe6ff90c4cc2688e248f7fd3",
+          "effect_core_center_px": [
+            63.5,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            6
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            14,
+            31,
+            115,
+            98
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "94c032203c7536690ced6d12381567930b710c4d9c2ae5d19e24ebefddb8810d",
+          "effect_core_center_px": [
+            64.0,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            6
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 6,
+      "frame_origin_px": [
+        64,
+        64
+      ],
+      "loop": true,
+      "fps_hint": 6,
+      "source_grid": [
+        3,
+        2
+      ]
+    },
+    "fx.elite.unstable": {
+      "target_path": "res://assets/art/fx/elite/unstable.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        15,
+        39,
+        753,
+        91
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.2265625,
+      "upscaled": false,
+      "sha256": "f6175db07ab65ede6d30e5ee4dbf7116aa251bb3a6a8d48a748e5c271793ae14",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            15,
+            41,
+            112,
+            87
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "b893ede2e54be92d1bfa985db50e83a6713a82f6fb91235acc8fbe8a8deb29e9",
+          "effect_core_center_px": [
+            63.5,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            2
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            15,
+            41,
+            112,
+            88
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "6f918dd5d8a9289d7d895c1c6c510d8571f28cf58b3318f564fd5dc48ff50e95",
+          "effect_core_center_px": [
+            63.5,
+            64.0
+          ],
+          "registration_offset_px": [
+            6,
+            3
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            16,
+            39,
+            113,
+            90
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "6e2d9b62fdcb2b98d371e4a95c39e8733bc3c9cf9924d4282b5def53f1faacec",
+          "effect_core_center_px": [
+            64.0,
+            64.0
+          ],
+          "registration_offset_px": [
+            7,
+            3
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            16,
+            41,
+            113,
+            91
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "44202305064997b7af685f186db8677c057692651515c5381b435f21388e2025",
+          "effect_core_center_px": [
+            63.5,
+            64.5
+          ],
+          "registration_offset_px": [
+            6,
+            4
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            15,
+            40,
+            111,
+            88
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "c694aeea79c10bd8ec024b95bd220fc67a8be5650c10153caac9be4fbb18ea23",
+          "effect_core_center_px": [
+            63.5,
+            63.5
+          ],
+          "registration_offset_px": [
+            6,
+            2
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            18,
+            41,
+            113,
+            88
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "bea2e8c392df6beebedeee586150bfb08f3ed5c0aac1daebc43e9429261b7fd7",
+          "effect_core_center_px": [
+            64.5,
+            63.5
+          ],
+          "registration_offset_px": [
+            8,
+            2
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 6,
+      "frame_origin_px": [
+        64,
+        64
+      ],
+      "loop": true,
+      "fps_hint": 12,
+      "source_grid": [
+        3,
+        2
+      ]
     }
   },
   "priorities": {
@@ -4034,7 +4580,26 @@
       "status": "prepared",
       "png_count": 5,
       "runtime_verified": false
+    },
+    "5": {
+      "status": "prepared",
+      "png_count": 3,
+      "runtime_verified": false
     }
   },
-  "disputed": []
+  "disputed": [
+    "UI frames are front-facing for nine-slice; material/light matches batch 05.",
+    "Unspecified slot/banner nine-slice margins and initial FX scales are explicitly recorded.",
+    "Saturated green HP fill needs hue-preserving recoloring for yellow/red.",
+    "Runtime loop continuity, scale, UI contrast and phone touch/performance remain unverified."
+  ],
+  "technical_validation": {
+    "status": "passed",
+    "png_count": 67,
+    "nonempty_unique_frames": 102,
+    "old_pngs_byte_identical": 184,
+    "code_balance_scenes_collisions_unchanged": true,
+    "runtime_verified": false,
+    "report": "res://docs/art_review/batch_06/batch_06_validation.json"
+  }
 }

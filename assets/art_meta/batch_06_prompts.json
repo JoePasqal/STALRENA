@@ -243,6 +243,14 @@
     "prompt": "Use case: stylized-concept. STALRENA production hand-painted detailed 2D game art/visual effect. Genuinely transparent RGBA background. NO text, numbers, letters, symbols with writing, watermark, UI borders, copper frames, objects unrelated to requested effect. EXACTLY 8 frames in a perfectly regular 4 columns x 2 rows equal-cell SOURCE grid. Read left to right then next row. Each cell self-contained with at least 12% transparent padding all around, no haze or particles crossing cells. Keep fixed scale and center at exact cell center across ALL cells. NO lines or labels. Exporter will repack these into a horizontal strip. Each source cell at least 192x192px. two tiny faded olive leaves and one pale seed tuft slowly tumbling and drifting down. Eight frames of subtle seamless looping drifting motion. Each particle stays well within its frame.",
     "generator": "built-in imagegen"
   },
+  "fx.elite.unstable": {
+    "prompt": "Edit this six-frame sprite sheet: retain ONLY the thin jagged red-orange elliptical rings and small separate sparks. REMOVE every background, glow haze, white/gray/red fill and floor. Every ring interior must be completely transparent, alpha ZERO including peak-bright frame; all pixels between and outside rings also transparent except individual sparks. Keep exact same 3 columns x 2 rows, same scale, center, phase order, shapes and colors. True transparent RGBA cutout. No replacement matte, no new art, no shadows.",
+    "generator": "built-in imagegen"
+  },
+  "fx.elite.swift": {
+    "prompt": "Edit this six-frame ring sprite sheet. Remove ALL gray, white and blue background haze, and make the whole center of every ring FULLY TRANSPARENT. Keep ONLY the thin crisp blue elliptical energy ring, chevrons, and closely attached flowing blue strokes. True alpha cutout, black shown by viewer must be transparency. Keep same 3 columns x 2 rows, same scale, geometry, phase sequence. No floor, no cloud or rectangle behind or inside the rings, no grid lines, no shadow.",
+    "generator": "built-in imagegen"
+  },
   "decal.acid_03": {
     "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. curved green acid smear with uneven eroded edges. ONLY GREEN acidic liquid, emerald to yellow-green tonal palette with a few pale green bubbles. Absolutely NO red or brown liquid, no blood, no underlying soil or floor. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
     "generator": "built-in imagegen"
@@ -253,6 +261,10 @@
   },
   "atm.light_spot": {
     "prompt": "One isolated soft defocused circular WHITE light spot sprite. Smooth perfectly radial Gaussian intensity falloff from white center to zero alpha far before all four image edges. Genuine transparent RGBA background. This is a plain optical lamp light mask: absolutely NO texture, no smoke, no cloud, no rough edges, no ring, no hard circular boundary, no surface, no lamp. Centered in square 1024x1024 source with broad clear margin. White RGB with soft alpha only.",
+    "generator": "built-in imagegen"
+  },
+  "fx.elite.sturdy": {
+    "prompt": "Use case: stylized-concept. STALRENA production hand-painted detailed 2D game art/visual effect. Genuinely transparent RGBA background. NO text, numbers, letters, symbols with writing, watermark, UI borders, copper frames, objects unrelated to requested effect. EXACTLY 6 frames in a perfectly regular 3 columns x 2 rows equal-cell SOURCE grid. Read left to right then next row. Each cell self-contained with at least 12% transparent padding all around, no haze or particles crossing cells. Keep fixed scale and center at exact cell center across ALL cells. NO lines or labels. Exporter will repack these into a horizontal strip. Each source cell at least 192x192px. copper heavy low elliptical ring with four thick plate-like segments and subtle pulsing amber highlights. Six frames of continuous looping pulse/flow. Ring center remains at exact cell center. Transparent center completely empty for actor feet, no text no numbers. Top-down slightly angled ring projected on ground; no vertical aura.",
     "generator": "built-in imagegen"
   }
 }

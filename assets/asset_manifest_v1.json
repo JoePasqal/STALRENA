@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 248,
+  "asset_count": 251,
   "assets": [
     {
       "id": "hero.body",
@@ -4475,6 +4475,75 @@
         128,
         128
       ]
+    },
+    {
+      "id": "fx.elite.swift",
+      "target_path": "res://assets/art/fx/elite/swift.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.elite.sturdy",
+      "target_path": "res://assets/art/fx/elite/sturdy.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.elite.unstable",
+      "target_path": "res://assets/art/fx/elite/unstable.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
     }
   ]
 }

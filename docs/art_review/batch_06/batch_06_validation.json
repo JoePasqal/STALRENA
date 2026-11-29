@@ -1,12 +1,17 @@
 {
   "batch": 6,
   "status": "passed",
-  "png_count": 64,
-  "nonempty_unique_frames": 84,
+  "png_count": 67,
+  "nonempty_unique_frames": 102,
   "exact_rgba_canvases": true,
   "metadata_hashes_bbox_alpha": true,
   "no_upscaling": true,
   "old_manifest_entries_preserved": true,
+  "old_pngs_byte_identical": 184,
+  "code_balance_scenes_collisions_unchanged": true,
+  "only_existing_file_modified": "assets/asset_manifest_v1.json (append records and asset_count)",
+  "white_tint_masks": true,
+  "ring_centers_clear": true,
   "runtime_verified": false,
   "assets": [
     "ui.panel_frame",
@@ -72,6 +77,9 @@
     "atm.sawdust",
     "atm.steam_wisp",
     "atm.leaf",
-    "atm.light_spot"
+    "atm.light_spot",
+    "fx.elite.swift",
+    "fx.elite.sturdy",
+    "fx.elite.unstable"
   ]
 }
