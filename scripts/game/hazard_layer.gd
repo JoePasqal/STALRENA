@@ -88,6 +88,8 @@ func step(dt: float) -> void:
 				h["started"] = true                 # момент активации зоны
 				if h.palette == "fire":
 					game.fx.anim_once("fx.fire_burst", h.pos + Vector2(0, -20), float(h.radius) * 2.2 / 256.0, 10.0)
+					if not h.once and game.blood != null:
+						game.blood.decal("scorch", h.pos, float(h.radius) * 2.0 / 128.0, 0.85)   # выжженное пятно под огнём
 			if h.once:
 				if not h.fired:
 					h.fired = true
@@ -107,6 +109,8 @@ func _apply(h: Dictionary, pl) -> void:
 	if h.once and str(h.get("tag", "")) == "explosion":
 		Sfx.play("explosion")
 		game.fx.anim_once("fx.explosion", h.pos + Vector2(0, -20), float(h.radius) * 2.6 / 256.0, 14.0)
+		if game.blood != null:
+			game.blood.decal("crater", h.pos, float(h.radius) * 2.2 / 256.0, 0.95)       # воронка только для вида, без препятствия
 
 	if h.hits_player and pl != null and not pl.dead and contains(h, pl.position):
 		pl.take_damage(h.damage, h.source, false)

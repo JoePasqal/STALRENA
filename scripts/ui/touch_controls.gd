@@ -136,18 +136,18 @@ func _draw() -> void:
 	if game == null or game.player == null:
 		return
 	var sm := UiKit.safe_margins(get_viewport())
-	var ring := Color(1, 1, 1, 0.22)
-	var knob := Color(0.62, 0.84, 0.93, 0.55)
+	var art := AssetRegistry.file_exists("ui.stick_base") and AssetRegistry.file_exists("ui.stick_knob")
+	var idle_l := Vector2(150.0 + sm.position.x, size.y - 150.0 - sm.size.y)
+	var idle_r := Vector2(size.x - 200.0 - sm.size.x, size.y - 150.0 - sm.size.y)
+	# левый стик: движение; правый: прицел и огонь (тёплый оттенок)
 	if _left == -1:
-		draw_arc(Vector2(150.0 + sm.position.x, size.y - 150.0 - sm.size.y), STICK_R, 0.0, TAU, 32, ring, 3.0)
+		_draw_stick(idle_l, idle_l, false, Color(1, 1, 1), art)
 	else:
-		draw_arc(_left_o, STICK_R, 0.0, TAU, 32, ring, 4.0)
-		draw_circle(_left_p if _left_p.distance_to(_left_o) < STICK_R else _left_o + (_left_p - _left_o).normalized() * STICK_R, 38.0, knob)
+		_draw_stick(_left_o, _left_o + (_left_p - _left_o).limit_length(STICK_R), true, Color(1, 1, 1), art)
 	if _right == -1:
-		draw_arc(Vector2(size.x - 200.0 - sm.size.x, size.y - 150.0 - sm.size.y), STICK_R, 0.0, TAU, 32, ring, 3.0)
+		_draw_stick(idle_r, idle_r, false, Color(1.25, 0.85, 0.65), art)
 	else:
-		draw_arc(_right_o, STICK_R, 0.0, TAU, 32, Color(1.0, 0.55, 0.2, 0.35), 4.0)
-		draw_circle(_right_p if _right_p.distance_to(_right_o) < STICK_R else _right_o + (_right_p - _right_o).normalized() * STICK_R, 38.0, Color(1.0, 0.6, 0.25, 0.5))
+		_draw_stick(_right_o, _right_o + (_right_p - _right_o).limit_length(STICK_R), true, Color(1.25, 0.85, 0.65), art)
 	var defs := _btn_defs()
 	var pl: Player = game.player
 	var f := ThemeDB.fallback_font
@@ -158,19 +158,45 @@ func _draw() -> void:
 		var enabled := true
 		if k == "medkit":
 			enabled = pl.medkit.stock > 0 or pl.medkit.active
-		draw_circle(c, r, Color(0.08, 0.1, 0.08, 0.65 if enabled else 0.4))
-		draw_arc(c, r, 0.0, TAU, 28, Color(0.62, 0.84, 0.93, 0.9 if enabled else 0.3) if not pressed else Color(1.0, 0.7, 0.3), 3.0)
+		var al := 1.0 if enabled else 0.45
+		if AssetRegistry.file_exists("ui.btn_round"):
+			var bt := AssetRegistry.get_texture("ui.btn_round_pressed" if pressed else "ui.btn_round")
+			draw_texture_rect(bt, Rect2(c - Vector2(r, r) * 1.12, Vector2(r, r) * 2.24), false, Color(1, 1, 1, al))
+		else:
+			draw_circle(c, r, Color(0.08, 0.1, 0.08, 0.65 if enabled else 0.4))
+			draw_arc(c, r, 0.0, TAU, 28, Color(0.62, 0.84, 0.93, 0.9 if enabled else 0.3) if not pressed else Color(1.0, 0.7, 0.3), 3.0)
+		var icon_id: String = {"medkit": "icon.hud.medkit", "reload": "icon.hud.reload", "pause": "icon.hud.pause"}[k]
+		var has_icon := AssetRegistry.file_exists(icon_id)
+		if has_icon:
+			var isz := r * 1.15
+			draw_texture_rect(AssetRegistry.get_texture(icon_id), Rect2(c - Vector2(isz, isz) * 0.5, Vector2(isz, isz)), false, Color(1, 1, 1, al))
 		match k:
 			"medkit":
-				var tex := AssetRegistry.get_texture("icon.medkit")
-				draw_texture_rect(tex, Rect2(c - Vector2(r, r) * 0.62, Vector2(r, r) * 1.24), false, Color(1, 1, 1, 1.0 if enabled else 0.4))
-				draw_string(f, c + Vector2(-r, r + 22.0), "Аптечек: %d" % pl.medkit.stock, HORIZONTAL_ALIGNMENT_CENTER, r * 2.0, 16, Color(1, 1, 1, 0.85))
+				if not has_icon:
+					draw_texture_rect(AssetRegistry.get_texture("icon.medkit"), Rect2(c - Vector2(r, r) * 0.62, Vector2(r, r) * 1.24), false, Color(1, 1, 1, al))
+				draw_string(f, c + Vector2(-r, r + 24.0), "Аптечек: %d" % pl.medkit.stock, HORIZONTAL_ALIGNMENT_CENTER, r * 2.0, 16, Color(1, 1, 1, 0.9))
 				if pl.medkit.active:
-					draw_arc(c, r + 6.0, -PI * 0.5, -PI * 0.5 + TAU * pl.medkit.progress(), 28, Color(0.55, 0.9, 1.0), 5.0)
+					draw_arc(c, r + 8.0, -PI * 0.5, -PI * 0.5 + TAU * pl.medkit.progress(), 28, Color(0.55, 0.9, 1.0), 5.0)
 			"reload":
-				draw_string(f, c + Vector2(-r, 8.0), "R", HORIZONTAL_ALIGNMENT_CENTER, r * 2.0, 26, Color(1, 1, 1, 0.9))
+				if not has_icon:
+					draw_string(f, c + Vector2(-r, 8.0), "R", HORIZONTAL_ALIGNMENT_CENTER, r * 2.0, 26, Color(1, 1, 1, 0.9))
 				if pl.reloading:
-					draw_arc(c, r + 5.0, -PI * 0.5, -PI * 0.5 + TAU * (1.0 - pl.reload_left / maxf(float(pl.wstats.reload_time), 0.01)), 24, Color(1.0, 0.8, 0.4), 4.0)
+					draw_arc(c, r + 7.0, -PI * 0.5, -PI * 0.5 + TAU * (1.0 - pl.reload_left / maxf(float(pl.wstats.reload_time), 0.01)), 24, Color(1.0, 0.8, 0.4), 4.0)
 			"pause":
-				draw_rect(Rect2(c + Vector2(-10, -12), Vector2(7, 24)), Color(1, 1, 1, 0.9))
-				draw_rect(Rect2(c + Vector2(3, -12), Vector2(7, 24)), Color(1, 1, 1, 0.9))
+				if not has_icon:
+					draw_rect(Rect2(c + Vector2(-10, -12), Vector2(7, 24)), Color(1, 1, 1, 0.9))
+					draw_rect(Rect2(c + Vector2(3, -12), Vector2(7, 24)), Color(1, 1, 1, 0.9))
+
+
+## Стик: база из арта (диаметр ≈ 2,3·STICK_R) и шляпка; в покое полупрозрачно, при касании ярче.
+func _draw_stick(base_c: Vector2, knob_c: Vector2, active: bool, tint: Color, art: bool) -> void:
+	if not art:
+		draw_arc(base_c, STICK_R, 0.0, TAU, 32, Color(1, 1, 1, 0.22), 3.0)
+		if active:
+			draw_circle(knob_c, 38.0, Color(0.62, 0.84, 0.93, 0.55))
+		return
+	var a := 0.95 if active else 0.5
+	var bd := STICK_R * 2.3
+	draw_texture_rect(AssetRegistry.get_texture("ui.stick_base"), Rect2(base_c - Vector2(bd, bd) * 0.5, Vector2(bd, bd)), false, Color(tint.r, tint.g, tint.b, a))
+	var kd := STICK_R * 1.0
+	draw_texture_rect(AssetRegistry.get_texture("ui.stick_knob"), Rect2(knob_c - Vector2(kd, kd) * 0.5, Vector2(kd, kd)), false, Color(tint.r, tint.g, tint.b, a))

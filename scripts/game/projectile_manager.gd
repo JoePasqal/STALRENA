@@ -3,6 +3,8 @@ extends Node2D
 ## Все снаряды: пул объектов, непрерывная проверка отрезком (быстрая пуля не
 ## перескакивает тонкую стену), лимиты 180/120, отрисовка одним _draw.
 
+## Трассер из арта рисуется короче заказанного world_scale (0.5 даёт 128-px «лазер»): множитель к метаданным.
+const TRACER_K := 0.6
 const HEIGHT := 40.0              # визуальный подъём снаряда над «полом» (проекция сверху под углом)
 
 class Proj:
@@ -213,7 +215,7 @@ func step(dt: float) -> void:
 		p.pos = np
 		if wall_hit or ended or p.traveled >= p.max_dist - 0.001:
 			if wall_hit and game.fx != null:
-				game.fx.spark(np)
+				game.fx.impact(np, arena.surface_at(np))
 			_release(i, p)
 		i -= 1
 	queue_redraw()
@@ -224,6 +226,14 @@ func _draw() -> void:
 	for p in _active:
 		var c: Vector2 = p.pos + off
 		if p.friendly:
+			if p.kind != "pellet" and AssetRegistry.file_exists("fx.tracer"):
+				var tid := "fx.tracer_crit" if (p.crit and AssetRegistry.file_exists("fx.tracer_crit")) else "fx.tracer"
+				var tt := AssetRegistry.get_texture(tid)
+				var ts := AssetRegistry.get_scale(tid) * TRACER_K
+				draw_set_transform(c, p.vel.angle(), Vector2(ts, ts))
+				draw_texture(tt, -AssetRegistry.get_pivot(tid))       # голова трассера (head_px = pivot) в точке снаряда
+				draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
+				continue
 			var dir_n: Vector2 = p.vel.normalized()
 			var tail: Vector2 = c - dir_n * (14.0 if p.kind != "pellet" else 7.0)
 			var col := Color(0.8, 0.95, 1.0, 0.95)

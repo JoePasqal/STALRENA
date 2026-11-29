@@ -42,6 +42,7 @@ func open(rec: Dictionary) -> void:
 		hist += "волн пройдено %d · %d:%02d\n" % [int(h.wave), int(float(h.time)) / 60, int(float(h.time)) % 60]
 	v.add_child(UiKit.label("Последние забеги:\n" + hist, 16, UiKit.MUTED, HORIZONTAL_ALIGNMENT_CENTER))
 	var nb := UiKit.button("Новый забег", Vector2(0, 58), 24)
+	UiKit.primary(nb)
 	nb.pressed.connect(func():
 		Session.new_run()
 		Session.go_game())

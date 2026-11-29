@@ -34,6 +34,10 @@ func _ready() -> void:
 	if mode in ["death", "all"]: await death_frames()
 	if mode == "locations": await locations_shots()
 	if mode == "pipes": await pipes_shots()
+	if mode == "atm6": await atm6_shots()
+	if mode == "hud6": await hud6_shots()
+	if mode == "weaponfx": await weapon_fx_sheets()
+	if mode == "fx6": await fx6_shots()
 	if mode == "fight": await fight_shots()
 	if mode == "hitbox": await hitbox_shot()
 	if mode == "enemyanim": await enemy_anim_sheet()
@@ -563,3 +567,127 @@ func fight_shots() -> void:
 			await _f(2)
 			get_viewport().get_texture().get_image().save_png("%s/fight_%02d.png" % [out, shot_n])
 			shot_n += 1
+
+
+## Вспышки дула и трассеры всех оружий в четырёх направлениях (кадры симуляции вручную: 2 шага после выстрела).
+func weapon_fx_sheets() -> void:
+	game.cam.zoom = Vector2(2.0, 2.0)
+	game.player.visible = true
+	var muz: Array = []
+	var trc: Array = []
+	for weapon in GameData.weapon_ids:
+		for dir in [Vector2.DOWN, Vector2.RIGHT, Vector2.UP, Vector2.LEFT]:
+			_setup_player(weapon, "", dir)
+			game.player.debug_muzzle = false
+			game.player.cooldown = 0.0
+			game.player.ammo = 99.0
+			game.projectiles.clear_all()
+			game.fx.muzzles.clear()
+			game.fx.casings.clear()
+			game.player._fire() if weapon != "flamethrower" else game.player._flame(0.016)
+			game.fx.step(0.02)
+			await _f(2)
+			muz.append(_crop())
+			for k in 5:
+				game.sim_step(1.0 / 60.0)
+				if weapon == "flamethrower":
+					game.player._flame(0.016)
+			game.fx.step(0.0)
+			await _f(2)
+			trc.append(_crop())
+			game.projectiles.clear_all()
+	_sheet(muz, 4, "weapon_muzzle_SENW_all7")
+	_sheet(trc, 4, "weapon_tracer_SENW_all7")
+
+
+## Попадания по 5 материалам (серия кадров), гильзы, декали, кольца элиты.
+func fx6_shots() -> void:
+	game.cam.zoom = Vector2(1.25, 1.25)
+	game.player.visible = false
+	var s: Vector2 = game.arena.start
+	for i in 5:
+		var surf: String = ["concrete", "metal", "dirt", "flesh", "wood"][i]
+		game.fx.anim_once("fx.impact." + surf, s + Vector2(-240 + i * 120, -40), 1.6, 5.0)
+	for i in 3:
+		game.fx.casings.append({"kind": ["pistol", "rifle", "shotgun"][i], "pos": s + Vector2(-60 + i * 60, 60), "vel": Vector2.ZERO, "t": 0.0, "ang": 0.5 * i, "spin": 0.0})
+	for i in 6:
+		game.blood.decal("blood", s + Vector2(-300 + i * 120, 120), 1.0)
+	for i in 3:
+		game.blood.decal("acid", s + Vector2(-240 + i * 150, 215), 1.0)
+		game.blood.decal("scorch", s + Vector2(-150 + i * 150, 290), 1.0)
+	game.blood.decal("crater", s + Vector2(350, 220), 0.7)
+	var elites: Array = []
+	for i in 3:
+		var tr: String = ["swift", "sturdy", "unstable"][i]
+		var e: Enemy = game._spawn_enemy("drifter", tr, s + Vector2(150 + i * 110, -140), false)
+		e.state = Enemy.S.MOVE
+		e.sprite.visible = true
+		e.face = Vector2.DOWN
+		elites.append(e)
+	for k in 5:
+		for e in elites:
+			e._anim_t = 0.18 * k
+			e._update_visual(0.0)
+		game.fx.queue_redraw()
+		await _f(3)
+		get_viewport().get_texture().get_image().save_png("%s/fx6_sampler_%d.png" % [out, k])
+		game.fx.step(0.05)
+
+
+## HUD с настоящими стиками: ХП 100/55/15 %, стики в покое и при касании, перезарядка, аптечка.
+func hud6_shots() -> void:
+	Settings.data.touch_ui = "on"
+	game.player.visible = true
+	game.hud.visible = true
+	game.touch.visible = true
+	game.cam.zoom = Vector2(1.4, 1.4)
+	game.set_physics_process(false)
+	game.hud.set_process(true)
+	var pl: Player = game.player
+	var crops: Array = []
+	for i in 3:
+		pl.hp = pl.max_hp * [1.0, 0.55, 0.15][i]
+		if i == 1:
+			pl.start_reload()
+		if i == 2:
+			pl.use_medkit()
+		await _f(4)
+		var img := get_viewport().get_texture().get_image()
+		crops.append(img.get_region(Rect2i(0, 0, 1280, 140)))
+		if i == 2:
+			img.save_png("%s/hud6_idle.png" % out)
+	# касание: левый стик отклонён, правый удерживается
+	game.touch._left = 1
+	game.touch._left_o = Vector2(220, 540)
+	game.touch._left_p = Vector2(290, 500)
+	game.touch._right = 2
+	game.touch._right_o = Vector2(1050, 560)
+	game.touch._right_p = Vector2(1100, 520)
+	game.touch._btn[3] = "medkit"
+	await _f(4)
+	get_viewport().get_texture().get_image().save_png("%s/hud6_touch.png" % out)
+	var sheet := Image.create(1280, 140 * crops.size(), false, Image.FORMAT_RGBA8)
+	for i in crops.size():
+		sheet.blit_rect(crops[i], Rect2i(0, 0, 1280, 140), Vector2i(0, 140 * i))
+	sheet.save_png("%s/hud6_hp_states.png" % out)
+
+
+## Туман, частицы и свет на трёх локациях (5 с симуляции эффектов).
+func atm6_shots() -> void:
+	for it in [["sawmill_a", "sawmill"], ["pumping_a", "pumping"], ["flooded_a", "flooded"]]:
+		await _begin({}, 0)
+		game._build_arena({"layout_id": it[0], "location_id": it[1], "tint_index": 0, "sector": 1})
+		game.arena = ArenaModel.from_layout(it[0])
+		game.cam.zoom = Vector2(1.1, 1.1)
+		game.cam.position = game.arena.start
+		game.player.position = game.arena.start
+		game.player.visible = true
+		var fake_light := false
+		if game.lights.is_empty():
+			game.lights.append({"pos": game.arena.start + Vector2(160, -70), "col": Color(1.0, 0.85, 0.55, 0.42), "r": 170.0, "flicker": 0.0})
+			game.lights.append({"pos": game.arena.start + Vector2(-200, -40), "col": Color(1.0, 0.55, 0.2, 0.5), "r": 150.0, "flicker": 1.0})
+			fake_light = true
+		for i in 120:
+			game.fx.step(0.05)
+		await _f(3)
+		get_viewport().get_texture().get_image().save_png("%s/atm_%s%s.png" % [out, it[1], "_demo_lights" if fake_light else ""])

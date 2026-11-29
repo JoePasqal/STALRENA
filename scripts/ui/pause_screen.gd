@@ -29,6 +29,7 @@ func _ready() -> void:
 	_build_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	v.add_child(_build_label)
 	var rb := UiKit.button("Продолжить", Vector2(0, 58), 24)
+	UiKit.primary(rb)
 	rb.pressed.connect(func(): game.close_pause())
 	v.add_child(rb)
 	var sb := UiKit.button("Настройки", Vector2(0, 52))

@@ -163,7 +163,7 @@ func refresh() -> void:
 	var gw := run.next_wave()
 	var sec := run.sector_of(gw)
 	var boss := run.is_boss_wave(gw)
-	_top_label.text = "МАГАЗИН · Следующая: волна %d (сектор %d, %d/%d)%s" % [gw, sec, run.local_wave_of(gw), int(GameData.B.waves.sector_length), "  · БОСС" if boss else ""]
+	_top_label.text = "Магазин · волна %d (с.%d, %d/%d)%s" % [gw, sec, run.local_wave_of(gw), int(GameData.B.waves.sector_length), " · БОСС" if boss else ""]
 	_coins_label.text = "Монеты: %d · Аптечек: %d" % [run.coins, run.medkits]
 	var ab := BonusService.active_def(run)
 	if not ab.is_empty():
@@ -203,7 +203,9 @@ func _make_card(run: RunState, o: Dictionary) -> Control:
 	var rank_for_color := int(o.target_rank) if o.kind == "part" else 1
 	var border := _rank_col(rank_for_color) if o.kind == "part" else Color(0.34, 0.4, 0.32)
 	var dim: bool = o.bought or (not st.ok)
-	pc.add_theme_stylebox_override("panel", UiKit.box(Color(0.13, 0.15, 0.13, 0.7 if dim else 1.0), 10, border if not dim else Color(0.22, 0.24, 0.22), 3))
+	var card_tint := Color(1, 1, 1).lerp(border, 0.5) if not dim else Color(0.6, 0.6, 0.6, 0.85)
+	var card_sb := UiKit.tex_box("ui.shop_card_frame", 24.0, 20.0, card_tint)
+	pc.add_theme_stylebox_override("panel", card_sb if card_sb != null else UiKit.box(Color(0.13, 0.15, 0.13, 0.7 if dim else 1.0), 10, border if not dim else Color(0.22, 0.24, 0.22), 3))
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 4)
 	pc.add_child(v)
@@ -251,6 +253,7 @@ func _make_card(run: RunState, o: Dictionary) -> Control:
 		btn.disabled = true
 	else:
 		btn.text = "Купить · %d" % int(o.price)
+		UiKit.primary(btn)
 		var uid := int(o.uid)
 		btn.pressed.connect(func():
 			btn.disabled = true           # защита от второго быстрого тапа
@@ -547,7 +550,8 @@ func _build_bottom(run: RunState) -> void:
 		refresh())
 	_start_box.add_child(mk)
 	var go := UiKit.button("Начать волну %d  ▶" % run.next_wave(), Vector2(0, 64), 26)
-	go.add_theme_color_override("font_color", Color(1.0, 0.85, 0.6))
+	UiKit.primary(go)
+	go.add_theme_color_override("font_color", Color(1.0, 0.9, 0.7))
 	go.pressed.connect(func():
 		go.disabled = true
 		start_requested.emit())

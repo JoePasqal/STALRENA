@@ -29,6 +29,39 @@ static func box(col: Color, radius: int = 8, border: Color = Color(0, 0, 0, 0), 
 	return sb
 
 
+## Рамка из арта (9-slice по метаданным партии 6); null, если файла нет — тогда работает плоская заглушка.
+static func tex_box(id: String, margin_x: float = 14.0, margin_y: float = 8.0, tint: Color = Color.WHITE) -> StyleBox:
+	if not AssetRegistry.file_exists(id):
+		return null
+	var n: Array = AssetRegistry.nine_slice(id)
+	var sb := StyleBoxTexture.new()
+	sb.texture = AssetRegistry.get_texture(id)
+	if n.size() == 4:
+		sb.texture_margin_left = float(n[0])
+		sb.texture_margin_top = float(n[1])
+		sb.texture_margin_right = float(n[2])
+		sb.texture_margin_bottom = float(n[3])
+	sb.axis_stretch_horizontal = StyleBoxTexture.AXIS_STRETCH_MODE_STRETCH
+	sb.axis_stretch_vertical = StyleBoxTexture.AXIS_STRETCH_MODE_STRETCH
+	sb.modulate_color = tint
+	sb.content_margin_left = margin_x
+	sb.content_margin_right = margin_x
+	sb.content_margin_top = margin_y
+	sb.content_margin_bottom = margin_y
+	return sb
+
+
+## Кнопка «главное действие» (янтарная): начать волну, купить, продолжить.
+static func primary(b: Button) -> Button:
+	for st in ["normal", "hover", "pressed", "disabled"]:
+		var sb := tex_box("ui.btn_primary_" + st, 14.0, 8.0)
+		if sb != null:
+			b.add_theme_stylebox_override(st, sb)
+	b.add_theme_color_override("font_color", Color(1.0, 0.93, 0.78))
+	b.add_theme_color_override("font_hover_color", Color.WHITE)
+	return b
+
+
 static func theme() -> Theme:
 	if _theme != null:
 		return _theme
@@ -45,6 +78,17 @@ static func theme() -> Theme:
 	t.set_stylebox("focus", "Button", box(Color(0, 0, 0, 0), 8, FRIENDLY, 2))
 	t.set_stylebox("panel", "PanelContainer", box(PANEL, 10, Color(0.3, 0.34, 0.28), 2))
 	t.set_stylebox("panel", "Panel", box(PANEL, 10, Color(0.3, 0.34, 0.28), 2))
+	# графика партии 6 (если есть): кнопки и панели из набора интерфейса
+	for st in ["normal", "hover", "pressed", "disabled"]:
+		var bsb := tex_box("ui.btn_secondary_" + st, 14.0, 8.0)
+		if bsb != null:
+			t.set_stylebox(st, "Button", bsb)
+			if st != "disabled":
+				t.set_stylebox(st, "OptionButton", bsb)
+	var psb := tex_box("ui.panel_frame", 28.0, 24.0)
+	if psb != null:
+		t.set_stylebox("panel", "PanelContainer", psb)
+		t.set_stylebox("panel", "Panel", psb)
 	t.set_color("font_color", "CheckButton", TEXT)
 	t.set_color("font_color", "OptionButton", TEXT)
 	t.set_stylebox("normal", "OptionButton", box(Color(0.22, 0.26, 0.22), 8, Color(0.36, 0.42, 0.34), 2))

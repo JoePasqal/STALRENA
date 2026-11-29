@@ -296,11 +296,13 @@ func _fire() -> void:
 			game.fx.spark(origin + aim_dir * 14.0)
 			continue
 		game.projectiles.spawn(true, mz, d, float(wstats.projectile_speed), dmg, float(wstats.range), 3.0, kind, int(wstats.pierce), crit)
+	var wshort := str(weapon_def.world_sprite_id).get_slice(".", 1)
 	if AssetRegistry.file_exists("fx.muzzle"):
-		game.fx.muzzle(mz, aim_dir.angle(), aim_dir.x < 0.0)
+		game.fx.muzzle(mz, aim_dir.angle(), aim_dir.x < 0.0, wshort)
 	else:
 		game.fx.flash(mz + Vector2(0, -ProjectileManager.HEIGHT), Color(1.0, 0.9, 0.6), 12.0)
-	game.fx.casing(position + _hand_offset() + Vector2(0, ProjectileManager.HEIGHT), aim_dir)
+	var ckind := "shotgun" if wshort == "shotgun" else ("pistol" if wshort in ["pistol", "smg"] else "rifle")
+	game.fx.casing(position + _hand_offset() + Vector2(0, ProjectileManager.HEIGHT), aim_dir, ckind)
 	Sfx.play("shot_" + str(weapon_def.id))
 
 
@@ -309,8 +311,9 @@ func _flame(dt: float) -> void:
 	Sfx.play("flame")
 	var tick_s := float(wstats.tick_seconds)
 	ammo = maxf(ammo - float(wstats.fuel_per_second) * dt, 0.0)
-	if randf() < 0.9:
+	if randf() < (0.2 if AssetRegistry.file_exists("fx.flame_stream") else 0.9):
 		game.fx.flame_puff(position + aim_dir * 30.0, aim_dir)
+	game.fx.flame_stream(muzzle_point(), aim_dir.angle(), aim_dir.x < 0.0)
 	while flame_tick >= tick_s:
 		flame_tick -= tick_s
 		_flame_tick()

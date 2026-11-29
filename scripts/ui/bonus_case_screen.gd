@@ -28,6 +28,7 @@ func _ready() -> void:
 	_sub = UiKit.label("", 22, UiKit.TEXT, HORIZONTAL_ALIGNMENT_CENTER)
 	add_child(_sub)
 	_btn = UiKit.button("Открыть кейс", Vector2(300, 64), 26)
+	UiKit.primary(_btn)
 	_btn.pressed.connect(_on_btn)
 	add_child(_btn)
 

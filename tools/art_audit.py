@@ -110,9 +110,11 @@ for a in m["assets"]:
         if bb and (bb[0] <= 1 or bb[2] >= w - 1): notes.append("рисунок касается края")
     elif kind == "icon":
         info = f"{w}x{h}"
-        if (w, h) != (256, 256): notes.append(f"ожидалось 256x256, получено {w}x{h}")
+        hud = a["id"].startswith("icon.hud.")          # иконки HUD партии 6: 64x64, безопасное поле не менее 6 px
+        want, field = ((64, 64), 6) if hud else ((256, 256), 16)
+        if (w, h) != want: notes.append(f"ожидалось {want[0]}x{want[1]}, получено {w}x{h}")
         bb = alpha_bbox(im)
-        if bb and (bb[0] < 16 or bb[1] < 16 or bb[2] > w - 16 or bb[3] > h - 16): notes.append(f"поле < 16 px: {bb}")
+        if bb and (bb[0] < field or bb[1] < field or bb[2] > w - field or bb[3] > h - field): notes.append(f"поле < {field} px: {bb}")
     elif kind == "floor_texture":
         info = f"{w}x{h}"
         if (w, h) != (512, 512): notes.append(f"ожидалось 512x512, получено {w}x{h}")

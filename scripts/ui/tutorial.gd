@@ -62,7 +62,8 @@ func _ready() -> void:
 	mouse_filter = Control.MOUSE_FILTER_IGNORE
 	visible = false
 	_card = PanelContainer.new()
-	_card.add_theme_stylebox_override("panel", UiKit.box(Color(0.08, 0.1, 0.08, 0.96), 12, UiKit.ACCENT, 3))
+	var tut_sb := UiKit.tex_box("ui.panel_frame", 28.0, 24.0)
+	_card.add_theme_stylebox_override("panel", tut_sb if tut_sb != null else UiKit.box(Color(0.08, 0.1, 0.08, 0.96), 12, UiKit.ACCENT, 3))
 	add_child(_card)
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 8)
@@ -90,6 +91,7 @@ func _ready() -> void:
 	sp.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	row.add_child(sp)
 	_next = UiKit.button("Дальше", Vector2(190, 56), 22)
+	UiKit.primary(_next)
 	_next.pressed.connect(_on_next)
 	row.add_child(_next)
 

@@ -33,4 +33,7 @@ func set_items(list: Array) -> void:
 func _draw() -> void:
 	for it in items:
 		var r: float = it.r
-		draw_texture_rect(_tex, Rect2(it.pos - Vector2(r, r), Vector2(r, r) * 2.0), false, it.col)
+		var tex: Texture2D = _tex
+		if it.has("tex"):
+			tex = AssetRegistry.get_texture(str(it.tex))        # маска света из арта партии 6
+		draw_texture_rect(tex, Rect2(it.pos - Vector2(r, r), Vector2(r, r) * 2.0), false, it.col)

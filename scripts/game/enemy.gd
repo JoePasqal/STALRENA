@@ -23,6 +23,7 @@ var t_state := 0.0
 var warn_total := 1.0
 var enter_total := 0.0
 var elite_trait := ""
+var _ring: Sprite2D
 var summoned := false
 var is_boss := false
 var vel := Vector2.ZERO
@@ -111,6 +112,17 @@ func _build_sprite() -> void:
 	add_child(sprite)
 	sprite.visible = false
 	_set_dir_frame("S")
+	var rid := "fx.elite." + elite_trait
+	if elite_trait != "" and AssetRegistry.file_exists(rid):
+		# кольцо элитной черты под ногами (PNG уже выровнен: точка ног = pivot (64,64); масштаб из метаданных один раз)
+		_ring = Sprite2D.new()
+		_ring.centered = false
+		_ring.z_index = -1
+		_ring.offset = -AssetRegistry.get_pivot(rid)
+		var rs := AssetRegistry.get_scale(rid)
+		_ring.scale = Vector2(rs, rs)
+		_ring.visible = false
+		add_child(_ring)
 
 
 ## Высота области попадания = видимая высота модели в текущем ракурсе (зверь сбоку ниже, чем спереди).
@@ -672,9 +684,23 @@ func _dir_name() -> String:
 	return "S" if face.y >= 0.0 else "N"
 
 
+func _update_ring() -> void:
+	if _ring == null:
+		return
+	_ring.visible = sprite.visible and state != S.DEAD
+	if not _ring.visible:
+		return
+	var rid := "fx.elite." + elite_trait
+	var fr := AssetRegistry.strip_frame(rid, int(_anim_t * AssetRegistry.fps_hint(rid)) % 6)
+	_ring.texture = fr.texture
+	_ring.region_enabled = true
+	_ring.region_rect = fr.region
+
+
 func _update_visual(dt: float) -> void:
 	if sprite == null:
 		return
+	_update_ring()
 	if sprite.visible:
 		strike_t = maxf(strike_t - dt, 0.0)
 		var anim := _pick_anim()
@@ -777,7 +803,8 @@ func _draw_elite_marker() -> void:
 		"swift": col = Color(0.4, 0.9, 1.0)
 		"sturdy": col = Color(1.0, 0.75, 0.25)
 		"unstable": col = Color(1.0, 0.3, 0.2)
-	draw_arc(Vector2.ZERO, radius + 9.0, 0.0, TAU, 24, col, 3.0)       # контур под ногами
+	if _ring == null:
+		draw_arc(Vector2.ZERO, radius + 9.0, 0.0, TAU, 24, col, 3.0)       # контур под ногами (без арта кольца)
 	var poly := PackedVector2Array([top + Vector2(0, -9), top + Vector2(8, 0), top + Vector2(0, 9), top + Vector2(-8, 0)])
 	draw_colored_polygon(poly, col)
 	draw_polyline(PackedVector2Array([poly[0], poly[1], poly[2], poly[3], poly[0]]), Color(0, 0, 0, 0.8), 1.5)

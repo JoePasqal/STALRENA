@@ -171,6 +171,27 @@ static func segment_rect_t(a: Vector2, b: Vector2, r: Rect2) -> float:
 
 
 ## Первое пересечение отрезка со стенами → t (0..1) или -1. margin расширяет стены.
+## Материал поверхности у точки попадания пули: по виду ближайшего препятствия; граница арены/пол — земля.
+func surface_at(p: Vector2) -> String:
+	var best := 1e9
+	var kind := "dirt"
+	for i in walls.size():
+		var r: Rect2 = walls[i].grow(6.0)
+		if r.has_point(p):
+			var d := p.distance_to(walls[i].get_center())
+			if d < best:
+				best = d
+				kind = wall_kinds[i]
+	match kind:
+		"concrete", "block", "pillar":
+			return "concrete"
+		"machine", "pipe", "debris", "fence":
+			return "metal"
+		"logs", "crate":
+			return "wood"
+	return "dirt"
+
+
 func raycast_walls(a: Vector2, b: Vector2, margin: float = 0.0) -> float:
 	var best := -1.0
 	for r in walls:

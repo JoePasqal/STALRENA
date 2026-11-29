@@ -113,40 +113,57 @@ func _draw() -> void:
 	var m := Vector2(18.0 + sm.position.x, 14.0 + sm.position.y)
 	var touch_on: bool = game.touch != null and game.touch.visible
 	# ---- ХП
-	var bw := 320.0
-	draw_rect(Rect2(m, Vector2(bw, 28)), Color(0, 0, 0, 0.6))
+	var bw := 340.0
 	var frac := clampf(pl.hp / maxf(pl.max_hp, 1.0), 0.0, 1.0)
-	var col := Color(0.5, 0.82, 0.45).lerp(Color(0.9, 0.3, 0.25), 1.0 - frac)
-	draw_rect(Rect2(m + Vector2(2, 2), Vector2((bw - 4) * frac, 24)), col)
+	var hp_art := AssetRegistry.file_exists("ui.hp_bar_frame") and AssetRegistry.file_exists("ui.hp_bar_fill")
+	if hp_art:
+		_draw_hp_art(Rect2(m, Vector2(bw, 36)), frac)
+	else:
+		draw_rect(Rect2(m, Vector2(bw, 28)), Color(0, 0, 0, 0.6))
+		var col := Color(0.5, 0.82, 0.45).lerp(Color(0.9, 0.3, 0.25), 1.0 - frac)
+		draw_rect(Rect2(m + Vector2(2, 2), Vector2((bw - 4) * frac, 24)), col)
+	var hp_h := 36.0 if hp_art else 28.0
 	if pl.medkit.active:
 		var heal_k := pl.medkit.progress()
-		draw_rect(Rect2(m + Vector2(2, 30), Vector2((bw - 4) * heal_k, 5)), Color(0.55, 0.85, 1.0))
+		draw_rect(Rect2(m + Vector2(4, hp_h + 2), Vector2((bw - 8) * heal_k, 5)), Color(0.55, 0.85, 1.0))
 	var hp_txt := "ХП %d / %d" % [mini(int(ceil(pl.hp)), int(ceil(pl.max_hp))), int(ceil(pl.max_hp))]
-	draw_string(f, m + Vector2(0, 21), hp_txt, HORIZONTAL_ALIGNMENT_CENTER, bw, 20, Color.WHITE)
+	draw_string(f, m + Vector2(1, hp_h * 0.5 + 8.0), hp_txt, HORIZONTAL_ALIGNMENT_CENTER, bw, 19, Color(0, 0, 0, 0.7))
+	draw_string(f, m + Vector2(0, hp_h * 0.5 + 7.0), hp_txt, HORIZONTAL_ALIGNMENT_CENTER, bw, 19, Color.WHITE)
 	# ---- оружие и патроны
 	var wname := "%s %s" % [str(pl.weapon_def.name), GameData.rank_roman(int(pl.wstats.rank))]
 	var ammo_txt := ""
 	if pl.reloading:
 		ammo_txt = "Перезарядка…"
 		var rk := 1.0 - clampf(pl.reload_left / maxf(float(pl.wstats.reload_time), 0.01), 0.0, 1.0)
-		draw_rect(Rect2(m + Vector2(0, 62), Vector2(bw * rk, 4)), Color(1.0, 0.8, 0.4))
+		draw_rect(Rect2(m + Vector2(0, 74), Vector2(bw * rk, 4)), Color(1.0, 0.8, 0.4))
 	else:
 		ammo_txt = "%d / %d" % [int(ceil(pl.ammo)), int(pl.wstats.magazine)]
-	draw_string(f, m + Vector2(0, 58), "%s   %s" % [wname, ammo_txt], HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(0.9, 0.92, 0.88))
+	var ix := 0.0
+	var aicon := "icon.hud.reload" if pl.reloading else "icon.hud.ammo"
+	if AssetRegistry.file_exists(aicon):
+		draw_texture_rect(AssetRegistry.get_texture(aicon), Rect2(m + Vector2(0, 46), Vector2(28, 28)), false)
+		ix = 32.0
+	draw_string(f, m + Vector2(ix, 66), "%s   %s" % [wname, ammo_txt], HORIZONTAL_ALIGNMENT_LEFT, -1, 20, Color(0.9, 0.92, 0.88))
 	# ---- волна/сектор/монеты
 	var run: RunState = game.run
 	var gwv: int = game.gw
 	var top := "Сектор %d · Волна %d/%d  (№%d)" % [run.sector_of(gwv), run.local_wave_of(gwv), int(GameData.B.waves.sector_length), gwv]
-	draw_string(f, Vector2(0, m.y + 24), top, HORIZONTAL_ALIGNMENT_CENTER, size.x, 22, Color.WHITE)
+	if AssetRegistry.file_exists("ui.title_banner"):
+		draw_style_box(UiKit.tex_box("ui.title_banner", 0.0, 0.0), Rect2(size.x * 0.5 - 250.0, m.y - 6.0, 500.0, 46.0))
+	draw_string(f, Vector2(0, m.y + 25), top, HORIZONTAL_ALIGNMENT_CENTER, size.x, 21, Color.WHITE)
 	var coin_x := size.x * 0.5 - 14.0 - f.get_string_size("Монеты: %d" % run.coins, HORIZONTAL_ALIGNMENT_LEFT, -1, 18).x - 26.0
 	if AssetRegistry.file_exists("ui.coin"):
-		draw_texture_rect(AssetRegistry.get_texture("ui.coin"), Rect2(coin_x, m.y + 34, 22, 22), false)
-	draw_string(f, Vector2(0, m.y + 50), "Монеты: %d" % run.coins, HORIZONTAL_ALIGNMENT_RIGHT, size.x * 0.5 - 14.0, 18, Color(1.0, 0.9, 0.5))
+		draw_texture_rect(AssetRegistry.get_texture("ui.coin"), Rect2(coin_x, m.y + 38, 22, 22), false)
+	draw_string(f, Vector2(0, m.y + 54), "Монеты: %d" % run.coins, HORIZONTAL_ALIGNMENT_RIGHT, size.x * 0.5 - 14.0, 18, Color(1.0, 0.9, 0.5))
 	var left_s: float = maxf(float(game.round_limit) - float(game.wave_time), 0.0)
 	if game.state == game.St.WAVE_INTRO:
 		left_s = float(game.round_limit)
 	var tcol := Color(1.0, 0.45, 0.35) if left_s < 15.0 else Color(0.85, 0.95, 1.0)
-	draw_string(f, Vector2(size.x * 0.5 + 14.0, m.y + 50), "Осталось %d:%02d" % [int(left_s) / 60, int(left_s) % 60], HORIZONTAL_ALIGNMENT_LEFT, -1, 20, tcol)
+	var tx := size.x * 0.5 + 14.0
+	if AssetRegistry.file_exists("icon.hud.timer"):
+		draw_texture_rect(AssetRegistry.get_texture("icon.hud.timer"), Rect2(tx, m.y + 36.0, 24, 24), false)
+		tx += 28.0
+	draw_string(f, Vector2(tx, m.y + 54.0), "Осталось %d:%02d" % [int(left_s) / 60, int(left_s) % 60], HORIZONTAL_ALIGNMENT_LEFT, -1, 20, tcol)
 	var ab := BonusService.active_def(run)
 	if not ab.is_empty():
 		draw_string(f, Vector2(0, m.y + 72), "Бонус: %s · осталось волн: %d" % [ab.name, int(run.active_bonus.waves_left)], HORIZONTAL_ALIGNMENT_CENTER, size.x, 18, Color(0.6, 1.0, 0.6))
@@ -156,10 +173,14 @@ func _draw() -> void:
 	# ---- аптечка
 	var mk := "Аптечек: %d" % pl.medkit.stock
 	if not touch_on:
-		draw_rect(Rect2(m + Vector2(0, 74), Vector2(150, 30)), Color(0, 0, 0, 0.5))
-		draw_string(f, m + Vector2(8, 96), mk + "  [F]", HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(0.7, 0.9, 1.0) if pl.medkit.stock > 0 else Color(0.5, 0.5, 0.5))
+		draw_rect(Rect2(m + Vector2(0, 86), Vector2(176, 32)), Color(0, 0, 0, 0.5))
+		var mx := 8.0
+		if AssetRegistry.file_exists("icon.hud.medkit"):
+			draw_texture_rect(AssetRegistry.get_texture("icon.hud.medkit"), Rect2(m + Vector2(4, 88), Vector2(28, 28)), false)
+			mx = 36.0
+		draw_string(f, m + Vector2(mx, 109), mk + "  [F]", HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(0.7, 0.9, 1.0) if pl.medkit.stock > 0 else Color(0.5, 0.5, 0.5))
 		if pl.medkit.active:
-			draw_rect(Rect2(m + Vector2(0, 104), Vector2(150.0 * pl.medkit.progress(), 4)), Color(0.55, 0.85, 1.0))
+			draw_rect(Rect2(m + Vector2(0, 118), Vector2(176.0 * pl.medkit.progress(), 4)), Color(0.55, 0.85, 1.0))
 		if bool(Settings.data.hints) and game.wave_time < 25.0:
 			draw_string(f, Vector2(m.x, size.y - 20.0), "WASD — движение · ЛКМ — стрельба · R — перезарядка · F — аптечка · Esc — пауза", HORIZONTAL_ALIGNMENT_LEFT, -1, 16, Color(1, 1, 1, 0.6))
 	# ---- босс
@@ -177,6 +198,9 @@ func _draw() -> void:
 		var a := clampf(minf(_banner_t, _banner_total - _banner_t + 0.0) * 3.0, 0.0, 1.0)
 		var lines := _banner_sub.split("\n")
 		var y := size.y * 0.30
+		if AssetRegistry.file_exists("ui.title_banner"):
+			var bh := 70.0 + 28.0 * lines.size()
+			draw_style_box(UiKit.tex_box("ui.title_banner", 0.0, 0.0, Color(1, 1, 1, a)), Rect2(size.x * 0.5 - 420.0, y - 56.0, 840.0, bh))
 		draw_string(f, Vector2(2, y + 2), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 44, Color(0, 0, 0, a))
 		draw_string(f, Vector2(0, y), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 44, Color(1, 0.85, 0.6, a))
 		for i in lines.size():
@@ -212,3 +236,53 @@ func _draw_indicators(f: Font) -> void:
 		var side := Vector2(-dir.y, dir.x)
 		draw_colored_polygon(PackedVector2Array([p + dir * 16.0, p - dir * 10.0 + side * 12.0, p - dir * 10.0 - side * 12.0]), col)
 		draw_polyline(PackedVector2Array([p + dir * 16.0, p - dir * 10.0 + side * 12.0, p - dir * 10.0 - side * 12.0, p + dir * 16.0]), Color(0, 0, 0, 0.8), 2.0)
+
+
+## Варианты заливки ХП: зелёный (оригинал), жёлтый, красный — пересчёт яркости арта в оттенок (modulate затемнил бы зелёный).
+var _hp_tex: Array = []
+
+
+func _hp_variants() -> Array:
+	if not _hp_tex.is_empty():
+		return _hp_tex
+	var src := AssetRegistry.get_texture("ui.hp_bar_fill")
+	var img: Image = src.get_image()
+	_hp_tex.append(src)
+	for tint in [Color(1.0, 0.85, 0.12), Color(0.95, 0.16, 0.1)]:
+		var im2 := img.duplicate() as Image
+		for y in im2.get_height():
+			for x in im2.get_width():
+				var c := im2.get_pixel(x, y)
+				var lum := clampf((c.r * 0.3 + c.g * 0.59 + c.b * 0.11) * 1.7, 0.0, 1.0)
+				im2.set_pixel(x, y, Color(clampf(tint.r * lum * 1.1, 0.0, 1.0), clampf(tint.g * lum * 1.1, 0.0, 1.0), clampf(tint.b * lum * 1.1, 0.0, 1.0), c.a))
+		_hp_tex.append(ImageTexture.create_from_image(im2))
+	return _hp_tex
+
+
+## Полоса ХП из арта: рамка 9-slice, заливка внутри `fill_rect_px` (12,12,500,52 из 512×64) без перекрытия кромки.
+func _draw_hp_art(r: Rect2, frac: float) -> void:
+	draw_style_box(UiKit.tex_box("ui.hp_bar_frame", 0.0, 0.0), r)
+	var inner := Rect2(r.position + Vector2(12.0, 12.0 * r.size.y / 64.0), Vector2(r.size.x - 24.0, r.size.y - 24.0 * r.size.y / 64.0))
+	var w := inner.size.x * frac
+	if w <= 1.0:
+		return
+	var vars := _hp_variants()
+	var base := 0
+	var over := 0
+	var t := 0.0
+	if frac > 0.6:
+		base = 0
+	elif frac > 0.3:
+		base = 0
+		over = 1
+		t = 1.0 - (frac - 0.3) / 0.3
+	else:
+		base = 1
+		over = 2
+		t = 1.0 - frac / 0.3
+	var tex: Texture2D = vars[base]
+	var src := Rect2(0, 0, minf(float(tex.get_width()), w / inner.size.x * tex.get_width()), tex.get_height())
+	var dst := Rect2(inner.position, Vector2(w, inner.size.y))
+	draw_texture_rect_region(tex, dst, src)
+	if over != base and t > 0.0:
+		draw_texture_rect_region(vars[over], dst, src, Color(1, 1, 1, t))

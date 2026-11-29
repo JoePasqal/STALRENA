@@ -14,6 +14,7 @@ var projectiles: ProjectileManager
 var hazards: HazardLayer
 var fx: FxLayer
 var blood: BloodLayer
+var lights: Array = []        # источники света из декора: {pos, col, r, flicker}
 var coord := CombatCoordinator.new()
 var modifier := ModifierController.new()
 var entities: Node2D
@@ -181,6 +182,7 @@ const DECOR_RARE := ["forklift", "saw_machine", "lamp_post", "dead_tree", "fire_
 
 ## Декор без коллизии (спрайты партии 5): детерминированно от seed забега и сектора, вне стен, воды и стартовой зоны.
 func _place_decor(info: Dictionary) -> void:
+	lights.clear()
 	var loc := str(info.location_id)
 	var ids: Array = []
 	for n in DECOR.get(loc, []):
@@ -228,6 +230,10 @@ func _place_decor(info: Dictionary) -> void:
 		var sc := AssetRegistry.get_scale(id) * rng.randf_range(0.92, 1.08)
 		sp.scale = Vector2(sc * (-1.0 if rng.randf() < 0.5 else 1.0), sc)
 		sp.position = p
+		if short == "lamp_post":
+			lights.append({"pos": p + Vector2(0, -62), "col": Color(1.0, 0.85, 0.55, 0.42), "r": 170.0, "flicker": 0.0})
+		elif short == "fire_barrel":
+			lights.append({"pos": p + Vector2(0, -26), "col": Color(1.0, 0.55, 0.2, 0.5), "r": 150.0, "flicker": 1.0})
 		if short in DECOR_FLAT:
 			sp.z_index = -2                          # плоский декор лежит на земле, под актёрами
 		entities.add_child(sp)
@@ -699,6 +705,8 @@ func on_enemy_died(e: Enemy) -> void:
 	enemies.erase(e)
 	_spawn_corpse(e)
 	blood.splat(e.position, e.radius, e.id, e.is_boss)
+	if e.burn_left > 0.0:
+		blood.decal("scorch", e.position, 0.5 * clampf(e.radius / 12.0, 0.8, 1.5), 0.8)
 	_kill_count_wave += 1
 	run.stats["kills"] = int(run.stats.get("kills", 0)) + 1
 	fx.flash(e.position, Color(1.0, 0.7, 0.4), e.radius + 6.0)

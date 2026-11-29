@@ -1,6 +1,6 @@
 # Статус графики (генерируется tools/art_report.gd)
 
-Записей в manifest: 184. Файлы найдены: 184. Остальные заменяются процедурными заглушками того же логического размера (AssetRegistry).
+Записей в manifest: 251. Файлы найдены: 251. Остальные заменяются процедурными заглушками того же логического размера (AssetRegistry).
 
 Статусы интеграции: planned → source_received → prepared → integrated → verified. Здесь реально используются только `placeholder` и `source_received`; повышение статуса — ручная проверка размера, прозрачности, pivot и ракурсов (assets/art_status.json).
 
@@ -190,3 +190,70 @@
 | `ui.coin` | icon | `assets/art/ui/coin.png` | 256x256 | integrated |
 | `water.flooded_edge` | water_edge | `assets/art/floors/water_flooded_edge.png` | 512x256 | prepared |
 | `app.icon.foreground` | ui | `assets/art/ui/app_icon_foreground.png` | 432x432 | prepared |
+| `ui.panel_frame` | ui | `assets/art/ui/kit/panel_frame.png` | 192x192 | integrated |
+| `ui.panel_small` | ui | `assets/art/ui/kit/panel_small.png` | 128x128 | prepared |
+| `ui.btn_primary_normal` | ui | `assets/art/ui/kit/btn_primary_normal.png` | 192x64 | integrated |
+| `ui.btn_primary_hover` | ui | `assets/art/ui/kit/btn_primary_hover.png` | 192x64 | prepared |
+| `ui.btn_primary_pressed` | ui | `assets/art/ui/kit/btn_primary_pressed.png` | 192x64 | prepared |
+| `ui.btn_primary_disabled` | ui | `assets/art/ui/kit/btn_primary_disabled.png` | 192x64 | prepared |
+| `ui.btn_secondary_normal` | ui | `assets/art/ui/kit/btn_secondary_normal.png` | 192x64 | integrated |
+| `ui.btn_secondary_hover` | ui | `assets/art/ui/kit/btn_secondary_hover.png` | 192x64 | prepared |
+| `ui.btn_secondary_pressed` | ui | `assets/art/ui/kit/btn_secondary_pressed.png` | 192x64 | prepared |
+| `ui.btn_secondary_disabled` | ui | `assets/art/ui/kit/btn_secondary_disabled.png` | 192x64 | integrated |
+| `ui.hp_bar_frame` | ui | `assets/art/ui/kit/hp_bar_frame.png` | 512x64 | integrated |
+| `ui.hp_bar_fill` | ui | `assets/art/ui/kit/hp_bar_fill.png` | 256x40 | integrated |
+| `ui.shop_card_frame` | ui | `assets/art/ui/kit/shop_card_frame.png` | 256x320 | integrated |
+| `ui.slot_frame` | ui | `assets/art/ui/kit/slot_frame.png` | 128x128 | prepared |
+| `ui.slot_empty` | ui | `assets/art/ui/kit/slot_empty.png` | 128x128 | prepared |
+| `icon.hud.hp` | icon | `assets/art/ui/kit/hud_hp.png` | 64x64 | prepared |
+| `icon.hud.ammo` | icon | `assets/art/ui/kit/hud_ammo.png` | 64x64 | integrated |
+| `icon.hud.medkit` | icon | `assets/art/ui/kit/hud_medkit.png` | 64x64 | integrated |
+| `icon.hud.reload` | icon | `assets/art/ui/kit/hud_reload.png` | 64x64 | integrated |
+| `icon.hud.wave` | icon | `assets/art/ui/kit/hud_wave.png` | 64x64 | prepared |
+| `icon.hud.timer` | icon | `assets/art/ui/kit/hud_timer.png` | 64x64 | integrated |
+| `icon.hud.pause` | icon | `assets/art/ui/kit/hud_pause.png` | 64x64 | integrated |
+| `ui.stick_base` | ui_round | `assets/art/ui/kit/stick_base.png` | 256x256 | integrated |
+| `ui.stick_knob` | ui_round | `assets/art/ui/kit/stick_knob.png` | 128x128 | integrated |
+| `ui.btn_round` | ui_round | `assets/art/ui/kit/btn_round.png` | 128x128 | integrated |
+| `ui.btn_round_pressed` | ui_round | `assets/art/ui/kit/btn_round_pressed.png` | 128x128 | integrated |
+| `ui.divider` | ui | `assets/art/ui/kit/divider.png` | 512x16 | prepared |
+| `ui.title_banner` | ui | `assets/art/ui/kit/title_banner.png` | 768x128 | integrated |
+| `fx.muzzle.pistol` | fx | `assets/art/fx/weapons/muzzle_pistol.png` | 512x128 | integrated |
+| `fx.muzzle.smg` | fx | `assets/art/fx/weapons/muzzle_smg.png` | 512x128 | integrated |
+| `fx.muzzle.carbine` | fx | `assets/art/fx/weapons/muzzle_carbine.png` | 512x128 | integrated |
+| `fx.muzzle.shotgun` | fx | `assets/art/fx/weapons/muzzle_shotgun.png` | 512x128 | integrated |
+| `fx.muzzle.lmg` | fx | `assets/art/fx/weapons/muzzle_lmg.png` | 512x128 | integrated |
+| `fx.muzzle.marksman` | fx | `assets/art/fx/weapons/muzzle_marksman.png` | 512x128 | integrated |
+| `fx.flame_stream` | fx | `assets/art/fx/weapons/flame_stream.png` | 1152x128 | integrated |
+| `fx.tracer` | fx | `assets/art/fx/weapons/tracer.png` | 256x32 | integrated |
+| `fx.tracer_crit` | fx | `assets/art/fx/weapons/tracer_crit.png` | 256x40 | prepared |
+| `fx.impact.concrete` | fx | `assets/art/fx/weapons/impact_concrete.png` | 768x128 | integrated |
+| `fx.impact.metal` | fx | `assets/art/fx/weapons/impact_metal.png` | 768x128 | integrated |
+| `fx.impact.dirt` | fx | `assets/art/fx/weapons/impact_dirt.png` | 768x128 | integrated |
+| `fx.impact.flesh` | fx | `assets/art/fx/weapons/impact_flesh.png` | 768x128 | integrated |
+| `fx.impact.wood` | fx | `assets/art/fx/weapons/impact_wood.png` | 768x128 | integrated |
+| `fx.casing.pistol` | fx | `assets/art/fx/weapons/casing_pistol.png` | 32x32 | integrated |
+| `fx.casing.rifle` | fx | `assets/art/fx/weapons/casing_rifle.png` | 32x32 | integrated |
+| `fx.casing.shotgun` | fx | `assets/art/fx/weapons/casing_shotgun.png` | 32x32 | integrated |
+| `decal.blood_01` | decal | `assets/art/decals/blood_01.png` | 256x256 | integrated |
+| `decal.blood_02` | decal | `assets/art/decals/blood_02.png` | 256x256 | integrated |
+| `decal.blood_03` | decal | `assets/art/decals/blood_03.png` | 256x256 | integrated |
+| `decal.blood_04` | decal | `assets/art/decals/blood_04.png` | 256x256 | integrated |
+| `decal.blood_05` | decal | `assets/art/decals/blood_05.png` | 256x256 | integrated |
+| `decal.blood_06` | decal | `assets/art/decals/blood_06.png` | 256x256 | integrated |
+| `decal.acid_01` | decal | `assets/art/decals/acid_01.png` | 256x256 | integrated |
+| `decal.acid_02` | decal | `assets/art/decals/acid_02.png` | 256x256 | integrated |
+| `decal.acid_03` | decal | `assets/art/decals/acid_03.png` | 256x256 | integrated |
+| `decal.scorch_01` | decal | `assets/art/decals/scorch_01.png` | 256x256 | integrated |
+| `decal.scorch_02` | decal | `assets/art/decals/scorch_02.png` | 256x256 | integrated |
+| `decal.scorch_03` | decal | `assets/art/decals/scorch_03.png` | 256x256 | integrated |
+| `decal.crater_01` | decal | `assets/art/decals/crater_01.png` | 512x512 | integrated |
+| `decal.crater_02` | decal | `assets/art/decals/crater_02.png` | 512x512 | integrated |
+| `atm.fog_tile` | atmosphere | `assets/art/atmosphere/fog_tile.png` | 512x512 | integrated |
+| `atm.sawdust` | atmosphere | `assets/art/atmosphere/sawdust.png` | 512x64 | prepared |
+| `atm.steam_wisp` | atmosphere | `assets/art/atmosphere/steam_wisp.png` | 512x64 | prepared |
+| `atm.leaf` | atmosphere | `assets/art/atmosphere/leaf.png` | 512x64 | prepared |
+| `atm.light_spot` | atmosphere | `assets/art/atmosphere/light_spot.png` | 256x256 | integrated |
+| `fx.elite.swift` | fx | `assets/art/fx/elite/swift.png` | 768x128 | integrated |
+| `fx.elite.sturdy` | fx | `assets/art/fx/elite/sturdy.png` | 768x128 | integrated |
+| `fx.elite.unstable` | fx | `assets/art/fx/elite/unstable.png` | 768x128 | integrated |

@@ -175,7 +175,7 @@ func get_armor_frame(id: String, dir: String) -> Dictionary:
 
 ## Метаданные поставок арта (assets/art_meta/*.json): сокеты героя, хват/дуло оружия.
 var meta := {}
-const META_FILES := ["res://assets/art_meta/batch_02.json", "res://assets/art_meta/batch_04.json", "res://assets/art_meta/batch_05.json", "res://assets/art_meta/weapons.json"]
+const META_FILES := ["res://assets/art_meta/batch_02.json", "res://assets/art_meta/batch_04.json", "res://assets/art_meta/batch_05.json", "res://assets/art_meta/batch_06.json", "res://assets/art_meta/weapons.json"]
 
 
 func _load_meta() -> void:
@@ -304,6 +304,22 @@ func body_width(visual_id: String, dname: String) -> float:
 			var bb: Array = fr.get("bbox_px", [0, 0, 0, 0])
 			w = maxf(w, float(bb[2]) - float(bb[0]))
 	return w * float(a.get("world_scale", 0.5))
+
+
+## Частота кадров анимации из метаданных (fps_hint).
+func fps_hint(id: String, default_fps: float = 12.0) -> float:
+	if meta.has("assets") and meta.assets.has(id):
+		return float(meta.assets[id].get("fps_hint", default_fps))
+	return default_fps
+
+
+## Поля 9-slice из метаданных (left, top, right, bottom); пусто, если не задано.
+func nine_slice(id: String) -> Array:
+	if meta.has("assets") and meta.assets.has(id):
+		var n: Array = meta.assets[id].get("nine_slice_px", [])
+		if n.size() == 4:
+			return n
+	return []
 
 
 ## Смещение трупа относительно позиции актёра (мировые единицы) из метаданных партии 5.
