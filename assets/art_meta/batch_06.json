@@ -1,0 +1,1138 @@
+{
+  "schema_version": 1,
+  "batch": 6,
+  "status": "prepared",
+  "runtime_verified": false,
+  "base_commit": "b07edb4b51a124e72a6799a13cf0b593a97b4f8d",
+  "coordinate_origin": "top_left",
+  "bbox_format": "[left,top,right_exclusive,bottom_exclusive]",
+  "assets": {
+    "ui.panel_frame": {
+      "target_path": "res://assets/art/ui/kit/panel_frame.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        192
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        190
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.16447944006999124,
+      "upscaled": false,
+      "sha256": "f7f756dc726e1ef76e4bdbd8cfc0631df0d450f1ffbf2e530b573201e9abd584",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.1633362293657689,
+        0.16447944006999124
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        48,
+        48,
+        144,
+        144
+      ]
+    },
+    "ui.panel_small": {
+      "target_path": "res://assets/art/ui/kit/panel_small.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        2,
+        2,
+        126,
+        126
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1199,
+        1312
+      ],
+      "source_to_png_scale": 0.12168792934249265,
+      "upscaled": false,
+      "sha256": "a351c6ab3ee3ea582c1b17b34cea7defcd5290abf5a589d7488a4a90ba94e919",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.12003872216844143,
+        0.12168792934249265
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        32,
+        32,
+        96,
+        96
+      ]
+    },
+    "ui.btn_primary_normal": {
+      "target_path": "res://assets/art/ui/kit/btn_primary_normal.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.11152416356877323,
+      "upscaled": false,
+      "sha256": "8b00c731375e012fb59fd87a668c74255b6f8d7bc88daa9b4524341f153397a7",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.09302325581395349,
+        0.11152416356877323
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        20,
+        20,
+        172,
+        44
+      ]
+    },
+    "ui.btn_primary_hover": {
+      "target_path": "res://assets/art/ui/kit/btn_primary_hover.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.11090573012939002,
+      "upscaled": false,
+      "sha256": "d317105b516e59b3a947f4f71f95a1f588ff15ae13dbd72ff417809a1ecc8d17",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.09283950617283951,
+        0.11090573012939002
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        20,
+        20,
+        172,
+        44
+      ]
+    },
+    "ui.btn_primary_pressed": {
+      "target_path": "res://assets/art/ui/kit/btn_primary_pressed.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.11214953271028037,
+      "upscaled": false,
+      "sha256": "45087ffa2318afc877a8e0d43e8d772fa497d1fc98189edec0dfd8ae7dcc5eb7",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.09339294585196224,
+        0.11214953271028037
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        20,
+        20,
+        172,
+        44
+      ]
+    },
+    "ui.btn_primary_disabled": {
+      "target_path": "res://assets/art/ui/kit/btn_primary_disabled.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.11152416356877323,
+      "upscaled": false,
+      "sha256": "2443143a1766c55f469ceb648d9eebc00573d9bfcea93de37216be4e3a4774a0",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.09339294585196224,
+        0.11152416356877323
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        20,
+        20,
+        172,
+        44
+      ]
+    },
+    "ui.btn_secondary_normal": {
+      "target_path": "res://assets/art/ui/kit/btn_secondary_normal.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.12738853503184713,
+      "upscaled": false,
+      "sha256": "75666d76798e292c7cfbf12b7fa552eef15fde00da4af4a6b87239a34e5d9957",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.09330024813895782,
+        0.12738853503184713
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        20,
+        20,
+        172,
+        44
+      ]
+    },
+    "ui.btn_secondary_hover": {
+      "target_path": "res://assets/art/ui/kit/btn_secondary_hover.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.1271186440677966,
+      "upscaled": false,
+      "sha256": "fa327792c8eccf5e440f95cb2ddfec8cf94e01ac83d6800e1e85b84063f5186e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.09311540366518078,
+        0.1271186440677966
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        20,
+        20,
+        172,
+        44
+      ]
+    },
+    "ui.btn_secondary_pressed": {
+      "target_path": "res://assets/art/ui/kit/btn_secondary_pressed.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.1276595744680851,
+      "upscaled": false,
+      "sha256": "7a9be6f6206d5cb3f13fedb65aa46ca85722fd94db9907e4819ee16b934d01d3",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.09293129016312407,
+        0.1276595744680851
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        20,
+        20,
+        172,
+        44
+      ]
+    },
+    "ui.btn_secondary_disabled": {
+      "target_path": "res://assets/art/ui/kit/btn_secondary_disabled.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.1276595744680851,
+      "upscaled": false,
+      "sha256": "f90e700014559535b83b2c51b88931b1160dc2c47ceab7f413a6b8b554e3325d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.09311540366518078,
+        0.1276595744680851
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        20,
+        20,
+        172,
+        44
+      ]
+    },
+    "ui.hp_bar_frame": {
+      "target_path": "res://assets/art/ui/kit/hp_bar_frame.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        510,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.24121557454890788,
+      "upscaled": false,
+      "sha256": "7cafa1377ef1057c00d4f3244af886ab0b4498224fad68d8f498b68d799e0c90",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.24121557454890788,
+        0.23529411764705882
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        24,
+        24,
+        488,
+        40
+      ],
+      "fill_rect_px": [
+        12,
+        12,
+        500,
+        52
+      ]
+    },
+    "ui.hp_bar_fill": {
+      "target_path": "res://assets/art/ui/kit/hp_bar_fill.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        40
+      ],
+      "bbox_px": [
+        0,
+        2,
+        256,
+        38
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.20224719101123595,
+      "upscaled": false,
+      "sha256": "e4670b851430e04ec282558b2b248cfa0a628b36ea78b2d11b9d102ebd9bbcb0",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.12030075187969924,
+        0.20224719101123595
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "seamless_axes": "x"
+    },
+    "ui.shop_card_frame": {
+      "target_path": "res://assets/art/ui/kit/shop_card_frame.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        320
+      ],
+      "bbox_px": [
+        2,
+        2,
+        254,
+        318
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1122,
+        1402
+      ],
+      "source_to_png_scale": 0.27571115973741794,
+      "upscaled": false,
+      "sha256": "89a4a3790eeb6b92f272bcb096c1f349a822d5582d1f80cb39c8cc59b986fe39",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.27571115973741794,
+        0.2528
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        40,
+        40,
+        216,
+        280
+      ]
+    },
+    "ui.slot_frame": {
+      "target_path": "res://assets/art/ui/kit/slot_frame.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        2,
+        2,
+        126,
+        126
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.10634648370497427,
+      "upscaled": false,
+      "sha256": "378319d3311437fa89ad6754f0f31f47c8eb04d09d10bc9e807a5284072a0953",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.1054421768707483,
+        0.10634648370497427
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        24,
+        24,
+        104,
+        104
+      ]
+    },
+    "ui.slot_empty": {
+      "target_path": "res://assets/art/ui/kit/slot_empty.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        2,
+        2,
+        126,
+        126
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.1099290780141844,
+      "upscaled": false,
+      "sha256": "dbec8afd50c98e02a5c5a120bd9e66beec0063e05022da3dd785b3015ea5ee90",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.10983170947741364,
+        0.1099290780141844
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        24,
+        24,
+        104,
+        104
+      ]
+    },
+    "icon.hud.hp": {
+      "target_path": "res://assets/art/ui/kit/hud_hp.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        64,
+        64
+      ],
+      "bbox_px": [
+        15,
+        8,
+        48,
+        56
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.040336134453781515,
+      "upscaled": false,
+      "sha256": "f469a52bac1e9cd6d63683fddbbc066dd5f90bd1a632e8312dbef626944c9516",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.hud.ammo": {
+      "target_path": "res://assets/art/ui/kit/hud_ammo.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        64,
+        64
+      ],
+      "bbox_px": [
+        21,
+        8,
+        42,
+        56
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.041884816753926704,
+      "upscaled": false,
+      "sha256": "68b6a4cf5d75daa6b7722cb57874938bd0f8afa20046c0f8c54aa655961eac25",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.hud.medkit": {
+      "target_path": "res://assets/art/ui/kit/hud_medkit.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        64,
+        64
+      ],
+      "bbox_px": [
+        8,
+        10,
+        56,
+        54
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.05245901639344262,
+      "upscaled": false,
+      "sha256": "65b84b155a5c449c59f9c355ed59aaf72718b1598b52b5a9493f658b95f27b1a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.hud.reload": {
+      "target_path": "res://assets/art/ui/kit/hud_reload.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        64,
+        64
+      ],
+      "bbox_px": [
+        9,
+        8,
+        54,
+        56
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.04780876494023904,
+      "upscaled": false,
+      "sha256": "e991e9a0b17385ad40cf4a20abc6da1856c811a5a3b2e85d7bcb4b998cff25da",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.hud.wave": {
+      "target_path": "res://assets/art/ui/kit/hud_wave.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        64,
+        64
+      ],
+      "bbox_px": [
+        8,
+        11,
+        56,
+        53
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.04371584699453552,
+      "upscaled": false,
+      "sha256": "444480c6b6f5d0656f171919d5be4fe7812c3165e5a8d4e3010a626632fb79bd",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.hud.timer": {
+      "target_path": "res://assets/art/ui/kit/hud_timer.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        64,
+        64
+      ],
+      "bbox_px": [
+        14,
+        8,
+        49,
+        56
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.039603960396039604,
+      "upscaled": false,
+      "sha256": "ee8c314b51a825745579b91867ba294d72cf0c6d2ff5d9be254b99f4c778355a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.hud.pause": {
+      "target_path": "res://assets/art/ui/kit/hud_pause.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        64,
+        64
+      ],
+      "bbox_px": [
+        13,
+        8,
+        51,
+        56
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.05574912891986063,
+      "upscaled": false,
+      "sha256": "c68c7218d2611f4407fde3628be1cc92d3ebb087719c25aa5399c4f653153852",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "ui.stick_base": {
+      "target_path": "res://assets/art/ui/kit/stick_base.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        6,
+        5,
+        249,
+        251
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.22363636363636363,
+      "upscaled": false,
+      "sha256": "53e89e245d748fa75e36c4cded027a6bef4e19dc4edf33078932edb113a11554",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "center_alpha": 224
+    },
+    "ui.stick_knob": {
+      "target_path": "res://assets/art/ui/kit/stick_knob.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        6,
+        5,
+        121,
+        123
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.11291866028708133,
+      "upscaled": false,
+      "sha256": "c8766d20216e7f5620fe2e4b42cd5107c2f22ffdfffce62c1d2c92818651d5b6",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "center_alpha": 224
+    },
+    "ui.btn_round": {
+      "target_path": "res://assets/art/ui/kit/btn_round.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        6,
+        5,
+        121,
+        123
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.12004069175991862,
+      "upscaled": false,
+      "sha256": "57bbd67756f21fb3e0869aa7293fb649e85d014929510f472d29e0d27b96b7d4",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "center_alpha": 224
+    },
+    "ui.btn_round_pressed": {
+      "target_path": "res://assets/art/ui/kit/btn_round_pressed.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        6,
+        5,
+        122,
+        123
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.11090225563909774,
+      "upscaled": false,
+      "sha256": "39f54e2363d8b5f9098fe4caf6584ee117079cb764c6d6a86ff5654465b94ba5",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "center_alpha": 224
+    },
+    "ui.divider": {
+      "target_path": "res://assets/art/ui/kit/divider.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        16
+      ],
+      "bbox_px": [
+        0,
+        2,
+        512,
+        14
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.4,
+      "upscaled": false,
+      "sha256": "925e9bceef3f5bd616326e0c387e9dc94ab958d8d4d0c01a7af0835d19371892",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.23725671918443003,
+        0.4
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "seamless_axes": "x"
+    },
+    "ui.title_banner": {
+      "target_path": "res://assets/art/ui/kit/title_banner.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        2,
+        2,
+        766,
+        126
+      ],
+      "pivot_px": null,
+      "world_scale": 1.0,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.35969868173258,
+      "upscaled": false,
+      "sha256": "4c1491dfa818f91bf2107716a675ac365db69195b30f68a8b98aefd1ff7e4a7b",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.35969868173258,
+        0.32891246684350134
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        48,
+        32,
+        48,
+        32
+      ],
+      "center_alpha": 224,
+      "nine_slice_edge_mode": "stretch",
+      "content_rect_px": [
+        48,
+        32,
+        720,
+        96
+      ]
+    }
+  },
+  "priorities": {
+    "1": {
+      "status": "prepared",
+      "png_count": 28,
+      "runtime_verified": false
+    }
+  },
+  "disputed": []
+}

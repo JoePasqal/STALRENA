@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 184,
+  "asset_count": 212,
   "assets": [
     {
       "id": "hero.body",
@@ -3319,6 +3319,460 @@
       ],
       "has_alpha": true,
       "note": "Дополнительный foreground Android adaptive icon из note app.icon: 432×432 RGBA, прозрачный фон, главный портрет в центральной зоне 288×288. Запись явно добавлена в партии 5."
+    },
+    {
+      "id": "ui.panel_frame",
+      "target_path": "res://assets/art/ui/kit/panel_frame.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        192,
+        192
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "id": "ui.panel_small",
+      "target_path": "res://assets/art/ui/kit/panel_small.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        32,
+        32,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "ui.btn_primary_normal",
+      "target_path": "res://assets/art/ui/kit/btn_primary_normal.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        192,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "ui.btn_primary_hover",
+      "target_path": "res://assets/art/ui/kit/btn_primary_hover.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        192,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "ui.btn_primary_pressed",
+      "target_path": "res://assets/art/ui/kit/btn_primary_pressed.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        192,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "ui.btn_primary_disabled",
+      "target_path": "res://assets/art/ui/kit/btn_primary_disabled.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        192,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "ui.btn_secondary_normal",
+      "target_path": "res://assets/art/ui/kit/btn_secondary_normal.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        192,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "ui.btn_secondary_hover",
+      "target_path": "res://assets/art/ui/kit/btn_secondary_hover.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        192,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "ui.btn_secondary_pressed",
+      "target_path": "res://assets/art/ui/kit/btn_secondary_pressed.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        192,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "ui.btn_secondary_disabled",
+      "target_path": "res://assets/art/ui/kit/btn_secondary_disabled.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        192,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "ui.hp_bar_frame",
+      "target_path": "res://assets/art/ui/kit/hp_bar_frame.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "ui.hp_bar_fill",
+      "target_path": "res://assets/art/ui/kit/hp_bar_fill.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        40
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "ui.shop_card_frame",
+      "target_path": "res://assets/art/ui/kit/shop_card_frame.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        320
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        40,
+        40,
+        40,
+        40
+      ]
+    },
+    {
+      "id": "ui.slot_frame",
+      "target_path": "res://assets/art/ui/kit/slot_frame.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "ui.slot_empty",
+      "target_path": "res://assets/art/ui/kit/slot_empty.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "icon.hud.hp",
+      "target_path": "res://assets/art/ui/kit/hud_hp.png",
+      "kind": "icon",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        64,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "icon.hud.ammo",
+      "target_path": "res://assets/art/ui/kit/hud_ammo.png",
+      "kind": "icon",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        64,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "icon.hud.medkit",
+      "target_path": "res://assets/art/ui/kit/hud_medkit.png",
+      "kind": "icon",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        64,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "icon.hud.reload",
+      "target_path": "res://assets/art/ui/kit/hud_reload.png",
+      "kind": "icon",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        64,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "icon.hud.wave",
+      "target_path": "res://assets/art/ui/kit/hud_wave.png",
+      "kind": "icon",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        64,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "icon.hud.timer",
+      "target_path": "res://assets/art/ui/kit/hud_timer.png",
+      "kind": "icon",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        64,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "icon.hud.pause",
+      "target_path": "res://assets/art/ui/kit/hud_pause.png",
+      "kind": "icon",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        64,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "ui.stick_base",
+      "target_path": "res://assets/art/ui/kit/stick_base.png",
+      "kind": "ui_round",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "ui.stick_knob",
+      "target_path": "res://assets/art/ui/kit/stick_knob.png",
+      "kind": "ui_round",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "ui.btn_round",
+      "target_path": "res://assets/art/ui/kit/btn_round.png",
+      "kind": "ui_round",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "ui.btn_round_pressed",
+      "target_path": "res://assets/art/ui/kit/btn_round_pressed.png",
+      "kind": "ui_round",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "ui.divider",
+      "target_path": "res://assets/art/ui/kit/divider.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        16
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0
+    },
+    {
+      "id": "ui.title_banner",
+      "target_path": "res://assets/art/ui/kit/title_banner.png",
+      "kind": "ui",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "nine_slice_px": [
+        48,
+        32,
+        48,
+        32
+      ]
     }
   ]
 }
