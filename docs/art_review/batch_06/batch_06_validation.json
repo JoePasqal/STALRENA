@@ -1,8 +1,8 @@
 {
   "batch": 6,
   "status": "passed",
-  "png_count": 28,
-  "nonempty_unique_frames": 0,
+  "png_count": 45,
+  "nonempty_unique_frames": 60,
   "exact_rgba_canvases": true,
   "metadata_hashes_bbox_alpha": true,
   "no_upscaling": true,
@@ -36,6 +36,23 @@
     "ui.btn_round",
     "ui.btn_round_pressed",
     "ui.divider",
-    "ui.title_banner"
+    "ui.title_banner",
+    "fx.muzzle.pistol",
+    "fx.muzzle.smg",
+    "fx.muzzle.carbine",
+    "fx.muzzle.shotgun",
+    "fx.muzzle.lmg",
+    "fx.muzzle.marksman",
+    "fx.flame_stream",
+    "fx.tracer",
+    "fx.tracer_crit",
+    "fx.impact.concrete",
+    "fx.impact.metal",
+    "fx.impact.dirt",
+    "fx.impact.flesh",
+    "fx.impact.wood",
+    "fx.casing.pistol",
+    "fx.casing.rifle",
+    "fx.casing.shotgun"
   ]
 }

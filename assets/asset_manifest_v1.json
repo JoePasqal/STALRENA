@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 212,
+  "asset_count": 229,
   "assets": [
     {
       "id": "hero.body",
@@ -3772,6 +3772,367 @@
         32,
         48,
         32
+      ]
+    },
+    {
+      "id": "fx.muzzle.pistol",
+      "target_path": "res://assets/art/fx/weapons/muzzle_pistol.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.3,
+      "pivot_px": [
+        16,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 4,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.muzzle.smg",
+      "target_path": "res://assets/art/fx/weapons/muzzle_smg.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.3,
+      "pivot_px": [
+        16,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 4,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.muzzle.carbine",
+      "target_path": "res://assets/art/fx/weapons/muzzle_carbine.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.3,
+      "pivot_px": [
+        16,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 4,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.muzzle.shotgun",
+      "target_path": "res://assets/art/fx/weapons/muzzle_shotgun.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.3,
+      "pivot_px": [
+        16,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 4,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.muzzle.lmg",
+      "target_path": "res://assets/art/fx/weapons/muzzle_lmg.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.3,
+      "pivot_px": [
+        16,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 4,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.muzzle.marksman",
+      "target_path": "res://assets/art/fx/weapons/muzzle_marksman.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.3,
+      "pivot_px": [
+        16,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 4,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.flame_stream",
+      "target_path": "res://assets/art/fx/weapons/flame_stream.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1152,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        16,
+        64
+      ],
+      "frame_px": [
+        192,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.tracer",
+      "target_path": "res://assets/art/fx/weapons/tracer.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        32
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        235,
+        15
+      ]
+    },
+    {
+      "id": "fx.tracer_crit",
+      "target_path": "res://assets/art/fx/weapons/tracer_crit.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        40
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        223,
+        19
+      ]
+    },
+    {
+      "id": "fx.impact.concrete",
+      "target_path": "res://assets/art/fx/weapons/impact_concrete.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.impact.metal",
+      "target_path": "res://assets/art/fx/weapons/impact_metal.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.impact.dirt",
+      "target_path": "res://assets/art/fx/weapons/impact_dirt.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.impact.flesh",
+      "target_path": "res://assets/art/fx/weapons/impact_flesh.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.impact.wood",
+      "target_path": "res://assets/art/fx/weapons/impact_wood.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.casing.pistol",
+      "target_path": "res://assets/art/fx/weapons/casing_pistol.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        32,
+        32
+      ],
+      "has_alpha": true,
+      "world_scale": 0.25,
+      "pivot_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "fx.casing.rifle",
+      "target_path": "res://assets/art/fx/weapons/casing_rifle.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        32,
+        32
+      ],
+      "has_alpha": true,
+      "world_scale": 0.25,
+      "pivot_px": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "fx.casing.shotgun",
+      "target_path": "res://assets/art/fx/weapons/casing_shotgun.png",
+      "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        32,
+        32
+      ],
+      "has_alpha": true,
+      "world_scale": 0.25,
+      "pivot_px": [
+        16,
+        16
       ]
     }
   ]

@@ -1125,12 +1125,1902 @@
         720,
         96
       ]
+    },
+    "fx.muzzle.pistol": {
+      "target_path": "res://assets/art/fx/weapons/muzzle_pistol.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        128
+      ],
+      "bbox_px": [
+        15,
+        20,
+        466,
+        99
+      ],
+      "pivot_px": [
+        16,
+        64
+      ],
+      "world_scale": 0.3,
+      "source_size_px": [
+        1261,
+        1247
+      ],
+      "source_to_png_scale": 0.23620309050772628,
+      "upscaled": false,
+      "sha256": "f8166f41f0bfcd30c347bdc331da6318dc0a703a850aba155674ca7cc0bbeaff",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            15,
+            51,
+            55,
+            75
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "a7dab4266edfa6b0f4edad99e32ebcafec03c63c06c8fcffc227e1ca4538f010",
+          "source_anchor_px": [
+            94,
+            347.0
+          ],
+          "registration_offset_px": [
+            -6,
+            -18
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            15,
+            20,
+            123,
+            99
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "db12680fe398471ea9eedb25d3ebc79d9986ae7e0d7d886811e4e0aaeb0134f8",
+          "source_anchor_px": [
+            110,
+            347.0
+          ],
+          "registration_offset_px": [
+            -10,
+            -18
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            15,
+            30,
+            106,
+            87
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "7b36a212c0d862f47071acab60f883ddc6e4cf0fcdeaec5a845afafd02833944",
+          "source_anchor_px": [
+            94,
+            331.0
+          ],
+          "registration_offset_px": [
+            -6,
+            -14
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            15,
+            45,
+            82,
+            77
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "ed3498f33daff09be5192957fed06995ed02343651871696e26e7b6b4ffdf1ee",
+          "source_anchor_px": [
+            110,
+            330.0
+          ],
+          "registration_offset_px": [
+            -10,
+            -14
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 4,
+      "frame_origin_px": [
+        16,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 60,
+      "source_grid": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "muzzle_anchor_px": [
+        16,
+        64
+      ]
+    },
+    "fx.muzzle.smg": {
+      "target_path": "res://assets/art/fx/weapons/muzzle_smg.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        128
+      ],
+      "bbox_px": [
+        15,
+        21,
+        460,
+        99
+      ],
+      "pivot_px": [
+        16,
+        64
+      ],
+      "world_scale": 0.3,
+      "source_size_px": [
+        1263,
+        1246
+      ],
+      "source_to_png_scale": 0.20857699805068225,
+      "upscaled": false,
+      "sha256": "55a856629edcf232e461058092cfd620528d218e77cc756e6b51d26efa65c55d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            15,
+            50,
+            54,
+            77
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "c37ae47c6c99378928fec30d822d924651a45ac06da26f98bc110970f37a0b27",
+          "source_anchor_px": [
+            92,
+            340.0
+          ],
+          "registration_offset_px": [
+            -3,
+            -7
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            16,
+            21,
+            123,
+            99
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "5e796dd3077d583930202eeccc856f57f475a7cb5c224cc8e46dc37da3c0814f",
+          "source_anchor_px": [
+            59,
+            341.0
+          ],
+          "registration_offset_px": [
+            4,
+            -7
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            15,
+            35,
+            102,
+            90
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "23f729637e4e90172ba2ee86fa87be5298d4b79bc38883c035fe6a5eb972e24e",
+          "source_anchor_px": [
+            92,
+            317.0
+          ],
+          "registration_offset_px": [
+            -3,
+            -2
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            15,
+            46,
+            76,
+            76
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "f6ed80a95454a153853582f22a3b29f3a53c2bdba03d70b3000ce342ee3b61e3",
+          "source_anchor_px": [
+            66,
+            317.0
+          ],
+          "registration_offset_px": [
+            2,
+            -2
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 4,
+      "frame_origin_px": [
+        16,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 60,
+      "source_grid": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "muzzle_anchor_px": [
+        16,
+        64
+      ]
+    },
+    "fx.muzzle.carbine": {
+      "target_path": "res://assets/art/fx/weapons/muzzle_carbine.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        128
+      ],
+      "bbox_px": [
+        15,
+        13,
+        491,
+        108
+      ],
+      "pivot_px": [
+        16,
+        64
+      ],
+      "world_scale": 0.3,
+      "source_size_px": [
+        1312,
+        1199
+      ],
+      "source_to_png_scale": 0.20265151515151514,
+      "upscaled": false,
+      "sha256": "b0b9aea5a01a94d88992f18f03024c1b670c5c5c765b56cc1225a5dc1855defa",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            15,
+            42,
+            63,
+            82
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "08fd30bc4058cb155e8256ddb25f457abbd01dcdb978278a7036815ece17c0dc",
+          "source_anchor_px": [
+            88,
+            336.0
+          ],
+          "registration_offset_px": [
+            -2,
+            -4
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            15,
+            13,
+            123,
+            108
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "f8436be820b6b916d40ca70efa69efe8f11ea52c553db922eb9315eda064c849",
+          "source_anchor_px": [
+            78,
+            335.0
+          ],
+          "registration_offset_px": [
+            0,
+            -4
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            15,
+            22,
+            108,
+            94
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "e98e0190c545e5302270c1774816dbd915acdb6cc5ac450037833f019889d7a9",
+          "source_anchor_px": [
+            88,
+            319.0
+          ],
+          "registration_offset_px": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            15,
+            37,
+            107,
+            84
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "f48376038662bf19b3bced1613ce712b2790cb3ec9e789ca6998126b7436c6fc",
+          "source_anchor_px": [
+            79,
+            318.0
+          ],
+          "registration_offset_px": [
+            0,
+            0
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 4,
+      "frame_origin_px": [
+        16,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 60,
+      "source_grid": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "muzzle_anchor_px": [
+        16,
+        64
+      ]
+    },
+    "fx.muzzle.shotgun": {
+      "target_path": "res://assets/art/fx/weapons/muzzle_shotgun.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        128
+      ],
+      "bbox_px": [
+        16,
+        10,
+        478,
+        104
+      ],
+      "pivot_px": [
+        16,
+        64
+      ],
+      "world_scale": 0.3,
+      "source_size_px": [
+        1262,
+        1246
+      ],
+      "source_to_png_scale": 0.20656370656370657,
+      "upscaled": false,
+      "sha256": "91d051b7faecb3e626a62520b66f08d781a4a7c72cde7c087c5214cd04c8bf1c",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            16,
+            42,
+            59,
+            78
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "6eb7c5d4a366e1c70b3a567ee60ac49aac48ed608378fd85955340559503c01d",
+          "source_anchor_px": [
+            93,
+            344.0
+          ],
+          "registration_offset_px": [
+            -3,
+            -7
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            15,
+            10,
+            123,
+            104
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "4403264a46dc7e36a80126a7bde6ff75af8dfafd661902f222b4fa905cd413ae",
+          "source_anchor_px": [
+            63,
+            342.0
+          ],
+          "registration_offset_px": [
+            3,
+            -7
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            16,
+            22,
+            109,
+            93
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "70b21c77e0cceb316e30f07f52b8b8467f1784e0a854e3f3657932758d809452",
+          "source_anchor_px": [
+            93,
+            329.0
+          ],
+          "registration_offset_px": [
+            -3,
+            -4
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            16,
+            43,
+            94,
+            84
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "dac3146db2e351fe95a14e8b09796bd6af0222a56a7fad1dcff7067d14dfdc9e",
+          "source_anchor_px": [
+            64,
+            330.0
+          ],
+          "registration_offset_px": [
+            3,
+            -4
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 4,
+      "frame_origin_px": [
+        16,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 60,
+      "source_grid": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "muzzle_anchor_px": [
+        16,
+        64
+      ]
+    },
+    "fx.muzzle.lmg": {
+      "target_path": "res://assets/art/fx/weapons/muzzle_lmg.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        128
+      ],
+      "bbox_px": [
+        13,
+        14,
+        476,
+        113
+      ],
+      "pivot_px": [
+        16,
+        64
+      ],
+      "world_scale": 0.3,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.18673647469458987,
+      "upscaled": false,
+      "sha256": "2e8d5089f23668b3af7e87d4c299028db24c099684b1a39937927fb537ddfe79",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            13,
+            42,
+            74,
+            84
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "703609d36475ef147734597c1a04fa6e2b5a5b2381b32909dec6b64732bc76b9",
+          "source_anchor_px": [
+            79,
+            330.0
+          ],
+          "registration_offset_px": [
+            1,
+            2
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            14,
+            14,
+            123,
+            113
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "3b209e3b92f0c17182c5c98664ff2ac094c7982fb8baa85ad85158a3c49796ff",
+          "source_anchor_px": [
+            50,
+            329.0
+          ],
+          "registration_offset_px": [
+            7,
+            3
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            14,
+            28,
+            103,
+            94
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "1fdb4db27ca350a248d22b47d186fcd8c95d6bd0be349a45d1f5ed8c8860a048",
+          "source_anchor_px": [
+            76,
+            327.0
+          ],
+          "registration_offset_px": [
+            2,
+            3
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            14,
+            34,
+            92,
+            82
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "cc0125c9e2605839cf8e1284e2d66414fc86916e813903a17f57f204284315cf",
+          "source_anchor_px": [
+            60,
+            331.0
+          ],
+          "registration_offset_px": [
+            5,
+            2
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 4,
+      "frame_origin_px": [
+        16,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 60,
+      "source_grid": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "muzzle_anchor_px": [
+        16,
+        64
+      ]
+    },
+    "fx.muzzle.marksman": {
+      "target_path": "res://assets/art/fx/weapons/muzzle_marksman.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        128
+      ],
+      "bbox_px": [
+        5,
+        44,
+        459,
+        83
+      ],
+      "pivot_px": [
+        16,
+        64
+      ],
+      "world_scale": 0.3,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.12790697674418605,
+      "upscaled": false,
+      "sha256": "4e5e840c552a0ffb0d991784e063da50fa426963c872d0557f731298994b8c08",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            5,
+            53,
+            48,
+            72
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "cd0dc29d7452e66e36bc93ce794082e75d13330ad8e94fb44ab5e2086064acc3",
+          "source_anchor_px": [
+            86,
+            279.0
+          ],
+          "registration_offset_px": [
+            5,
+            28
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            15,
+            44,
+            101,
+            83
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "841d827802f2ea6b1349f1b7d59c7e6c273e207a9af51388f8e13373f280df44",
+          "source_anchor_px": [
+            73,
+            275.0
+          ],
+          "registration_offset_px": [
+            7,
+            29
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            14,
+            49,
+            85,
+            76
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "1e64dbcbb0511c99537bdfafe9b19aad2e42fce0fe59b9fa71f8aae6e3182fc3",
+          "source_anchor_px": [
+            86,
+            252.0
+          ],
+          "registration_offset_px": [
+            5,
+            32
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            15,
+            54,
+            75,
+            72
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "3435bb99f00ef3edc71b102107cd3ab306167ffd80e0e3d9178ca32f3591b491",
+          "source_anchor_px": [
+            86,
+            256.0
+          ],
+          "registration_offset_px": [
+            5,
+            31
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 4,
+      "frame_origin_px": [
+        16,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 60,
+      "source_grid": [
+        2,
+        2
+      ],
+      "direction": "right",
+      "muzzle_anchor_px": [
+        16,
+        64
+      ]
+    },
+    "fx.flame_stream": {
+      "target_path": "res://assets/art/fx/weapons/flame_stream.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        1152,
+        128
+      ],
+      "bbox_px": [
+        14,
+        10,
+        1147,
+        100
+      ],
+      "pivot_px": [
+        16,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.36,
+      "upscaled": false,
+      "sha256": "4dff475454d9d9f1a95df2f5098df9c49281cf664deac243770b5ffe1b36e3e4",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        192,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            14,
+            11,
+            186,
+            98
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "cea3eda50fb8dec02b392485effb3e41294bf133f6a5d236f571b0f1e66b8589",
+          "source_anchor_px": [
+            24,
+            267.0
+          ],
+          "registration_offset_px": [
+            7,
+            -32
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            15,
+            12,
+            186,
+            100
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "bbbfe289dea8828f7162d4162e27c23ce3a89830361a47d6bd4a9132a4c31d0b",
+          "source_anchor_px": [
+            23,
+            267.0
+          ],
+          "registration_offset_px": [
+            8,
+            -32
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            14,
+            11,
+            186,
+            100
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "eacf20ebcb9eb61161498527ec9dab5cf1a30d9d47dcdc19cafff9408f854dfd",
+          "source_anchor_px": [
+            25,
+            267.0
+          ],
+          "registration_offset_px": [
+            7,
+            -32
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            14,
+            11,
+            185,
+            99
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "252147d9dae3bd3a8c983d688dde38d7a13a8d429463ab2774ed85c26f2a89a9",
+          "source_anchor_px": [
+            24,
+            267.0
+          ],
+          "registration_offset_px": [
+            7,
+            -32
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            14,
+            10,
+            187,
+            100
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "0cf4cbfe298fa243cb925c86b311da16c8f79a322452fcc67f13091a29e253d0",
+          "source_anchor_px": [
+            24,
+            267.0
+          ],
+          "registration_offset_px": [
+            7,
+            -32
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            14,
+            10,
+            187,
+            98
+          ],
+          "pivot_px": [
+            16,
+            64
+          ],
+          "rgba_sha256": "42d6e9b1a4beebbcf35155c319634bb7f8bb9991488cc8a1f4030dd637bd24f8",
+          "source_anchor_px": [
+            25,
+            267.0
+          ],
+          "registration_offset_px": [
+            7,
+            -32
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 6,
+      "frame_origin_px": [
+        16,
+        64
+      ],
+      "loop": true,
+      "fps_hint": 12,
+      "source_grid": [
+        3,
+        2
+      ],
+      "direction": "right",
+      "muzzle_anchor_px": [
+        16,
+        64
+      ]
+    },
+    "fx.tracer": {
+      "target_path": "res://assets/art/fx/weapons/tracer.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        32
+      ],
+      "bbox_px": [
+        14,
+        8,
+        243,
+        24
+      ],
+      "pivot_px": [
+        235,
+        15
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.11940298507462686,
+      "upscaled": false,
+      "sha256": "6e383146c091b51f5629a1b7f6b273a17d6dfd34fb9276a252953cd6398407d5",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "direction": "right",
+      "head_px": [
+        235,
+        15
+      ]
+    },
+    "fx.tracer_crit": {
+      "target_path": "res://assets/art/fx/weapons/tracer_crit.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        40
+      ],
+      "bbox_px": [
+        16,
+        8,
+        240,
+        32
+      ],
+      "pivot_px": [
+        223,
+        19
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.11162790697674418,
+      "upscaled": false,
+      "sha256": "1a5cc6e5db8b29754e4d2d8022284c5fa7ac4c15175b2c00cdc3bf4b821941a3",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "direction": "right",
+      "head_px": [
+        223,
+        19
+      ]
+    },
+    "fx.impact.concrete": {
+      "target_path": "res://assets/art/fx/weapons/impact_concrete.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        51,
+        12,
+        745,
+        116
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.2265625,
+      "upscaled": false,
+      "sha256": "e0700528c27c0f293273a405640fbb465290a2dbf16218ccf156d8afedc002d6",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            51,
+            50,
+            77,
+            76
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "69461c769c8b097d51d5a59321be7ee5bf3af999042ce15bba53fcdf0c54af8c"
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            34,
+            27,
+            96,
+            95
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "df6aee2c23e2b1d2b17fab3f610890092aaa148eb0a61710f07d43977caeb637"
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            16,
+            12,
+            115,
+            113
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "27c66e2f565e4fa79022124f063f5fb4f9195cc8b9a1b5af90a93ed2b5f25554"
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            13,
+            13,
+            117,
+            116
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "51172f8e35037846e9a3b56552f8d53b4b6205d37c40348e46688c5739eb79e3"
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            13,
+            18,
+            109,
+            108
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "edb31808e506cc644fb382f76379e97da9ea4be18fb18c6077504f4ebdaa37fa"
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            24,
+            26,
+            105,
+            98
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "09485df74fa482963cee497eab67db66c91fa0d23f96de8e5d3c31a2ab0a46a7"
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 6,
+      "frame_origin_px": [
+        64,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 22,
+      "source_grid": [
+        3,
+        2
+      ]
+    },
+    "fx.impact.metal": {
+      "target_path": "res://assets/art/fx/weapons/impact_metal.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        55,
+        15,
+        744,
+        112
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.2265625,
+      "upscaled": false,
+      "sha256": "60090a37f4334496acb115c1ab5f7bd1c892aced522f6327bed1e300a4236c43",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            55,
+            56,
+            78,
+            76
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "be63c225badac48846fa7bd99610b305d7dac21e5982c08d428a173d60f0b8a5"
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            32,
+            31,
+            94,
+            94
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "b86693fb3b4236cf8ba106b3dcbeafd0caaeb4e682168d407dccd8ddd8cb1855"
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            17,
+            17,
+            112,
+            112
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "ef3a68a999d50f503db85503b719bdc937b9516f2792e6d9034e1a8893bb81ca"
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            17,
+            15,
+            112,
+            107
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "ca44affa28408020d6e0702956b914cccabdad99e632408cd86f08e2bf017dcd"
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            29,
+            24,
+            109,
+            102
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "80d4817855e4da3f1a625fb3567958217eb8b6b289e596fea72eef7bcd3643e5"
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            29,
+            34,
+            104,
+            98
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "3d4664042a74e0b8619e5553cd594b81358cb517ef754d9527750f7382fc2300"
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 6,
+      "frame_origin_px": [
+        64,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 22,
+      "source_grid": [
+        3,
+        2
+      ]
+    },
+    "fx.impact.dirt": {
+      "target_path": "res://assets/art/fx/weapons/impact_dirt.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        55,
+        19,
+        733,
+        109
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.2265625,
+      "upscaled": false,
+      "sha256": "370db9036e95b6961dd02a7769ca8fbca268fe0dc3bf92c74f61e0ea7ca94398",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            55,
+            53,
+            76,
+            76
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "586eae6a2b3e0fc6b5dc194981fd9800a168a74172dec0ff4df0aa4b0e258188"
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            36,
+            35,
+            92,
+            90
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "f9e670a79aec4e3f602e7aa5d2fee762dc4f0b0f5bb1d7925d96967c54bd2195"
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            16,
+            22,
+            110,
+            104
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "4e13b37549161812bbc0d8df22e7e54ad310287e2c3102115dfe21a59cf55865"
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            16,
+            19,
+            113,
+            109
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "384d98cbdbf9e686ba92262edc03dc7f7c0e22633a1d7731c2d9df7db096763d"
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            18,
+            25,
+            107,
+            104
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "50f43df1d4c9209af54dd5911efd9beba1abf67228652fd6b7d44b9374ce77c4"
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            25,
+            46,
+            93,
+            94
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "2c11ffc32ac96df68c77197aec9c88c6f5f9620e2717b7f2f42975044fe44bb9"
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 6,
+      "frame_origin_px": [
+        64,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 22,
+      "source_grid": [
+        3,
+        2
+      ]
+    },
+    "fx.impact.flesh": {
+      "target_path": "res://assets/art/fx/weapons/impact_flesh.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        56,
+        13,
+        743,
+        117
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.2265625,
+      "upscaled": false,
+      "sha256": "07c968fea6e37928468c935dda58d3c07bcb18b9e0b3070de0121a47bade6694",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            56,
+            53,
+            76,
+            75
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "478e0630bd3fe9370a2b196adbf29e3fd76d18b8b5eba1438369cc095d30ac9d"
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            31,
+            23,
+            98,
+            98
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "2f75b102269bb1fb9997e38b70af712023c644fb25e3600803a5ccc06de9a267"
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            17,
+            13,
+            112,
+            113
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "eafbdb873044ab60d9cf56fa80013f215ab31db1052e96c1ac4de0701c2d18c9"
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            17,
+            15,
+            112,
+            112
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "1b949994700be39bcfa2c331fd3bc79d89f49854e328db026cbc917f0b8a2615"
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            16,
+            16,
+            112,
+            117
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "6818bd8bc3afb67695760b51e77a89666d56e50f4743b41337564df0fd1c850f"
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            16,
+            20,
+            103,
+            106
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "886109138c32da948733958a63b7d6fd25fd80f8c5a4e2afeb514e77da529ea5"
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 6,
+      "frame_origin_px": [
+        64,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 22,
+      "source_grid": [
+        3,
+        2
+      ]
+    },
+    "fx.impact.wood": {
+      "target_path": "res://assets/art/fx/weapons/impact_wood.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        54,
+        19,
+        735,
+        104
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.2265625,
+      "upscaled": false,
+      "sha256": "fdd09cf133cf8f8780e8b58e6bde5ff7373c712a444fcd23e076930b442fcee8",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            54,
+            52,
+            81,
+            77
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "d33279d32df69637907674c616402e7a6326dbfbf5d0c4d4cdc79254eae7c716"
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            33,
+            35,
+            94,
+            89
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "819c1318c8e720ce10a83884b696259bfa6ac49669df22629e905a0bbae2e7d6"
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            20,
+            20,
+            113,
+            102
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "59eb23112b8ea84346976eda56ed689d9fe036abbe92f890ec4ea78c63134e9e"
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            21,
+            19,
+            114,
+            104
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "b654956714b40df144b9962a1d8d68358e130aa00f4443ef64005a5ca0ea8e26"
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            20,
+            25,
+            109,
+            101
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "7592a526e397e38df9d4d2b7b854684a5065578ca6b7024264e82065e92f8528"
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            24,
+            29,
+            95,
+            99
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "51ef083305d4b3a476b56119ec4be6b03bc6cec3489ed348eca05b65391cacac"
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 6,
+      "frame_origin_px": [
+        64,
+        64
+      ],
+      "loop": false,
+      "fps_hint": 22,
+      "source_grid": [
+        3,
+        2
+      ]
+    },
+    "fx.casing.pistol": {
+      "target_path": "res://assets/art/fx/weapons/casing_pistol.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        32,
+        32
+      ],
+      "bbox_px": [
+        4,
+        6,
+        28,
+        26
+      ],
+      "pivot_px": [
+        16,
+        16
+      ],
+      "world_scale": 0.25,
+      "source_size_px": [
+        1672,
+        941
+      ],
+      "source_to_png_scale": 0.023166023166023165,
+      "upscaled": false,
+      "sha256": "e41a977827cb81281af3fbe64125122509c086f53355c314f2ca811ba06541d7",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "fx.casing.rifle": {
+      "target_path": "res://assets/art/fx/weapons/casing_rifle.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        32,
+        32
+      ],
+      "bbox_px": [
+        4,
+        10,
+        28,
+        22
+      ],
+      "pivot_px": [
+        16,
+        16
+      ],
+      "world_scale": 0.25,
+      "source_size_px": [
+        1774,
+        887
+      ],
+      "source_to_png_scale": 0.014431749849669273,
+      "upscaled": false,
+      "sha256": "e94673586771731a3803b872c93aa160ea28682bdbcad6aaf97a3303942955ab",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "fx.casing.shotgun": {
+      "target_path": "res://assets/art/fx/weapons/casing_shotgun.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        32,
+        32
+      ],
+      "bbox_px": [
+        4,
+        7,
+        28,
+        24
+      ],
+      "pivot_px": [
+        16,
+        16
+      ],
+      "world_scale": 0.25,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.016937191249117856,
+      "upscaled": false,
+      "sha256": "cb49c8f90c9be0bb5b4d5a0c7ac085cf24cecec1480b832ae2b6b935ab3d7d58",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
     }
   },
   "priorities": {
     "1": {
       "status": "prepared",
       "png_count": 28,
+      "runtime_verified": false
+    },
+    "2": {
+      "status": "prepared",
+      "png_count": 17,
       "runtime_verified": false
     }
   },
