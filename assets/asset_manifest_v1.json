@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 243,
+  "asset_count": 248,
   "assets": [
     {
       "id": "hero.body",
@@ -4371,6 +4371,109 @@
       "pivot_px": [
         256,
         256
+      ]
+    },
+    {
+      "id": "atm.fog_tile",
+      "target_path": "res://assets/art/atmosphere/fog_tile.png",
+      "kind": "atmosphere",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        512
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "pivot_px": [
+        256,
+        256
+      ]
+    },
+    {
+      "id": "atm.sawdust",
+      "target_path": "res://assets/art/atmosphere/sawdust.png",
+      "kind": "atmosphere",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        32,
+        32
+      ],
+      "frame_px": [
+        64,
+        64
+      ],
+      "frame_count": 8,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "atm.steam_wisp",
+      "target_path": "res://assets/art/atmosphere/steam_wisp.png",
+      "kind": "atmosphere",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        32,
+        32
+      ],
+      "frame_px": [
+        64,
+        64
+      ],
+      "frame_count": 8,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "atm.leaf",
+      "target_path": "res://assets/art/atmosphere/leaf.png",
+      "kind": "atmosphere",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        32,
+        32
+      ],
+      "frame_px": [
+        64,
+        64
+      ],
+      "frame_count": 8,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "atm.light_spot",
+      "target_path": "res://assets/art/atmosphere/light_spot.png",
+      "kind": "atmosphere",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1.0,
+      "pivot_px": [
+        128,
+        128
       ]
     }
   ]

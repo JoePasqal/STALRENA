@@ -3458,6 +3458,560 @@
         255
       ],
       "runtime_verified": false
+    },
+    "atm.fog_tile": {
+      "target_path": "res://assets/art/atmosphere/fog_tile.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        512
+      ],
+      "bbox_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "pivot_px": [
+        256,
+        256
+      ],
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.4082934609250399,
+      "upscaled": false,
+      "sha256": "6e6431bfc14cf373430ba0a296c1c09e0d76eaa3970710737bfe785e401c116f",
+      "alpha_extrema": [
+        0,
+        90
+      ],
+      "runtime_verified": false,
+      "white_alpha_mask": true,
+      "seamless_axes": "xy"
+    },
+    "atm.sawdust": {
+      "target_path": "res://assets/art/atmosphere/sawdust.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        64
+      ],
+      "bbox_px": [
+        20,
+        17,
+        492,
+        55
+      ],
+      "pivot_px": [
+        32,
+        32
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1774,
+        887
+      ],
+      "source_to_png_scale": 0.11724915445321307,
+      "upscaled": false,
+      "sha256": "1e0805fb8161db2c56f928cf26d411a6483f99cc4a4610da37a649c194dfa9b3",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        64,
+        64
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            20,
+            17,
+            43,
+            46
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "03bfb39ade3e8295a7664f4541532e3949ea7fe241f715c91bc59561c8dde137"
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            19,
+            19,
+            46,
+            50
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "03fee9f3a8d44428a8ff49d2b2fd95b87e408c62a6426eb0c690dcadf55e0b3b"
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            19,
+            23,
+            45,
+            54
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "c1e065b7accb08e168cf3940f288bda554c3c1b847713628ae6b488c4ea20ce1"
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            17,
+            23,
+            45,
+            55
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "5eec596b37955e30c7f6586c67cf529f87044e97a35aea2b0ce7c84bee39d3ea"
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            18,
+            24,
+            46,
+            53
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "8e6aa6b48124ccb16c219fc1aa20e719b65bdba2e8145716087dc0250a2086b7"
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            19,
+            23,
+            45,
+            51
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "33cf45f33d0aa51bd4ce16b0d154f215a28f5bd59365fab38cb91b13f6bd81a7"
+        },
+        {
+          "index": 6,
+          "bbox_px": [
+            20,
+            18,
+            46,
+            49
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "4f54ebd740759d0dad1e25507c481081bdd920f5089adae59c0f46b18f52e836"
+        },
+        {
+          "index": 7,
+          "bbox_px": [
+            20,
+            17,
+            44,
+            47
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "5e3b3fe0fa8226e69f13e19ddc359c0e5cdc330c5f65cb96af5bbe26adee70d2"
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 8,
+      "frame_origin_px": [
+        32,
+        32
+      ],
+      "loop": true,
+      "fps_hint": 8,
+      "source_grid": [
+        4,
+        2
+      ]
+    },
+    "atm.steam_wisp": {
+      "target_path": "res://assets/art/atmosphere/steam_wisp.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        64
+      ],
+      "bbox_px": [
+        18,
+        8,
+        491,
+        52
+      ],
+      "pivot_px": [
+        32,
+        32
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1774,
+        887
+      ],
+      "source_to_png_scale": 0.11724915445321307,
+      "upscaled": false,
+      "sha256": "1effbbfc9fe8ced4defde895a346c2f4292c486610ef3cc6d8916b834fb18a76",
+      "alpha_extrema": [
+        0,
+        252
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        64,
+        64
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            18,
+            12,
+            43,
+            52
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "f1e9db94eaa725b49075d633195d70870e69378a95c4e5d75bd4b534a777f6ff"
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            17,
+            10,
+            45,
+            52
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "1b3106e5434784cd70d3b052f72ed61f36c42124d5504b9f32a7261bba960d3d"
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            17,
+            9,
+            46,
+            52
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "4c55f3c6ad73016e0cf883ab964f0fda5beb9217a27db60784ea65613b47a94f"
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            16,
+            8,
+            46,
+            52
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "ce9ce01c8875f937e0df6fa37b238c0cd25293a096f38746d179756694d6e1e7"
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            15,
+            10,
+            47,
+            52
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "781c3bcbb080c81cd7949ac7e6dc41ddf97b771eab63a75917da9d8b51b0488a"
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            16,
+            9,
+            45,
+            52
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "fd8a363ab063d22586287d19bea2461e1d096e11d2c3a6cff67fd951b2cd7747"
+        },
+        {
+          "index": 6,
+          "bbox_px": [
+            18,
+            10,
+            45,
+            52
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "083321b4c0233e853a8759f00417c897635f3e7cfae3b30d9ef066b40ac49370"
+        },
+        {
+          "index": 7,
+          "bbox_px": [
+            18,
+            11,
+            43,
+            52
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "8bccc6f64df330971464b142ee2a7b85d387f61fd72d6ed642a07c1e17a5762f"
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 8,
+      "frame_origin_px": [
+        32,
+        32
+      ],
+      "loop": true,
+      "fps_hint": 8,
+      "source_grid": [
+        4,
+        2
+      ]
+    },
+    "atm.leaf": {
+      "target_path": "res://assets/art/atmosphere/leaf.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        64
+      ],
+      "bbox_px": [
+        13,
+        8,
+        499,
+        57
+      ],
+      "pivot_px": [
+        32,
+        32
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1774,
+        887
+      ],
+      "source_to_png_scale": 0.11724915445321307,
+      "upscaled": false,
+      "sha256": "8714d56c4e3581d6623bc0892bff31a9c41810c341118ac6eddb82e2a43435e1",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        64,
+        64
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            13,
+            8,
+            51,
+            42
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "b2cbf87b98aaea26292f85195ec9916477bd7a3b53f55d128111209781e3191e"
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            13,
+            15,
+            52,
+            47
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "f12286ec9434ba7773c5ec149be397f989cd42c9921b36d905a21f6f1766304b"
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            13,
+            19,
+            52,
+            50
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "e61fe36aa9b8a2652b334d297ec55cf83b7c546e9ed85cee9966ccf3299de3ec"
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            13,
+            22,
+            51,
+            52
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "d4556409a934bc9f5371683d3cdafa1facfec5ac359388e8a85efbb87629464b"
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            13,
+            24,
+            50,
+            53
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "6b7b935336e9726a6020f36c84c00c44d1451a6ebf58d81b1e640c68ffdd3915"
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            13,
+            27,
+            51,
+            55
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "9ee1eb461d7a10251c87a42d6fc5f5e42ad3778a9adbcae44d1a6514c2fc1f19"
+        },
+        {
+          "index": 6,
+          "bbox_px": [
+            13,
+            30,
+            51,
+            57
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "d50ffc36f7fbff3c5517fec70c65e990951ed8fea1c2879375c01645b7d60664"
+        },
+        {
+          "index": 7,
+          "bbox_px": [
+            12,
+            29,
+            51,
+            55
+          ],
+          "pivot_px": [
+            32,
+            32
+          ],
+          "rgba_sha256": "6566b5906eae4835ad0f05f623581ed76b04e650556241d757264fc10c27035b"
+        }
+      ],
+      "layout": "row_major",
+      "frame_count": 8,
+      "frame_origin_px": [
+        32,
+        32
+      ],
+      "loop": true,
+      "fps_hint": 8,
+      "source_grid": [
+        4,
+        2
+      ]
+    },
+    "atm.light_spot": {
+      "target_path": "res://assets/art/atmosphere/light_spot.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        6,
+        6,
+        250,
+        250
+      ],
+      "pivot_px": [
+        128,
+        128
+      ],
+      "world_scale": 1.0,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.2702702702702703,
+      "upscaled": false,
+      "sha256": "c84c4e2cdfe6c439c5e3aa83d71e5d546e2c63494a0e12b8e1c54e93b7b936dd",
+      "alpha_extrema": [
+        0,
+        252
+      ],
+      "runtime_verified": false,
+      "white_alpha_mask": true,
+      "alpha_normalization": "angular average of generated profile; smooth monotonic radial falloff"
     }
   },
   "priorities": {
@@ -3474,6 +4028,11 @@
     "3": {
       "status": "prepared",
       "png_count": 14,
+      "runtime_verified": false
+    },
+    "4": {
+      "status": "prepared",
+      "png_count": 5,
       "runtime_verified": false
     }
   },

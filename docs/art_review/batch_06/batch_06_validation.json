@@ -1,8 +1,8 @@
 {
   "batch": 6,
   "status": "passed",
-  "png_count": 59,
-  "nonempty_unique_frames": 60,
+  "png_count": 64,
+  "nonempty_unique_frames": 84,
   "exact_rgba_canvases": true,
   "metadata_hashes_bbox_alpha": true,
   "no_upscaling": true,
@@ -67,6 +67,11 @@
     "decal.scorch_02",
     "decal.scorch_03",
     "decal.crater_01",
-    "decal.crater_02"
+    "decal.crater_02",
+    "atm.fog_tile",
+    "atm.sawdust",
+    "atm.steam_wisp",
+    "atm.leaf",
+    "atm.light_spot"
   ]
 }

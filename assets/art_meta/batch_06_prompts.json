@@ -223,6 +223,14 @@
     "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. broken overlapping burnt soot patches with scattered charcoal specks. ONLY charcoal BLACK/GRAY soot and ash, monochrome burnt material. Absolutely NO red, no green, no liquids, no blood, no acid, no underlying floor patch. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
     "generator": "built-in imagegen"
   },
+  "atm.fog_tile": {
+    "prompt": "Use case: stylized-concept. STALRENA production hand-painted detailed 2D game art/visual effect. Genuinely transparent RGBA background. NO text, numbers, letters, symbols with writing, watermark, UI borders, copper frames, objects unrelated to requested effect. One square 1024x1024 RGBA seamless texture, covers whole image with spatially varying translucent fog, white RGB and alpha only. No opaque background, no horizon, no discrete central cloud. Asymmetrical naturally distributed wisps and clear low-alpha pockets. Seamless soft drifting fog density texture. Uneven asymmetrical wispy cloudy white mist, mid and low density, thin translucent areas, no recognizable object no swirl vortex no mirrored symmetry no horizon. Tile must fill entire canvas and match all opposite edges, white RGB with varied low soft ALPHA. Not a white opaque cloud on black.",
+    "generator": "built-in imagegen"
+  },
+  "atm.sawdust": {
+    "prompt": "Edit this source sprite sheet: REMOVE THE ENTIRE WHITE PAPER BACKGROUND AND ALL GRID LINES. Keep ONLY the ochre wood shavings, same positions, scale and 4 columns by 2 rows eight-frame layout. Every other pixel including between shavings must have zero alpha. Genuine RGBA transparent cutout, NOT white or black matte, no haze or shadows. Do not add any other artwork.",
+    "generator": "built-in imagegen"
+  },
   "decal.crater_02": {
     "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. larger irregular muddy explosion depression, jagged concrete chips and dark brown disturbed earth. ONLY gray fractured concrete chips and dark brown earth in an irregular shallow crater. Absolutely NO red, no green, no colored liquids, no blood or acid. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
     "generator": "built-in imagegen"
@@ -231,8 +239,20 @@
     "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. irregular circular charcoal-black burn scorch, ragged fading edges. ONLY charcoal BLACK/GRAY soot and ash, monochrome burnt material. Absolutely NO red, no green, no liquids, no blood, no acid, no underlying floor patch. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
     "generator": "built-in imagegen"
   },
+  "atm.leaf": {
+    "prompt": "Use case: stylized-concept. STALRENA production hand-painted detailed 2D game art/visual effect. Genuinely transparent RGBA background. NO text, numbers, letters, symbols with writing, watermark, UI borders, copper frames, objects unrelated to requested effect. EXACTLY 8 frames in a perfectly regular 4 columns x 2 rows equal-cell SOURCE grid. Read left to right then next row. Each cell self-contained with at least 12% transparent padding all around, no haze or particles crossing cells. Keep fixed scale and center at exact cell center across ALL cells. NO lines or labels. Exporter will repack these into a horizontal strip. Each source cell at least 192x192px. two tiny faded olive leaves and one pale seed tuft slowly tumbling and drifting down. Eight frames of subtle seamless looping drifting motion. Each particle stays well within its frame.",
+    "generator": "built-in imagegen"
+  },
   "decal.acid_03": {
     "prompt": "Use case: stylized-concept. Draw ONE production 2D floor decal asset isolated on genuine transparent RGBA. curved green acid smear with uneven eroded edges. ONLY GREEN acidic liquid, emerald to yellow-green tonal palette with a few pale green bubbles. Absolutely NO red or brown liquid, no blood, no underlying soil or floor. Top-down orthographic view, completely flat on ground, detailed hand-painted texture, naturally irregular ragged translucent edges, full clear 12% transparent margin. NO drop shadow, no cast shadow, no background surface, no surrounding floor tile, no raised slab, no text or symbols. Native source at least 1024x1024.",
+    "generator": "built-in imagegen"
+  },
+  "atm.steam_wisp": {
+    "prompt": "Use case: stylized-concept. STALRENA production hand-painted detailed 2D game art/visual effect. Genuinely transparent RGBA background. NO text, numbers, letters, symbols with writing, watermark, UI borders, copper frames, objects unrelated to requested effect. EXACTLY 8 frames in a perfectly regular 4 columns x 2 rows equal-cell SOURCE grid. Read left to right then next row. Each cell self-contained with at least 12% transparent padding all around, no haze or particles crossing cells. Keep fixed scale and center at exact cell center across ALL cells. NO lines or labels. Exporter will repack these into a horizontal strip. Each source cell at least 192x192px. one small translucent white steam wisp slowly curling and drifting, softly evaporating and reforming in place. Eight frames of subtle seamless looping drifting motion. Each particle stays well within its frame.",
+    "generator": "built-in imagegen"
+  },
+  "atm.light_spot": {
+    "prompt": "One isolated soft defocused circular WHITE light spot sprite. Smooth perfectly radial Gaussian intensity falloff from white center to zero alpha far before all four image edges. Genuine transparent RGBA background. This is a plain optical lamp light mask: absolutely NO texture, no smoke, no cloud, no rough edges, no ring, no hard circular boundary, no surface, no lamp. Centered in square 1024x1024 source with broad clear margin. White RGB with soft alpha only.",
     "generator": "built-in imagegen"
   }
 }
