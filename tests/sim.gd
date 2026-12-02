@@ -35,9 +35,10 @@ func _ready() -> void:
 	get_tree().quit(0 if ok else 2)
 
 
-func shop_phase() -> void:
-	var run: RunState = Session.run
-	run.hp = StatCalc.max_hp(run)
+var _visit := 0
+
+
+func greedy_buy(run: RunState) -> void:
 	# жадная закупка: части активного оружия/брони, затем модули, затем база
 	for _round in 3:
 		for kind in ["part", "module", "base"]:
@@ -51,6 +52,20 @@ func shop_phase() -> void:
 				var st := ShopService.offer_status(run, o)
 				if st.ok and run.coins >= int(o.price):
 					ShopService.buy(run, int(o.uid))
+
+
+## Автопилот-«игрок» (не человек): жадные покупки, до двух платных обновлений, лучшее оружие/броня, мастерство
+## (оружие и броня поочерёдно), аптечки (запас 2), апгрейд магазина. Режим --dumb возвращает прежнюю простую закупку.
+func shop_phase() -> void:
+	var run: RunState = Session.run
+	_visit += 1
+	run.hp = StatCalc.max_hp(run)
+	greedy_buy(run)
+	if not args.has("dumb"):
+		for _r in 2:
+			if run.coins >= int(GameData.B.shop.refresh_cost) + 60 and ShopService.can_refresh(run).ok:
+				ShopService.refresh(run)
+				greedy_buy(run)
 	# переключиться на лучшее по DPS оружие
 	var best := run.equipped_weapon
 	var best_dps := 0.0
@@ -60,6 +75,28 @@ func shop_phase() -> void:
 			best_dps = d
 			best = id
 	Inventory.equip_weapon(run, best)
+	if not args.has("dumb"):
+		var best_a := run.equipped_armor
+		var best_hp := -1.0
+		for id in run.armors:
+			var hp_v := float(GameData.armors[id].hp_by_rank[int(run.armors[id].rank) - 1])
+			if hp_v > best_hp:
+				best_hp = hp_v
+				best_a = id
+		if best_a != "":
+			Inventory.equip_armor(run, best_a)
+		var up0 := ShopService.upgrade_status(run)
+		if up0.ok and run.coins >= int(up0.cost) + 20:
+			ShopService.upgrade_shop(run)
+			greedy_buy(run)
+		# мастерство: броня чётные визиты, оружие нечётные; запас 18 на аптечку
+		var kinds: Array = ["armor", "weapon"] if _visit % 2 == 0 else ["weapon", "armor"]
+		for k in kinds:
+			if run.coins >= int(GameData.B.shop.mastery.cost) + 18 and Inventory.mastery_status(run, k).ok:
+				Inventory.buy_mastery(run, k)
+				break
+		while run.medkits < 2 and run.coins >= int(GameData.B.medkit.price) and ShopService.medkit_status(run).ok:
+			ShopService.buy_medkit(run)
 	var up := ShopService.upgrade_status(run)
 	if up.ok and run.coins >= int(up.cost) + 20:
 		ShopService.upgrade_shop(run)
