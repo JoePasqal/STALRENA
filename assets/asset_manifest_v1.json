@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 282,
+  "asset_count": 290,
   "assets": [
     {
       "id": "hero.body",
@@ -5137,6 +5137,124 @@
       ],
       "frame_count": 6,
       "atlas_layout": "row_major"
+    },
+    {
+      "id": "floor.sawmill_b",
+      "target_path": "res://assets/art/floors/sawmill_b.png",
+      "kind": "floor_texture",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        512
+      ],
+      "has_alpha": false,
+      "world_scale": 1,
+      "seamless": true
+    },
+    {
+      "id": "floor.sawmill_c",
+      "target_path": "res://assets/art/floors/sawmill_c.png",
+      "kind": "floor_texture",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        512
+      ],
+      "has_alpha": false,
+      "world_scale": 1,
+      "seamless": true
+    },
+    {
+      "id": "floor.pumping_b",
+      "target_path": "res://assets/art/floors/pumping_b.png",
+      "kind": "floor_texture",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        512
+      ],
+      "has_alpha": false,
+      "world_scale": 1,
+      "seamless": true
+    },
+    {
+      "id": "floor.pumping_c",
+      "target_path": "res://assets/art/floors/pumping_c.png",
+      "kind": "floor_texture",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        512
+      ],
+      "has_alpha": false,
+      "world_scale": 1,
+      "seamless": true
+    },
+    {
+      "id": "floor.flooded_b",
+      "target_path": "res://assets/art/floors/flooded_b.png",
+      "kind": "floor_texture",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        512
+      ],
+      "has_alpha": false,
+      "world_scale": 1,
+      "seamless": true
+    },
+    {
+      "id": "floor.flooded_c",
+      "target_path": "res://assets/art/floors/flooded_c.png",
+      "kind": "floor_texture",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        512
+      ],
+      "has_alpha": false,
+      "world_scale": 1,
+      "seamless": true
+    },
+    {
+      "id": "floor.overlay_stain",
+      "target_path": "res://assets/art/floors/overlay_stain.png",
+      "kind": "floor_overlay",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        1024
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "pivot_px": [
+        512,
+        512
+      ]
+    },
+    {
+      "id": "floor.overlay_wear",
+      "target_path": "res://assets/art/floors/overlay_wear.png",
+      "kind": "floor_overlay",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        1024
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "pivot_px": [
+        512,
+        512
+      ]
     }
   ]
 }

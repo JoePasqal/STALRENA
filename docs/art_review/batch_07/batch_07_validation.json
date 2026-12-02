@@ -1,7 +1,7 @@
 {
   "batch": 7,
   "status": "passed",
-  "png_count": 31,
+  "png_count": 39,
   "nonempty_unique_frames": 64,
   "exact_rgba_canvases": true,
   "metadata_hashes_bbox_alpha": true,
@@ -42,6 +42,14 @@
     "fx.debris.metal",
     "fx.debris.dirt",
     "fx.coin_burst",
-    "fx.heal_pulse"
+    "fx.heal_pulse",
+    "floor.sawmill_b",
+    "floor.sawmill_c",
+    "floor.pumping_b",
+    "floor.pumping_c",
+    "floor.flooded_b",
+    "floor.flooded_c",
+    "floor.overlay_stain",
+    "floor.overlay_wear"
   ]
 }

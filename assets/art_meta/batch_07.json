@@ -2764,6 +2764,280 @@
         150
       ],
       "transparent_center_required": true
+    },
+    "floor.sawmill_b": {
+      "target_path": "res://assets/art/floors/sawmill_b.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        512
+      ],
+      "bbox_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.4082934609250399,
+      "upscaled": false,
+      "sha256": "a5fa51c775bd06b5737dd563385d24c5565445aa7526621eccc0b643ab74d9c9",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_verified": false,
+      "seamless_axes": "xy",
+      "edge_family": "floor.sawmill",
+      "edge_reference_path": "res://assets/art/floors/sawmill.png",
+      "shared_border_px": 12,
+      "border_transition_px": 40,
+      "orientation": "fixed_no_rotation_or_mirroring"
+    },
+    "floor.sawmill_c": {
+      "target_path": "res://assets/art/floors/sawmill_c.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        512
+      ],
+      "bbox_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.4082934609250399,
+      "upscaled": false,
+      "sha256": "45c4f97e76d52adcee5ae615ff406b476749aaec4b363f2e1d2717a4a6d2ee56",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_verified": false,
+      "seamless_axes": "xy",
+      "edge_family": "floor.sawmill",
+      "edge_reference_path": "res://assets/art/floors/sawmill.png",
+      "shared_border_px": 12,
+      "border_transition_px": 40,
+      "orientation": "fixed_no_rotation_or_mirroring"
+    },
+    "floor.pumping_b": {
+      "target_path": "res://assets/art/floors/pumping_b.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        512
+      ],
+      "bbox_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.4082934609250399,
+      "upscaled": false,
+      "sha256": "e5f483f83c3d152e24e8a226613e66abc1f71deb21144baedd9eb62bde8b7136",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_verified": false,
+      "seamless_axes": "xy",
+      "edge_family": "floor.pumping",
+      "edge_reference_path": "res://assets/art/floors/pumping.png",
+      "shared_border_px": 12,
+      "border_transition_px": 40,
+      "orientation": "fixed_no_rotation_or_mirroring"
+    },
+    "floor.pumping_c": {
+      "target_path": "res://assets/art/floors/pumping_c.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        512
+      ],
+      "bbox_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.4082934609250399,
+      "upscaled": false,
+      "sha256": "05ed142ea5113286f1dfb82587a2b7a0dcd0c031e2bc8c7d5c3613c2253ec6b3",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_verified": false,
+      "seamless_axes": "xy",
+      "edge_family": "floor.pumping",
+      "edge_reference_path": "res://assets/art/floors/pumping.png",
+      "shared_border_px": 12,
+      "border_transition_px": 40,
+      "orientation": "fixed_no_rotation_or_mirroring"
+    },
+    "floor.flooded_b": {
+      "target_path": "res://assets/art/floors/flooded_b.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        512
+      ],
+      "bbox_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.4082934609250399,
+      "upscaled": false,
+      "sha256": "30f9f1f807df6356874a1034de8091a0219e9ba65af5546d4cf2b861626c8a68",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_verified": false,
+      "seamless_axes": "xy",
+      "edge_family": "floor.flooded",
+      "edge_reference_path": "res://assets/art/floors/flooded.png",
+      "shared_border_px": 12,
+      "border_transition_px": 40,
+      "orientation": "fixed_no_rotation_or_mirroring"
+    },
+    "floor.flooded_c": {
+      "target_path": "res://assets/art/floors/flooded_c.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        512
+      ],
+      "bbox_px": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.4082934609250399,
+      "upscaled": false,
+      "sha256": "be277987dc045ceee8c5b9ac4a8c1a7b2a49c91248f3e4ca5bbf3603147bb352",
+      "alpha_extrema": [
+        255,
+        255
+      ],
+      "runtime_verified": false,
+      "seamless_axes": "xy",
+      "edge_family": "floor.flooded",
+      "edge_reference_path": "res://assets/art/floors/flooded.png",
+      "shared_border_px": 12,
+      "border_transition_px": 40,
+      "orientation": "fixed_no_rotation_or_mirroring"
+    },
+    "floor.overlay_stain": {
+      "target_path": "res://assets/art/floors/overlay_stain.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        1024
+      ],
+      "bbox_px": [
+        20,
+        26,
+        1004,
+        997
+      ],
+      "pivot_px": [
+        512,
+        512
+      ],
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.8969917958067457,
+      "upscaled": false,
+      "sha256": "824511a4fe180f7ed03a550e921128a20dfbd0a8daa807fa0948384ac22c16aa",
+      "alpha_extrema": [
+        0,
+        247
+      ],
+      "runtime_verified": false
+    },
+    "floor.overlay_wear": {
+      "target_path": "res://assets/art/floors/overlay_wear.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        1024
+      ],
+      "bbox_px": [
+        20,
+        32,
+        1004,
+        991
+      ],
+      "pivot_px": [
+        512,
+        512
+      ],
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.8482758620689655,
+      "upscaled": false,
+      "sha256": "1b62cc6f87ce147d06ef262d05a05aa9d813e59563f47c2d2b0175970f838628",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
     }
   },
   "priorities": {
@@ -2778,6 +3052,11 @@
       "runtime_verified": false
     },
     "3": {
+      "status": "prepared",
+      "png_count": 8,
+      "runtime_verified": false
+    },
+    "4": {
       "status": "prepared",
       "png_count": 8,
       "runtime_verified": false
