@@ -88,6 +88,10 @@ func _build_visuals(run: RunState) -> void:
 	armor_sprite = Sprite2D.new()
 	armor_sprite.centered = false
 	add_child(armor_sprite)
+	weapon_sprite = Sprite2D.new()
+	weapon_sprite.centered = false
+	add_child(weapon_sprite)
+	# рука героя рисуется ПОВЕРХ оружия (порядок узлов): кулак/перчатка обхватывает рукоять
 	hands_sprite = Sprite2D.new()
 	hands_sprite.centered = false
 	_hand_mat = ShaderMaterial.new()
@@ -95,9 +99,6 @@ func _build_visuals(run: RunState) -> void:
 	_hand_mat.set_shader_parameter("radius_px", HAND_MASK_RADIUS)
 	hands_sprite.material = _hand_mat
 	add_child(hands_sprite)
-	weapon_sprite = Sprite2D.new()
-	weapon_sprite.centered = false
-	add_child(weapon_sprite)
 	var wid := str(weapon_def.world_sprite_id)
 	weapon_sprite.texture = AssetRegistry.get_texture(wid)
 	weapon_sprite.offset = -AssetRegistry.get_weapon_points(wid).grip
@@ -384,7 +385,7 @@ func _update_visuals(dt: float) -> void:
 				if not anf.is_empty():
 					af = {"texture": anf.texture, "region": anf.region, "flip_h": anf.flip_h, "pivot": AssetRegistry.get_pivot(armor_id + ".anim"), "placeholder": false}
 			_apply_frame(armor_sprite, af, armor_id)
-		hands_sprite.visible = armor_sprite.visible and not placeholder
+		hands_sprite.visible = not placeholder and not dead      # рука поверх оружия всегда (с бронёй и без)
 		if hands_sprite.visible:
 			_apply_frame(hands_sprite, fr, "hero.body")
 			var sk := AssetRegistry.get_weapon_socket(_facing, anim, idx)
