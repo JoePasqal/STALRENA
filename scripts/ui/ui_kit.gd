@@ -14,6 +14,37 @@ const BAD := Color(0.9, 0.36, 0.3)
 const RANK_COLORS := [Color(0.75, 0.75, 0.72), Color(0.55, 0.82, 0.55), Color(0.5, 0.7, 0.95), Color(0.78, 0.55, 0.95), Color(0.98, 0.72, 0.3)]
 
 static var _theme: Theme = null
+static var _fonts: Dictionary = {}
+
+const FONT_BODY := "res://assets/fonts/PTSans-Regular.ttf"
+const FONT_BOLD := "res://assets/fonts/PTSans-Bold.ttf"
+const FONT_TITLE := "res://assets/fonts/RussoOne-Regular.ttf"
+
+
+## Шрифты игры: "body" (PT Sans), "bold" (PT Sans Bold), "title" (Russo One, заголовки). Нет файла — стандартный шрифт Godot.
+## Символы, которых нет в шрифте (★ ✔ ▶ ↑ →), подставляются из стандартного шрифта (fallback).
+static func font(kind: String = "body") -> Font:
+	if _fonts.has(kind):
+		return _fonts[kind]
+	var path := FONT_BODY if kind == "body" else (FONT_BOLD if kind == "bold" else FONT_TITLE)
+	var f: Font = null
+	if ResourceLoader.exists(path):
+		var ff := load(path) as FontFile
+		if ff != null:
+			ff.antialiasing = TextServer.FONT_ANTIALIASING_GRAY
+			ff.hinting = TextServer.HINTING_LIGHT
+			ff.subpixel_positioning = TextServer.SUBPIXEL_POSITIONING_DISABLED
+			ff.fallbacks = [ThemeDB.get_default_theme().get_default_font()]
+			f = ff
+	if f == null:
+		f = ThemeDB.get_default_theme().get_default_font()
+	_fonts[kind] = f
+	return f
+
+
+## Ставит шрифты как стандартные: ThemeDB.fallback_font (для draw_string) и шрифт темы.
+static func install_fonts() -> void:
+	ThemeDB.fallback_font = font("body")
 
 
 static func box(col: Color, radius: int = 8, border: Color = Color(0, 0, 0, 0), bw: int = 0) -> StyleBoxFlat:
@@ -101,7 +132,12 @@ static func theme() -> Theme:
 	if _theme != null:
 		return _theme
 	var t := Theme.new()
+	install_fonts()
+	t.default_font = font("body")
 	t.default_font_size = 22
+	t.set_font("font", "Button", font("bold"))
+	t.set_font("font", "OptionButton", font("bold"))
+	t.set_font("font", "CheckButton", font("body"))
 	t.set_color("font_color", "Label", TEXT)
 	t.set_color("font_color", "Button", TEXT)
 	t.set_color("font_hover_color", "Button", Color.WHITE)
@@ -171,6 +207,8 @@ static func label(text: String, size: int = 22, col: Color = TEXT, align: int = 
 	var l := Label.new()
 	l.text = text
 	l.add_theme_font_size_override("font_size", size)
+	if size >= 26:
+		l.add_theme_font_override("font", font("title"))      # крупные заголовки — Russo One
 	l.add_theme_color_override("font_color", col)
 	l.horizontal_alignment = align as HorizontalAlignment
 	l.autowrap_mode = TextServer.AUTOWRAP_OFF

@@ -150,7 +150,7 @@ func _draw() -> void:
 		_draw_stick(_right_o, _right_o + (_right_p - _right_o).limit_length(STICK_R), true, Color(1.25, 0.85, 0.65), art)
 	var defs := _btn_defs()
 	var pl: Player = game.player
-	var f := ThemeDB.fallback_font
+	var f := UiKit.font("bold")
 	for k in defs:
 		var c: Vector2 = defs[k].c
 		var r: float = defs[k].r

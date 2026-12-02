@@ -99,7 +99,7 @@ func _draw_art(ids: Dictionary) -> void:
 
 
 func _draw_content(origin: Vector2, sz: Vector2, alpha: float, shade: float, inset: bool = false) -> void:
-	var f := ThemeDB.fallback_font
+	var f := UiKit.font("bold")
 	var def: Dictionary = BonusService.def_of(kind, bonus_id)
 	var col := _color().darkened(dim * 0.55)
 	col.a = alpha
@@ -148,7 +148,7 @@ func _fit_font(f: Font, text: String, width: float, max_size: int, min_size: int
 
 ## Запасной вариант без файлов: процедурная карточка (рубашка/лицо) и сжатие по ширине.
 func _draw_fallback() -> void:
-	var f := ThemeDB.fallback_font
+	var f := UiKit.font("bold")
 	var w := size.x
 	var h := size.y
 	var sx := absf(cos(flip * PI))

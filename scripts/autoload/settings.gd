@@ -22,6 +22,7 @@ var data := {
 
 func _ready() -> void:
 	load_settings()
+	UiKit.install_fonts()
 	_ensure_input_actions()
 	apply()
 

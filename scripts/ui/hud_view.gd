@@ -120,7 +120,7 @@ func _draw() -> void:
 	if game == null or game.player == null or not game.player.visible:
 		return
 	var pl: Player = game.player
-	var f := ThemeDB.fallback_font
+	var f := UiKit.font("bold")
 	var sm := UiKit.safe_margins(get_viewport())
 	var m := Vector2(18.0 + sm.position.x, 14.0 + sm.position.y)
 	var touch_on: bool = game.touch != null and game.touch.visible
@@ -162,7 +162,7 @@ func _draw() -> void:
 	var top := "Сектор %d · Волна %d/%d  (№%d)" % [run.sector_of(gwv), run.local_wave_of(gwv), int(GameData.B.waves.sector_length), gwv]
 	if AssetRegistry.file_exists("ui.title_banner"):
 		draw_style_box(UiKit.tex_box("ui.title_banner", 0.0, 0.0), Rect2(size.x * 0.5 - 250.0, m.y - 6.0, 500.0, 46.0))
-	draw_string(f, Vector2(0, m.y + 25), top, HORIZONTAL_ALIGNMENT_CENTER, size.x, 21, Color.WHITE)
+	draw_string(UiKit.font("title"), Vector2(0, m.y + 25), top, HORIZONTAL_ALIGNMENT_CENTER, size.x, 19, Color.WHITE)
 	var coin_x := size.x * 0.5 - 14.0 - f.get_string_size("Монеты: %d" % run.coins, HORIZONTAL_ALIGNMENT_LEFT, -1, 18).x - 26.0
 	if AssetRegistry.file_exists("ui.coin"):
 		draw_texture_rect(AssetRegistry.get_texture("ui.coin"), Rect2(coin_x, m.y + 38, 22, 22), false)
@@ -227,8 +227,8 @@ func _draw() -> void:
 			var bh := 70.0 + 28.0 * lines.size()
 			draw_style_box(UiKit.tex_box("ui.title_banner", 0.0, 0.0, Color(1, 1, 1, a)), Rect2(size.x * 0.5 - 420.0, y - 56.0, 840.0, bh))
 		if _banner_boss == "" or not AssetRegistry.file_exists(cid):
-			draw_string(f, Vector2(2, y + 2), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 44, Color(0, 0, 0, a))
-			draw_string(f, Vector2(0, y), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 44, Color(1, 0.85, 0.6, a))
+			draw_string(UiKit.font("title"), Vector2(2, y + 2), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 40, Color(0, 0, 0, a))
+			draw_string(UiKit.font("title"), Vector2(0, y), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 40, Color(1, 0.85, 0.6, a))
 		for i in lines.size():
 			draw_string(f, Vector2(0, y + 38 + i * 28), lines[i], HORIZONTAL_ALIGNMENT_CENTER, size.x, 22, Color(1, 1, 1, a))
 	if _flash > 0.0:
@@ -322,12 +322,13 @@ func _draw_boss_card(f: Font, cid: String, lines: PackedStringArray, a: float, y
 	draw_texture_rect(AssetRegistry.get_texture(cid), Rect2(org, Vector2(768.0, 256.0) * k), false, Color(1, 1, 1, a))
 	var sr := Rect2(org + Vector2(32.0, 64.0) * k, Vector2(384.0, 128.0) * k)       # Rect2(32,64,384,128) в координатах карточки
 	var name := str(GameData.bosses[_banner_boss].name)
+	var tf := UiKit.font("title")
 	var fs := 40
-	while fs > 20 and f.get_string_size(name, HORIZONTAL_ALIGNMENT_LEFT, -1, int(fs * k)).x > sr.size.x:
+	while fs > 20 and tf.get_string_size(name, HORIZONTAL_ALIGNMENT_LEFT, -1, int(fs * k)).x > sr.size.x:
 		fs -= 2
-	draw_string(f, Vector2(sr.position.x, sr.position.y + 26.0 * k), "БОСС", HORIZONTAL_ALIGNMENT_CENTER, sr.size.x, int(22 * k), Color(1.0, 0.55, 0.3, a))
-	draw_string(f, Vector2(sr.position.x + 2, sr.position.y + sr.size.y * 0.62 + 2), name, HORIZONTAL_ALIGNMENT_CENTER, sr.size.x, int(fs * k), Color(0, 0, 0, a))
-	draw_string(f, Vector2(sr.position.x, sr.position.y + sr.size.y * 0.62), name, HORIZONTAL_ALIGNMENT_CENTER, sr.size.x, int(fs * k), Color(1.0, 0.92, 0.75, a))
+	draw_string(tf, Vector2(sr.position.x, sr.position.y + 26.0 * k), "БОСС", HORIZONTAL_ALIGNMENT_CENTER, sr.size.x, int(22 * k), Color(1.0, 0.55, 0.3, a))
+	draw_string(tf, Vector2(sr.position.x + 2, sr.position.y + sr.size.y * 0.62 + 2), name, HORIZONTAL_ALIGNMENT_CENTER, sr.size.x, int(fs * k), Color(0, 0, 0, a))
+	draw_string(tf, Vector2(sr.position.x, sr.position.y + sr.size.y * 0.62), name, HORIZONTAL_ALIGNMENT_CENTER, sr.size.x, int(fs * k), Color(1.0, 0.92, 0.75, a))
 	var by := org.y + 256.0 * k + 26.0
 	for i in lines.size():
 		draw_string(f, Vector2(0, by + i * 26.0), lines[i], HORIZONTAL_ALIGNMENT_CENTER, size.x, 20, Color(1, 1, 1, a))

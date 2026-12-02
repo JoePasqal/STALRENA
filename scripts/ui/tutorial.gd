@@ -305,7 +305,7 @@ func _process(delta: float) -> void:
 
 
 func _draw() -> void:
-	var f := ThemeDB.fallback_font
+	var f := UiKit.font("bold")
 	var vs := size
 	var pulse := 0.5 + 0.5 * sin(Time.get_ticks_msec() / 1000.0 * 5.0)
 	if mode == "shop" and _highlight.size.x > 0.0:

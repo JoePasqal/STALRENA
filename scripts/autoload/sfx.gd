@@ -3,7 +3,7 @@ extends Node
 ## Если есть файл res://assets/audio/<id>.ogg|.wav|.mp3 — он используется вместо синтеза.
 ## Громкость эффектов и музыки — из настроек. Отсутствие звука не ломает сцены.
 
-const RATE := 22050
+const RATE := 32000
 const MUSIC_RATE := 11025
 const POOL := 14
 
@@ -47,10 +47,11 @@ func apply_volumes() -> void:
 
 # ---- синтез ---------------------------------------------------------------------
 ## layers: Array of {k: "noise"|"sine"|"square"|"tri", f0, f1, dur, vol, cutoff0, cutoff1, delay, decay}
-func _render(layers: Array, rate: int = RATE) -> AudioStreamWAV:
+func _render(layers: Array, rate: int = RATE, post: Dictionary = {}) -> AudioStreamWAV:
 	var total := 0.0
 	for l in layers:
 		total = maxf(total, float(l.get("delay", 0.0)) + float(l.dur))
+	total += float(post.get("tail", 0.0))                 # место под «комнату» (реверберацию)
 	var n := int(rate * total) + 1
 	var buf := PackedFloat32Array()
 	buf.resize(n)
@@ -68,6 +69,8 @@ func _render(layers: Array, rate: int = RATE) -> AudioStreamWAV:
 		var cnt := int(dur * rate)
 		var phase := 0.0
 		var lp := 0.0
+		var lp2 := 0.0
+		var hp_cut: float = l.get("hp", 0.0)               # >0: высокочастотный срез (резкий «щелчок»/«треск» без гула)
 		for i in cnt:
 			var t := float(i) / cnt
 			var env := exp(-decay * t) * (1.0 - t) * minf(1.0, float(i) / 40.0)       # короткая атака без щелчка
@@ -80,12 +83,37 @@ func _render(layers: Array, rate: int = RATE) -> AudioStreamWAV:
 					var a := clampf(TAU * lerpf(c0, c1, t) / rate, 0.01, 0.95)    # однополюсный фильтр
 					lp += a * (x - lp)
 					v = lp * 2.2
+					if hp_cut > 0.0:
+						lp2 += clampf(TAU * hp_cut / rate, 0.005, 0.95) * (v - lp2)
+						v = v - lp2
 				"square": v = 1.0 if fmod(phase, 1.0) < 0.5 else -1.0
 				"tri": v = absf(fmod(phase, 1.0) * 4.0 - 2.0) - 1.0
 				_: v = sin(TAU * phase)
 			var idx := start + i
 			if idx < n:
 				buf[idx] += v * env * vol
+	# пост-обработка: ранние отражения + затухающее эхо комнаты, мягкое насыщение (панч), нормировка пика
+	var rv: float = post.get("reverb", 0.0)
+	if rv > 0.0:
+		var dry := buf.duplicate()
+		var taps := [[0.017, 0.55], [0.029, 0.42], [0.047, 0.34], [0.071, 0.26], [0.103, 0.18]]
+		var lpr := 0.0
+		for tp in taps:
+			var d := int(float(tp[0]) * float(post.get("room", 1.0)) * rate)
+			var g: float = float(tp[1]) * rv
+			for i in range(d, n):
+				lpr += 0.45 * (dry[i - d] - lpr)                # отражения приглушённее прямого звука
+				buf[i] += lpr * g
+	var drive: float = post.get("drive", 1.0)
+	var peak := 0.0
+	for i in n:
+		buf[i] = tanh(buf[i] * drive)
+		peak = maxf(peak, absf(buf[i]))
+	var target: float = post.get("peak", 0.0)
+	if target > 0.0 and peak > 0.0001:
+		var k := target / peak
+		for i in n:
+			buf[i] *= k
 	var w := AudioStreamWAV.new()
 	w.format = AudioStreamWAV.FORMAT_16_BITS
 	w.mix_rate = rate
@@ -99,8 +127,37 @@ func _render(layers: Array, rate: int = RATE) -> AudioStreamWAV:
 	return w
 
 
-func _noise(dur: float, c0: float, c1: float, vol: float, decay: float = 5.0, delay: float = 0.0) -> Dictionary:
-	return {"k": "noise", "dur": dur, "cutoff0": c0, "cutoff1": c1, "vol": vol, "decay": decay, "delay": delay}
+func _noise(dur: float, c0: float, c1: float, vol: float, decay: float = 5.0, delay: float = 0.0, hp: float = 0.0) -> Dictionary:
+	return {"k": "noise", "dur": dur, "cutoff0": c0, "cutoff1": c1, "vol": vol, "decay": decay, "delay": delay, "hp": hp}
+
+
+## Выстрел из четырёх слоёв: 1) «щелчок» капсюля (несколько мс, только верха), 2) «треск» пороховых газов (полоса 1–6 кГц),
+## 3) «удар» корпуса оружия (качающийся тон вниз + нижний бас), 4) «хвост» — шум, уходящий в комнату, плюс отражения.
+## Параметры задают характер оружия; variant меняет шум и чуть сдвигает высоты, чтобы подряд идущие выстрелы не звучали копией.
+func _gun(p: Dictionary, variant: int) -> AudioStreamWAV:
+	var j := 1.0 + 0.06 * float(variant % 3 - 1)            # ±6% к высотам по варианту
+	var layers: Array = [
+		_noise(0.006, 14000, 9000, 0.9, 6.0, 0.0, 3500),
+		_noise(float(p.crack_dur), float(p.crack_hi) * j, float(p.crack_lo) * j, float(p.crack_vol), 6.5, 0.0, float(p.crack_hp)),
+		_tone("sine", float(p.thump_f0) * j, float(p.thump_f1), float(p.thump_dur), float(p.thump_vol), 5.5),
+		_tone("tri", float(p.thump_f0) * 0.55 * j, float(p.thump_f1) * 0.7, float(p.thump_dur) * 1.3, float(p.thump_vol) * 0.4, 5.0),
+		_noise(float(p.tail_dur), float(p.tail_hi), 250, float(p.tail_vol), 4.2, 0.012, 120),
+	]
+	if p.has("extra"):
+		layers.append_array(p.extra)
+	_rng.seed = 9100 + variant * 77 + int(p.crack_dur * 10000.0)
+	return _render(layers, RATE, {"drive": float(p.drive), "reverb": float(p.reverb), "room": float(p.get("room", 1.0)), "tail": float(p.reverb_tail), "peak": float(p.peak)})
+
+
+const GUNS := {
+	"shot_pistol": {"crack_dur": 0.035, "crack_hi": 7000, "crack_lo": 2400, "crack_hp": 1400, "crack_vol": 0.85, "thump_f0": 170, "thump_f1": 55, "thump_dur": 0.09, "thump_vol": 0.75, "tail_dur": 0.22, "tail_hi": 2200, "tail_vol": 0.32, "drive": 1.9, "reverb": 0.55, "reverb_tail": 0.12, "peak": 0.78},
+	"shot_smg": {"crack_dur": 0.028, "crack_hi": 8500, "crack_lo": 3200, "crack_hp": 1800, "crack_vol": 0.8, "thump_f0": 210, "thump_f1": 85, "thump_dur": 0.05, "thump_vol": 0.55, "tail_dur": 0.11, "tail_hi": 2800, "tail_vol": 0.22, "drive": 1.7, "reverb": 0.35, "reverb_tail": 0.07, "peak": 0.6},
+	"shot_carbine": {"crack_dur": 0.05, "crack_hi": 6200, "crack_lo": 1900, "crack_hp": 1000, "crack_vol": 0.95, "thump_f0": 140, "thump_f1": 45, "thump_dur": 0.12, "thump_vol": 0.85, "tail_dur": 0.3, "tail_hi": 1800, "tail_vol": 0.38, "drive": 2.1, "reverb": 0.65, "reverb_tail": 0.16, "peak": 0.86},
+	"shot_lmg": {"crack_dur": 0.042, "crack_hi": 5200, "crack_lo": 1500, "crack_hp": 800, "crack_vol": 0.9, "thump_f0": 118, "thump_f1": 40, "thump_dur": 0.11, "thump_vol": 0.95, "tail_dur": 0.2, "tail_hi": 1500, "tail_vol": 0.3, "drive": 2.2, "reverb": 0.4, "reverb_tail": 0.1, "peak": 0.76},
+	"shot_marksman": {"crack_dur": 0.032, "crack_hi": 10000, "crack_lo": 4200, "crack_hp": 2200, "crack_vol": 1.0, "thump_f0": 105, "thump_f1": 34, "thump_dur": 0.18, "thump_vol": 0.9, "tail_dur": 0.7, "tail_hi": 1700, "tail_vol": 0.42, "drive": 2.4, "reverb": 0.9, "room": 1.6, "reverb_tail": 0.35, "peak": 0.95},
+	"shot_shotgun": {"crack_dur": 0.075, "crack_hi": 5200, "crack_lo": 1400, "crack_hp": 600, "crack_vol": 1.0, "thump_f0": 95, "thump_f1": 30, "thump_dur": 0.24, "thump_vol": 1.0, "tail_dur": 0.5, "tail_hi": 1400, "tail_vol": 0.5, "drive": 2.6, "reverb": 0.8, "room": 1.3, "reverb_tail": 0.25, "peak": 0.95,
+		"extra": [{"k": "noise", "dur": 0.03, "cutoff0": 4500, "cutoff1": 1500, "vol": 0.4, "decay": 5.0, "delay": 0.34, "hp": 900}, {"k": "tri", "f0": 420, "f1": 180, "dur": 0.04, "vol": 0.28, "decay": 5.0, "delay": 0.34}]},
+}
 
 
 func _tone(kind: String, f0: float, f1: float, dur: float, vol: float, decay: float = 4.0, delay: float = 0.0) -> Dictionary:
@@ -109,12 +166,7 @@ func _tone(kind: String, f0: float, f1: float, dur: float, vol: float, decay: fl
 
 func _make(id: String) -> AudioStreamWAV:
 	match id:
-		"shot_pistol": return _render([_noise(0.11, 6000, 900, 0.8, 6.0), _tone("sine", 220, 70, 0.08, 0.7, 7.0)])
-		"shot_smg": return _render([_noise(0.06, 7000, 1800, 0.6, 7.0), _tone("sine", 260, 110, 0.05, 0.4, 8.0)])
-		"shot_carbine": return _render([_noise(0.10, 5200, 800, 0.8, 6.0), _tone("sine", 180, 60, 0.09, 0.7, 6.0)])
-		"shot_shotgun": return _render([_noise(0.26, 3600, 400, 1.0, 4.5), _tone("sine", 120, 38, 0.2, 0.9, 5.0), _noise(0.12, 7000, 2500, 0.5, 8.0)])
-		"shot_lmg": return _render([_noise(0.08, 3000, 700, 0.8, 6.0), _tone("sine", 140, 55, 0.08, 0.8, 6.0)])
-		"shot_marksman": return _render([_noise(0.12, 9000, 1500, 0.9, 7.0), _tone("sine", 200, 50, 0.14, 0.7, 5.0), _noise(0.45, 1800, 300, 0.25, 3.5, 0.05)])
+		"shot_pistol", "shot_smg", "shot_carbine", "shot_shotgun", "shot_lmg", "shot_marksman": return _gun(GUNS[id], 0)
 		"flame": return _render([_noise(0.14, 2500, 1200, 0.45, 3.0), _tone("sine", 70, 60, 0.12, 0.3, 3.0)])
 		"hit": return _render([_noise(0.04, 5000, 1500, 0.55, 8.0)])
 		"hit_crit": return _render([_noise(0.07, 8000, 2500, 0.7, 6.0), _tone("sine", 900, 500, 0.06, 0.4, 6.0)])
@@ -263,12 +315,20 @@ func play(id: String, pitch: float = 1.0) -> void:
 	if gap > 0.0 and now - float(_last_play.get(id, -10.0)) < gap:
 		return
 	_last_play[id] = now
-	if not _cache.has(id):
+	var key := id
+	if GUNS.has(id):
+		key = "%s#%d" % [id, _rng.randi() % 3]             # три варианта выстрела: подряд идущие не звучат копией
+	if not _cache.has(key):
 		var ov := _load_override(id)
-		_cache[id] = ov if ov != null else _make(id)
+		if ov != null:
+			_cache[key] = ov
+		elif GUNS.has(id):
+			_cache[key] = _gun(GUNS[id], int(key.get_slice("#", 1)))
+		else:
+			_cache[key] = _make(id)
 	var p := _players[_next]
 	_next = (_next + 1) % _players.size()
-	p.stream = _cache[id]
+	p.stream = _cache[key]
 	p.pitch_scale = pitch * _rng.randf_range(0.96, 1.04)
 	p.volume_db = linear_to_db(vol)
 	p.play()
@@ -276,6 +336,10 @@ func play(id: String, pitch: float = 1.0) -> void:
 
 ## Заранее собрать звуки боя (чтобы не было задержки при первом выстреле).
 func warmup() -> void:
-	for id in ["shot_pistol", "shot_carbine", "hit", "hurt", "enemy_die", "tele", "reload", "reload_done", "medkit", "buy", "deny", "wave", "win", "lose", "click"]:
-		if not _cache.has(id):
+	for id in ["shot_pistol", "shot_smg", "shot_carbine", "shot_shotgun", "shot_lmg", "shot_marksman", "hit", "hurt", "enemy_die", "tele", "reload", "reload_done", "medkit", "buy", "deny", "wave", "win", "lose", "click"]:
+		if GUNS.has(id):
+			for v in 3:
+				if not _cache.has("%s#%d" % [id, v]):
+					_cache["%s#%d" % [id, v]] = _gun(GUNS[id], v)
+		elif not _cache.has(id):
 			_cache[id] = _make(id)
