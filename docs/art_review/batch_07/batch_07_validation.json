@@ -1,7 +1,7 @@
 {
   "batch": 7,
   "status": "passed",
-  "png_count": 39,
+  "png_count": 42,
   "nonempty_unique_frames": 64,
   "exact_rgba_canvases": true,
   "metadata_hashes_bbox_alpha": true,
@@ -50,6 +50,14 @@
     "floor.flooded_b",
     "floor.flooded_c",
     "floor.overlay_stain",
-    "floor.overlay_wear"
-  ]
+    "floor.overlay_wear",
+    "ui.boss_card_cleaver",
+    "ui.boss_card_boilermaster",
+    "ui.boss_card_broodmother"
+  ],
+  "manifest_count": 293,
+  "manifest_ids_and_paths_unique": true,
+  "floor_opposite_edges_byte_equal": true,
+  "floor_abc_cross_edges_byte_equal": true,
+  "previews_are_in_game": false
 }

@@ -3038,6 +3038,117 @@
         255
       ],
       "runtime_verified": false
+    },
+    "ui.boss_card_cleaver": {
+      "target_path": "res://assets/art/ui/boss_cards/cleaver.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        256
+      ],
+      "bbox_px": [
+        2,
+        10,
+        766,
+        245
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2151,
+        663
+      ],
+      "source_to_png_scale": 0.35518363551836357,
+      "upscaled": false,
+      "sha256": "170c3d038c0e8332783c6c1f4521e3fbe790df4d90dbb8aa4547d0fbb84683c9",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "text_safe_rect_px": [
+        32,
+        64,
+        416,
+        192
+      ],
+      "text_safe_rect_format": "ltrb_exclusive",
+      "resize_mode": "uniform_preserve_portrait"
+    },
+    "ui.boss_card_boilermaster": {
+      "target_path": "res://assets/art/ui/boss_cards/boilermaster.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        256
+      ],
+      "bbox_px": [
+        2,
+        8,
+        766,
+        248
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2145,
+        673
+      ],
+      "source_to_png_scale": 0.3561771561771562,
+      "upscaled": false,
+      "sha256": "51db9b8937430fb2b6556063db5c084a99365058d494859933ad322ce9d8e330",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "text_safe_rect_px": [
+        32,
+        64,
+        416,
+        192
+      ],
+      "text_safe_rect_format": "ltrb_exclusive",
+      "resize_mode": "uniform_preserve_portrait"
+    },
+    "ui.boss_card_broodmother": {
+      "target_path": "res://assets/art/ui/boss_cards/broodmother.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        256
+      ],
+      "bbox_px": [
+        2,
+        10,
+        766,
+        245
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2153,
+        661
+      ],
+      "source_to_png_scale": 0.3548536925220622,
+      "upscaled": false,
+      "sha256": "7799a1f0adaf962bd5d2fef76953ecf55d53d615337dac00289cac36c5d8724b",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "text_safe_rect_px": [
+        32,
+        64,
+        416,
+        192
+      ],
+      "text_safe_rect_format": "ltrb_exclusive",
+      "resize_mode": "uniform_preserve_portrait"
     }
   },
   "priorities": {
@@ -3060,7 +3171,38 @@
       "status": "prepared",
       "png_count": 8,
       "runtime_verified": false
+    },
+    "5": {
+      "status": "prepared",
+      "png_count": 3,
+      "runtime_verified": false
     }
   },
-  "disputed": []
+  "disputed": [],
+  "technical_validation": {
+    "batch": 7,
+    "status": "passed",
+    "png_count": 42,
+    "nonempty_unique_frames": 64,
+    "exact_rgba_canvases": true,
+    "metadata_hashes_bbox_alpha": true,
+    "no_upscaling": true,
+    "old_pngs_byte_identical": 251,
+    "old_manifest_entries_preserved": true,
+    "code_balance_scenes_collisions_unchanged": true,
+    "alpha_centers_clear": true,
+    "runtime_verified": false,
+    "manifest_count": 293,
+    "manifest_ids_and_paths_unique": true,
+    "floor_opposite_edges_byte_equal": true,
+    "floor_abc_cross_edges_byte_equal": true,
+    "previews_are_in_game": false
+  },
+  "integration_notes": [
+    "Prepared only; no runtime validation performed.",
+    "Floor A/B/C fixed orientation; shared 12 px edges, 40 px transition.",
+    "Boss safe rectangles use left/top/right_exclusive/bottom_exclusive.",
+    "Frame registration offsets are already applied to PNG.",
+    "Preserve batch 6 integration fixes and gameplay values."
+  ]
 }

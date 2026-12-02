@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 290,
+  "asset_count": 293,
   "assets": [
     {
       "id": "hero.body",
@@ -4556,7 +4556,8 @@
         256
       ],
       "has_alpha": true,
-      "world_scale": 1
+      "world_scale": 1,
+      "runtime_verified": false
     },
     {
       "id": "icon.hud.revive",
@@ -4569,7 +4570,8 @@
         64
       ],
       "has_alpha": true,
-      "world_scale": 1
+      "world_scale": 1,
+      "runtime_verified": false
     },
     {
       "id": "fx.revive",
@@ -4592,7 +4594,8 @@
         256
       ],
       "frame_count": 8,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "fx.revive_ring",
@@ -4615,7 +4618,8 @@
         128
       ],
       "frame_count": 6,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "ui.tab_normal",
@@ -4634,7 +4638,8 @@
         16,
         16,
         16
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.tab_hover",
@@ -4653,7 +4658,8 @@
         16,
         16,
         16
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.tab_active",
@@ -4672,7 +4678,8 @@
         16,
         16,
         16
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.tab_disabled",
@@ -4691,7 +4698,8 @@
         16,
         16,
         16
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.toggle_off",
@@ -4710,7 +4718,8 @@
         20,
         20,
         20
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.toggle_on",
@@ -4729,7 +4738,8 @@
         20,
         20,
         20
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.toggle_knob",
@@ -4742,7 +4752,8 @@
         40
       ],
       "has_alpha": true,
-      "world_scale": 1
+      "world_scale": 1,
+      "runtime_verified": false
     },
     {
       "id": "ui.slider_track",
@@ -4761,7 +4772,8 @@
         10,
         10,
         10
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.slider_fill",
@@ -4780,7 +4792,8 @@
         4,
         4,
         4
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.slider_grabber",
@@ -4793,7 +4806,8 @@
         40
       ],
       "has_alpha": true,
-      "world_scale": 1
+      "world_scale": 1,
+      "runtime_verified": false
     },
     {
       "id": "ui.scroll_track",
@@ -4812,7 +4826,8 @@
         10,
         10,
         10
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.scroll_grabber",
@@ -4831,7 +4846,8 @@
         10,
         10,
         10
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.timer_bar_frame",
@@ -4850,7 +4866,8 @@
         12,
         16,
         12
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.timer_bar_fill",
@@ -4869,7 +4886,8 @@
         4,
         4,
         4
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.badge_recommended",
@@ -4888,7 +4906,8 @@
         12,
         16,
         12
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "icon.hud.star",
@@ -4901,7 +4920,8 @@
         64
       ],
       "has_alpha": true,
-      "world_scale": 1
+      "world_scale": 1,
+      "runtime_verified": false
     },
     {
       "id": "ui.dropdown_normal",
@@ -4920,7 +4940,8 @@
         16,
         16,
         16
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "ui.dropdown_hover",
@@ -4939,7 +4960,8 @@
         16,
         16,
         16
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "icon.hud.arrow_down",
@@ -4952,7 +4974,8 @@
         32
       ],
       "has_alpha": true,
-      "world_scale": 1
+      "world_scale": 1,
+      "runtime_verified": false
     },
     {
       "id": "fx.fire_ground",
@@ -4975,7 +4998,8 @@
         256
       ],
       "frame_count": 6,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "fx.steam_ground",
@@ -4998,7 +5022,8 @@
         256
       ],
       "frame_count": 6,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "fx.debris.concrete",
@@ -5021,7 +5046,8 @@
         128
       ],
       "frame_count": 6,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "fx.debris.wood",
@@ -5044,7 +5070,8 @@
         128
       ],
       "frame_count": 6,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "fx.debris.metal",
@@ -5067,7 +5094,8 @@
         128
       ],
       "frame_count": 6,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "fx.debris.dirt",
@@ -5090,7 +5118,8 @@
         128
       ],
       "frame_count": 6,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "fx.coin_burst",
@@ -5113,7 +5142,8 @@
         128
       ],
       "frame_count": 8,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "fx.heal_pulse",
@@ -5136,7 +5166,8 @@
         192
       ],
       "frame_count": 6,
-      "atlas_layout": "row_major"
+      "atlas_layout": "row_major",
+      "runtime_verified": false
     },
     {
       "id": "floor.sawmill_b",
@@ -5150,7 +5181,8 @@
       ],
       "has_alpha": false,
       "world_scale": 1,
-      "seamless": true
+      "seamless": true,
+      "runtime_verified": false
     },
     {
       "id": "floor.sawmill_c",
@@ -5164,7 +5196,8 @@
       ],
       "has_alpha": false,
       "world_scale": 1,
-      "seamless": true
+      "seamless": true,
+      "runtime_verified": false
     },
     {
       "id": "floor.pumping_b",
@@ -5178,7 +5211,8 @@
       ],
       "has_alpha": false,
       "world_scale": 1,
-      "seamless": true
+      "seamless": true,
+      "runtime_verified": false
     },
     {
       "id": "floor.pumping_c",
@@ -5192,7 +5226,8 @@
       ],
       "has_alpha": false,
       "world_scale": 1,
-      "seamless": true
+      "seamless": true,
+      "runtime_verified": false
     },
     {
       "id": "floor.flooded_b",
@@ -5206,7 +5241,8 @@
       ],
       "has_alpha": false,
       "world_scale": 1,
-      "seamless": true
+      "seamless": true,
+      "runtime_verified": false
     },
     {
       "id": "floor.flooded_c",
@@ -5220,7 +5256,8 @@
       ],
       "has_alpha": false,
       "world_scale": 1,
-      "seamless": true
+      "seamless": true,
+      "runtime_verified": false
     },
     {
       "id": "floor.overlay_stain",
@@ -5237,7 +5274,8 @@
       "pivot_px": [
         512,
         512
-      ]
+      ],
+      "runtime_verified": false
     },
     {
       "id": "floor.overlay_wear",
@@ -5254,7 +5292,50 @@
       "pivot_px": [
         512,
         512
-      ]
+      ],
+      "runtime_verified": false
+    },
+    {
+      "id": "ui.boss_card_cleaver",
+      "target_path": "res://assets/art/ui/boss_cards/cleaver.png",
+      "kind": "ui_boss_card",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "runtime_verified": false
+    },
+    {
+      "id": "ui.boss_card_boilermaster",
+      "target_path": "res://assets/art/ui/boss_cards/boilermaster.png",
+      "kind": "ui_boss_card",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "runtime_verified": false
+    },
+    {
+      "id": "ui.boss_card_broodmother",
+      "target_path": "res://assets/art/ui/boss_cards/broodmother.png",
+      "kind": "ui_boss_card",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "runtime_verified": false
     }
   ]
 }
