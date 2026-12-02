@@ -1,0 +1,18 @@
+{
+  "icon.shop.revive": {
+    "prompt": "Use case: stylized-concept. STALRENA production detailed hand-painted 2D game asset. Warm GOLD revival light ONLY; aged copper-gold materials for icon. Genuine transparent RGBA background, no cast shadows, no floor, no character, no interface mockup, no text, letters, numerals or watermark. One standalone icon centered with generous transparent 12% padding, no framing, render native art at least 1024x1024. One readable warm-gold revival emblem: a luminous anatomical-simplified heart rising between two short golden wings, with a single circular upward return arrow around it. Worn copper/gold material, bright warm ivory highlights. No enclosure or badge frame.",
+    "generator": "built-in imagegen"
+  },
+  "fx.revive_ring": {
+    "prompt": "Use case: background-extraction. Retain ONLY the six gold elliptical ring outlines and the small glowing dots gliding on their rims. Completely remove ALL white/gray background haze, making inside and outside every ring fully transparent. Preserve exact 3 columns by 2 rows layout, shape, center, size, colors and six phases. True alpha cutout, no replacement matte, no floor, no new artwork or labels.",
+    "generator": "built-in imagegen"
+  },
+  "fx.revive": {
+    "prompt": "Use case: precise-object-edit. Clean this eight-frame GOLD resurrection sprite sheet. Keep 4 columns x 2 rows and the same phase sequence of a low elliptical ground ring and two rising side ribbons. REMOVE all pale haze or opaque filling inside the column and inside every ring; make a broad clear corridor down the middle for the hero, including the ground-ring center. Keep ONLY thin golden ribbons, ring rims and a few small glints. Ensure the entire tallest light column fits inside its cell with generous 10% transparent padding at top and sides; no clipped tall flare, no pieces crossing adjacent cells. Every ground ring has exactly the same base height and width. Genuine transparent RGBA, no floor, no shadow, no person, no text, no grid lines.",
+    "generator": "built-in imagegen"
+  },
+  "icon.hud.revive": {
+    "prompt": "Use case: precise-object-edit. Make a SMALL HUD version of this exact golden revival emblem. Same winged heart and circular return arrow, simplified into thick clean shapes readable at 32px. One isolated icon only, genuinely transparent RGBA background, no cast shadow or haze, no frame, no text or numerals. Native source at least 512x512, later downsampled to 64x64 with 8px safe margin.",
+    "generator": "built-in imagegen"
+  }
+}

@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 251,
+  "asset_count": 255,
   "assets": [
     {
       "id": "hero.body",
@@ -4526,6 +4526,78 @@
       "id": "fx.elite.unstable",
       "target_path": "res://assets/art/fx/elite/unstable.png",
       "kind": "fx",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "icon.shop.revive",
+      "target_path": "res://assets/art/icons/shop/revive.png",
+      "kind": "icon",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.hud.revive",
+      "target_path": "res://assets/art/ui/kit/hud_revive.png",
+      "kind": "icon",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        64,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "fx.revive",
+      "target_path": "res://assets/art/fx/revive.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        2048,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        200
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 8,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.revive_ring",
+      "target_path": "res://assets/art/fx/revive_ring.png",
+      "kind": "fx_atlas",
       "status": "prepared",
       "required_for_code_to_run": false,
       "canvas_px": [

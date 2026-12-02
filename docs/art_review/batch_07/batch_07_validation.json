@@ -1,0 +1,20 @@
+{
+  "batch": 7,
+  "status": "passed",
+  "png_count": 4,
+  "nonempty_unique_frames": 14,
+  "exact_rgba_canvases": true,
+  "metadata_hashes_bbox_alpha": true,
+  "no_upscaling": true,
+  "old_pngs_byte_identical": 251,
+  "old_manifest_entries_preserved": true,
+  "code_balance_scenes_collisions_unchanged": true,
+  "alpha_centers_clear": true,
+  "runtime_verified": false,
+  "assets": [
+    "icon.shop.revive",
+    "icon.hud.revive",
+    "fx.revive",
+    "fx.revive_ring"
+  ]
+}
