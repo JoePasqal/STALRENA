@@ -1,6 +1,6 @@
 # Статус графики (генерируется tools/art_report.gd)
 
-Записей в manifest: 251. Файлы найдены: 251. Остальные заменяются процедурными заглушками того же логического размера (AssetRegistry).
+Записей в manifest: 293. Файлы найдены: 293. Остальные заменяются процедурными заглушками того же логического размера (AssetRegistry).
 
 Статусы интеграции: planned → source_received → prepared → integrated → verified. Здесь реально используются только `placeholder` и `source_received`; повышение статуса — ручная проверка размера, прозрачности, pivot и ракурсов (assets/art_status.json).
 
@@ -257,3 +257,45 @@
 | `fx.elite.swift` | fx | `assets/art/fx/elite/swift.png` | 768x128 | integrated |
 | `fx.elite.sturdy` | fx | `assets/art/fx/elite/sturdy.png` | 768x128 | integrated |
 | `fx.elite.unstable` | fx | `assets/art/fx/elite/unstable.png` | 768x128 | integrated |
+| `icon.shop.revive` | icon | `assets/art/icons/shop/revive.png` | 256x256 | integrated |
+| `icon.hud.revive` | icon | `assets/art/ui/kit/hud_revive.png` | 64x64 | prepared |
+| `fx.revive` | fx_atlas | `assets/art/fx/revive.png` | 2048x256 | integrated |
+| `fx.revive_ring` | fx_atlas | `assets/art/fx/revive_ring.png` | 768x128 | integrated |
+| `ui.tab_normal` | ui | `assets/art/ui/kit/tab_normal.png` | 160x48 | integrated |
+| `ui.tab_hover` | ui | `assets/art/ui/kit/tab_hover.png` | 160x48 | prepared |
+| `ui.tab_active` | ui | `assets/art/ui/kit/tab_active.png` | 160x48 | integrated |
+| `ui.tab_disabled` | ui | `assets/art/ui/kit/tab_disabled.png` | 160x48 | prepared |
+| `ui.toggle_off` | ui | `assets/art/ui/kit/toggle_off.png` | 96x48 | integrated |
+| `ui.toggle_on` | ui | `assets/art/ui/kit/toggle_on.png` | 96x48 | integrated |
+| `ui.toggle_knob` | ui_round | `assets/art/ui/kit/toggle_knob.png` | 40x40 | integrated |
+| `ui.slider_track` | ui | `assets/art/ui/kit/slider_track.png` | 256x24 | integrated |
+| `ui.slider_fill` | ui | `assets/art/ui/kit/slider_fill.png` | 256x16 | integrated |
+| `ui.slider_grabber` | ui_round | `assets/art/ui/kit/slider_grabber.png` | 40x40 | integrated |
+| `ui.scroll_track` | ui | `assets/art/ui/kit/scroll_track.png` | 24x128 | integrated |
+| `ui.scroll_grabber` | ui | `assets/art/ui/kit/scroll_grabber.png` | 24x64 | integrated |
+| `ui.timer_bar_frame` | ui | `assets/art/ui/kit/timer_bar_frame.png` | 384x40 | integrated |
+| `ui.timer_bar_fill` | ui | `assets/art/ui/kit/timer_bar_fill.png` | 256x28 | integrated |
+| `ui.badge_recommended` | ui | `assets/art/ui/kit/badge_recommended.png` | 192x40 | integrated |
+| `icon.hud.star` | icon | `assets/art/ui/kit/hud_star.png` | 64x64 | integrated |
+| `ui.dropdown_normal` | ui | `assets/art/ui/kit/dropdown_normal.png` | 192x48 | integrated |
+| `ui.dropdown_hover` | ui | `assets/art/ui/kit/dropdown_hover.png` | 192x48 | prepared |
+| `icon.hud.arrow_down` | icon | `assets/art/ui/kit/hud_arrow_down.png` | 32x32 | integrated |
+| `fx.fire_ground` | fx_atlas | `assets/art/fx/fire_ground.png` | 1536x256 | integrated |
+| `fx.steam_ground` | fx_atlas | `assets/art/fx/steam_ground.png` | 1536x256 | integrated |
+| `fx.debris.concrete` | fx_atlas | `assets/art/fx/debris/concrete.png` | 768x128 | integrated |
+| `fx.debris.wood` | fx_atlas | `assets/art/fx/debris/wood.png` | 768x128 | integrated |
+| `fx.debris.metal` | fx_atlas | `assets/art/fx/debris/metal.png` | 768x128 | integrated |
+| `fx.debris.dirt` | fx_atlas | `assets/art/fx/debris/dirt.png` | 768x128 | integrated |
+| `fx.coin_burst` | fx_atlas | `assets/art/fx/coin_burst.png` | 1024x128 | integrated |
+| `fx.heal_pulse` | fx_atlas | `assets/art/fx/heal_pulse.png` | 1152x192 | integrated |
+| `floor.sawmill_b` | floor_texture | `assets/art/floors/sawmill_b.png` | 512x512 | integrated |
+| `floor.sawmill_c` | floor_texture | `assets/art/floors/sawmill_c.png` | 512x512 | integrated |
+| `floor.pumping_b` | floor_texture | `assets/art/floors/pumping_b.png` | 512x512 | integrated |
+| `floor.pumping_c` | floor_texture | `assets/art/floors/pumping_c.png` | 512x512 | integrated |
+| `floor.flooded_b` | floor_texture | `assets/art/floors/flooded_b.png` | 512x512 | integrated |
+| `floor.flooded_c` | floor_texture | `assets/art/floors/flooded_c.png` | 512x512 | integrated |
+| `floor.overlay_stain` | floor_overlay | `assets/art/floors/overlay_stain.png` | 1024x1024 | prepared |
+| `floor.overlay_wear` | floor_overlay | `assets/art/floors/overlay_wear.png` | 1024x1024 | prepared |
+| `ui.boss_card_cleaver` | ui_boss_card | `assets/art/ui/boss_cards/cleaver.png` | 768x256 | integrated |
+| `ui.boss_card_boilermaster` | ui_boss_card | `assets/art/ui/boss_cards/boilermaster.png` | 768x256 | integrated |
+| `ui.boss_card_broodmother` | ui_boss_card | `assets/art/ui/boss_cards/broodmother.png` | 768x256 | integrated |

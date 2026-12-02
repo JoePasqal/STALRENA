@@ -823,6 +823,8 @@ func _on_wave_won(boss_killed: bool = true, timed_out: bool = false) -> void:
 	Sfx.play("win")
 	tutorial.on_wave_won()
 	hud.show_wave_complete(res)
+	for k in 3:
+		fx.coin_burst(player.position + Vector2((k - 1) * 26.0, -k % 2 * 14.0))
 	wave_won.emit(res)
 
 
@@ -850,6 +852,7 @@ func _use_revive() -> void:
 	get_tree().paused = false
 	_launch_wave()
 	player.invuln_left = float(GameData.B.revive.invulnerable_seconds)
+	fx.revive_burst(player.position)
 	hud.show_banner_msg("Возрождение! Волна %d начинается заново" % gw, "Осталось возрождений: %d" % run.revives)
 	Sfx.play("pick_buff")
 

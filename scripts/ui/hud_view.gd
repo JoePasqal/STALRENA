@@ -6,6 +6,7 @@ extends Control
 var game
 var _flash := 0.0
 var _banner_title := ""
+var _banner_boss := ""       # id босса для карточки на баннере
 var _banner_sub := ""
 var _banner_t := 0.0
 var _banner_total := 1.0
@@ -34,7 +35,9 @@ func show_wave_intro(run: RunState, gw: int, plan: Dictionary) -> void:
 	var local := run.local_wave_of(gw)
 	_banner_title = "Сектор %d · Волна %d/%d" % [run.sector_of(gw), local, int(GameData.B.waves.sector_length)]
 	var sub := loc
+	_banner_boss = ""
 	if plan.boss:
+		_banner_boss = str(plan.boss_id)
 		_banner_title = "БОСС · " + GameData.bosses[plan.boss_id].name
 	else:
 		sub += " · " + WaveDirector.archetype_title(plan.archetype)
@@ -51,6 +54,7 @@ func show_wave_intro(run: RunState, gw: int, plan: Dictionary) -> void:
 
 
 func show_banner_msg(title: String, sub: String) -> void:
+	_banner_boss = ""
 	_banner_title = title
 	_banner_sub = sub
 	_banner_total = 2.4
@@ -58,6 +62,7 @@ func show_banner_msg(title: String, sub: String) -> void:
 
 
 func show_wave_complete(res: Dictionary) -> void:
+	_banner_boss = ""
 	var rw: Dictionary = res.reward
 	_banner_title = "Волна %d пройдена" % int(res.wave)
 	if bool(res.get("timeout", false)):
@@ -171,6 +176,8 @@ func _draw() -> void:
 		draw_texture_rect(AssetRegistry.get_texture("icon.hud.timer"), Rect2(tx, m.y + 36.0, 24, 24), false)
 		tx += 28.0
 	draw_string(f, Vector2(tx, m.y + 54.0), "Осталось %d:%02d" % [int(left_s) / 60, int(left_s) % 60], HORIZONTAL_ALIGNMENT_LEFT, -1, 20, tcol)
+	if AssetRegistry.file_exists("ui.timer_bar_frame") and AssetRegistry.file_exists("ui.timer_bar_fill"):
+		_draw_timer_bar(Rect2(size.x * 0.5 - 150.0, m.y + 62.0, 300.0, 26.0), left_s / maxf(float(game.round_limit), 1.0), left_s < 15.0)
 	var ab := BonusService.active_def(run)
 	if not ab.is_empty():
 		draw_string(f, Vector2(0, m.y + 72), "Бонус: %s · осталось волн: %d" % [ab.name, int(run.active_bonus.waves_left)], HORIZONTAL_ALIGNMENT_CENTER, size.x, 18, Color(0.6, 1.0, 0.6))
@@ -181,7 +188,11 @@ func _draw() -> void:
 	var mk := "Аптечек: %d" % pl.medkit.stock
 	if run.revives > 0:
 		var ry := m.y + (100.0 if touch_on else 144.0)
-		draw_string(f, Vector2(m.x, ry), "Возрождений: %d" % run.revives, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(1.0, 0.82, 0.45))
+		var rx := 0.0
+		if AssetRegistry.file_exists("icon.hud.revive"):
+			draw_texture_rect(AssetRegistry.get_texture("icon.hud.revive"), Rect2(m.x, ry - 18.0, 24, 24), false)
+			rx = 28.0
+		draw_string(f, Vector2(m.x + rx, ry), "Возрождений: %d" % run.revives, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(1.0, 0.82, 0.45))
 	if not touch_on:
 		draw_rect(Rect2(m + Vector2(0, 86), Vector2(176, 32)), Color(0, 0, 0, 0.5))
 		var mx := 8.0
@@ -208,11 +219,16 @@ func _draw() -> void:
 		var a := clampf(minf(_banner_t, _banner_total - _banner_t + 0.0) * 3.0, 0.0, 1.0)
 		var lines := _banner_sub.split("\n")
 		var y := size.y * 0.30
-		if AssetRegistry.file_exists("ui.title_banner"):
+		var cid := "ui.boss_card_" + _banner_boss
+		if _banner_boss != "" and AssetRegistry.file_exists(cid):
+			_draw_boss_card(f, cid, lines, a, y)
+			lines = PackedStringArray()
+		elif AssetRegistry.file_exists("ui.title_banner"):
 			var bh := 70.0 + 28.0 * lines.size()
 			draw_style_box(UiKit.tex_box("ui.title_banner", 0.0, 0.0, Color(1, 1, 1, a)), Rect2(size.x * 0.5 - 420.0, y - 56.0, 840.0, bh))
-		draw_string(f, Vector2(2, y + 2), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 44, Color(0, 0, 0, a))
-		draw_string(f, Vector2(0, y), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 44, Color(1, 0.85, 0.6, a))
+		if _banner_boss == "" or not AssetRegistry.file_exists(cid):
+			draw_string(f, Vector2(2, y + 2), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 44, Color(0, 0, 0, a))
+			draw_string(f, Vector2(0, y), _banner_title, HORIZONTAL_ALIGNMENT_CENTER, size.x, 44, Color(1, 0.85, 0.6, a))
 		for i in lines.size():
 			draw_string(f, Vector2(0, y + 38 + i * 28), lines[i], HORIZONTAL_ALIGNMENT_CENTER, size.x, 22, Color(1, 1, 1, a))
 	if _flash > 0.0:
@@ -296,3 +312,35 @@ func _draw_hp_art(r: Rect2, frac: float) -> void:
 	draw_texture_rect_region(tex, dst, src)
 	if over != base and t > 0.0:
 		draw_texture_rect_region(vars[over], dst, src, Color(1, 1, 1, t))
+
+
+## Карточка босса (партия 7): масштаб целиком и равномерно; название — строго в text_safe_rect [32,64,416,192) (LTRB exclusive).
+## Остальные строки баннера — под карточкой.
+func _draw_boss_card(f: Font, cid: String, lines: PackedStringArray, a: float, y: float) -> void:
+	var k := minf(0.95, (size.x - 40.0) / 768.0)
+	var org := Vector2(size.x * 0.5 - 384.0 * k, y - 60.0)
+	draw_texture_rect(AssetRegistry.get_texture(cid), Rect2(org, Vector2(768.0, 256.0) * k), false, Color(1, 1, 1, a))
+	var sr := Rect2(org + Vector2(32.0, 64.0) * k, Vector2(384.0, 128.0) * k)       # Rect2(32,64,384,128) в координатах карточки
+	var name := str(GameData.bosses[_banner_boss].name)
+	var fs := 40
+	while fs > 20 and f.get_string_size(name, HORIZONTAL_ALIGNMENT_LEFT, -1, int(fs * k)).x > sr.size.x:
+		fs -= 2
+	draw_string(f, Vector2(sr.position.x, sr.position.y + 26.0 * k), "БОСС", HORIZONTAL_ALIGNMENT_CENTER, sr.size.x, int(22 * k), Color(1.0, 0.55, 0.3, a))
+	draw_string(f, Vector2(sr.position.x + 2, sr.position.y + sr.size.y * 0.62 + 2), name, HORIZONTAL_ALIGNMENT_CENTER, sr.size.x, int(fs * k), Color(0, 0, 0, a))
+	draw_string(f, Vector2(sr.position.x, sr.position.y + sr.size.y * 0.62), name, HORIZONTAL_ALIGNMENT_CENTER, sr.size.x, int(fs * k), Color(1.0, 0.92, 0.75, a))
+	var by := org.y + 256.0 * k + 26.0
+	for i in lines.size():
+		draw_string(f, Vector2(0, by + i * 26.0), lines[i], HORIZONTAL_ALIGNMENT_CENTER, size.x, 20, Color(1, 1, 1, a))
+
+
+## Шкала времени раунда (партия 7): рамка 9-slice, заливка внутри fill_rect_px [18,8,366,32] (в долях рамки 384×40).
+func _draw_timer_bar(r: Rect2, frac: float, urgent: bool) -> void:
+	draw_style_box(UiKit.tex_box("ui.timer_bar_frame", 0.0, 0.0), r)
+	var kx := r.size.x / 384.0
+	var ky := r.size.y / 40.0
+	var inner := Rect2(r.position + Vector2(18.0 * kx, 8.0 * ky), Vector2((366.0 - 18.0) * kx, (32.0 - 8.0) * ky))
+	var w := inner.size.x * clampf(frac, 0.0, 1.0)
+	if w > 1.0:
+		var tex := AssetRegistry.get_texture("ui.timer_bar_fill")
+		var src := Rect2(0, 0, minf(float(tex.get_width()), w / inner.size.x * tex.get_width()), tex.get_height())
+		draw_texture_rect_region(tex, Rect2(inner.position, Vector2(w, inner.size.y)), src, Color(1.0, 0.4, 0.3) if urgent else Color.WHITE)

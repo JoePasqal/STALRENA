@@ -169,6 +169,7 @@ func _draw() -> void:
 
 ## Зацикленные спрайты огня/пара поверх зоны (8 точек по кругу, разные фазы кадров).
 func _draw_loop_fx(h: Dictionary) -> void:
+	_draw_ground_fx(h)
 	var id := "fx.fire_loop" if h.palette == "fire" else "fx.steam_puff"
 	if not AssetRegistry.file_exists(id):
 		return
@@ -182,3 +183,14 @@ func _draw_loop_fx(h: Dictionary) -> void:
 		var fr := AssetRegistry.strip_frame(id, idx)
 		var fp: Vector2 = fr.frame_px
 		draw_texture_rect_region(fr.texture, Rect2(p - Vector2(fp.x * 0.5, fp.y * 0.85) * sc, fp * sc), fr.region, Color(1, 1, 1, 0.9 if h.palette == "fire" else 0.55))
+
+
+## Свечение/копоть (огонь) и клубящийся пар на земле под зоной (партия 7): зацикленные, pivot у основания; только вид.
+func _draw_ground_fx(h: Dictionary) -> void:
+	var gid := "fx.fire_ground" if h.palette == "fire" else "fx.steam_ground"
+	if not AssetRegistry.file_exists(gid) or Settings.low_quality():
+		return
+	var fr := AssetRegistry.strip_frame(gid, int(Time.get_ticks_msec() / 1000.0 * AssetRegistry.fps_hint(gid, 8.0)) % 6)
+	var pv := AssetRegistry.get_pivot(gid)
+	var sc: float = float(h.radius) * 2.3 / 256.0          # кадр 256 px ≈ диаметр зоны; радиус зоны из данных не меняется
+	draw_texture_rect_region(fr.texture, Rect2(h.pos - pv * sc, fr.frame_px * sc), fr.region, Color(1, 1, 1, 0.9 if h.palette == "fire" else 0.7))

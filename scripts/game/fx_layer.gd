@@ -54,11 +54,37 @@ func damage_number(pos: Vector2, value: float, key: int, crit: bool) -> void:
 
 
 ## Покадровый одноразовый эффект из листа-полосы (взрыв, вспышка огня, искры).
-func anim_once(id: String, pos: Vector2, scale_f: float, fps: float = 14.0) -> void:
+func anim_once(id: String, pos: Vector2, scale_f: float, fps: float = 14.0, pivot: Vector2 = Vector2(-1, -1)) -> void:
 	if not AssetRegistry.file_exists(id) or anims.size() >= 24:
 		return
 	var f := AssetRegistry.strip_frame(id, 0)
-	anims.append({"id": id, "pos": pos, "t": 0.0, "fps": fps, "scale": scale_f, "frames": int(f.frames)})
+	var fp: Vector2 = f.frame_px
+	anims.append({"id": id, "pos": pos, "t": 0.0, "fps": fps, "scale": scale_f, "frames": int(f.frames), "pivot": pivot if pivot.x >= 0.0 else fp * 0.5})
+
+
+## Эффект партии 7 по метаданным: масштаб, частота и точка привязки (pivot) берутся из batch_07.json один раз.
+func anim_meta(id: String, pos: Vector2, scale_mult: float = 1.0) -> void:
+	anim_once(id, pos, AssetRegistry.get_scale(id) * scale_mult, AssetRegistry.fps_hint(id, 12.0), AssetRegistry.get_pivot(id))
+
+
+func revive_burst(feet: Vector2) -> void:
+	anim_meta("fx.revive", feet)
+
+
+func heal_pulse(feet: Vector2) -> void:
+	if low_quality and anims.size() > 10:
+		return
+	anim_meta("fx.heal_pulse", feet)
+
+
+func coin_burst(pos: Vector2) -> void:
+	anim_meta("fx.coin_burst", pos + Vector2(0, -30))
+
+
+func debris(pos: Vector2, surface: String) -> void:
+	if low_quality:
+		return
+	anim_meta("fx.debris." + surface, pos + Vector2(0, -ProjectileManager.HEIGHT))
 
 
 func hit_spark(pos: Vector2) -> void:
@@ -77,6 +103,7 @@ func impact(pos: Vector2, surface: String) -> void:
 		return
 	if AssetRegistry.file_exists(id):
 		anim_once(id, pos + Vector2(0, -ProjectileManager.HEIGHT), 0.5, 22.0)
+		debris(pos, surface)         # крошка/щепки/искры/комья поверх попадания (партия 7)
 	else:
 		spark(pos)
 
@@ -220,7 +247,8 @@ func _draw() -> void:
 		var fr := AssetRegistry.strip_frame(a.id, int(a.t * a.fps))
 		var fp: Vector2 = fr.frame_px
 		var s: float = a.scale
-		draw_texture_rect_region(fr.texture, Rect2(a.pos - fp * s * 0.5, fp * s), fr.region)
+		var pv: Vector2 = a.pivot
+		draw_texture_rect_region(fr.texture, Rect2(a.pos - pv * s, fp * s), fr.region)
 	for f in flames:
 		var k: float = f.t / f.life
 		var small := AssetRegistry.file_exists("fx.flame_stream")       # струя из арта несёт картинку; искры-частицы — лишь лёгкий шлейф

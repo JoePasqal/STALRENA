@@ -34,6 +34,9 @@ func _ready() -> void:
 	if mode in ["death", "all"]: await death_frames()
 	if mode == "locations": await locations_shots()
 	if mode == "pipes": await pipes_shots()
+	if mode == "boss7": await boss7_shots()
+	if mode == "fx7": await fx7_shots()
+	if mode == "widgets": await widgets_shot()
 	if mode == "heal": await heal_shot()
 	if mode == "atm6": await atm6_shots()
 	if mode == "hud6": await hud6_shots()
@@ -719,3 +722,89 @@ func heal_shot() -> void:
 	await _f(3)
 	var b := _crop_tall()
 	_sheet([a, b], 2, "heal_icons")
+
+
+## Виджеты темы партии 7 отдельно: ползунки, прокрутка, переключатели, список, вкладки.
+func widgets_shot() -> void:
+	var cl := CanvasLayer.new()
+	cl.layer = 50
+	add_child(cl)
+	var bg := ColorRect.new()
+	bg.color = Color(0.1, 0.12, 0.1)
+	bg.size = Vector2(1280, 720)
+	cl.add_child(bg)
+	var root := VBoxContainer.new()
+	root.theme = UiKit.theme()
+	root.position = Vector2(60, 40)
+	root.size = Vector2(600, 600)
+	root.add_theme_constant_override("separation", 14)
+	cl.add_child(root)
+	for v in [0.0, 0.3, 0.8, 1.0]:
+		var s := HSlider.new()
+		s.min_value = 0.0
+		s.max_value = 1.0
+		s.step = 0.05
+		s.value = v
+		s.custom_minimum_size = Vector2(400, 40)
+		root.add_child(s)
+	var c := CheckButton.new()
+	c.text = "Переключатель"
+	c.button_pressed = true
+	root.add_child(c)
+	var ob := OptionButton.new()
+	ob.add_item("Высокое")
+	ob.add_item("Низкое")
+	root.add_child(ob)
+	var sc := ScrollContainer.new()
+	sc.custom_minimum_size = Vector2(500, 140)
+	var vb := VBoxContainer.new()
+	for i in 12:
+		vb.add_child(Label.new())
+		(vb.get_child(i) as Label).text = "Строка %d" % i
+	sc.add_child(vb)
+	root.add_child(sc)
+	await _f(6)
+	get_viewport().get_texture().get_image().save_png("%s/widgets.png" % out)
+
+
+## Баннер выхода босса с карточками из партии 7 (волны 12, 24, 36).
+func boss7_shots() -> void:
+	for wd in [11, 23, 35]:
+		await _begin({}, wd)
+		game.hud.visible = true
+		game.hud.set_process(true)
+		game.set_physics_process(false)
+		game.hud.show_wave_intro(Session.run, wd + 1, game.plan)
+		await _f(4)
+		get_viewport().get_texture().get_image().save_png("%s/boss_card_w%d.png" % [out, wd + 1])
+		game.hud._banner_t = 0.0
+
+
+## Эффекты партии 7: возрождение + кольцо, пульс лечения, монеты, обломки, огонь/пар на земле (кадры серии).
+func fx7_shots() -> void:
+	game.cam.zoom = Vector2(1.6, 1.6)
+	var pl: Player = game.player
+	pl.visible = true
+	_setup_player("carbine", "", Vector2.RIGHT)
+	pl.debug_muzzle = false
+	var s: Vector2 = game.arena.start
+	var frames: Array = []
+	game.fx.revive_burst(pl.position)
+	pl.invuln_left = 2.0
+	game.fx.coin_burst(pl.position + Vector2(200, 0))
+	game.fx.heal_pulse(pl.position + Vector2(-200, 0))
+	game.fx.debris(s + Vector2(0, -160), "concrete")
+	game.fx.debris(s + Vector2(80, -160), "wood")
+	game.fx.debris(s + Vector2(160, -160), "metal")
+	game.fx.debris(s + Vector2(240, -160), "dirt")
+	game.hazards.add({"shape": "circle", "pos": s + Vector2(-320, 150), "radius": 95.0, "delay": 0.05, "life": 20.0, "damage": 0.0, "tick": 1.0, "palette": "fire", "source": "test", "tag": "molotov"})
+	game.hazards.add({"shape": "circle", "pos": s + Vector2(320, 150), "radius": 80.0, "delay": 0.05, "life": 20.0, "damage": 0.0, "tick": 1.0, "palette": "steam", "source": "test", "tag": "boss_steam"})
+	for k in 8:
+		for i in 3:
+			game.hazards.step(1.0 / 60.0)
+			game.fx.step(0.06)
+		pl._update_visuals(0.0)
+		pl.queue_redraw()
+		await _f(2)
+		var img := get_viewport().get_texture().get_image()
+		img.save_png("%s/fx7_%d.png" % [out, k])

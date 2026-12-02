@@ -9,6 +9,7 @@ signal menu_requested
 
 var game
 var _tab := 0
+var _tab_buttons: Array = []
 var _cards_box: GridContainer
 var _right_box: VBoxContainer
 var _bottom_box: HBoxContainer
@@ -94,6 +95,8 @@ func _ready() -> void:
 		tb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		tb.pressed.connect(func(): Sfx.play("click"); _tab = i; refresh())
 		tabs.add_child(tb)
+		_tab_buttons.append(tb)
+	_style_tabs()
 	var sc := ScrollContainer.new()
 	sc.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	sc.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
@@ -160,6 +163,7 @@ func refresh() -> void:
 	var run := _run()
 	if run == null:
 		return
+	_style_tabs()
 	var gw := run.next_wave()
 	var sec := run.sector_of(gw)
 	var boss := run.is_boss_wave(gw)
@@ -211,9 +215,31 @@ func _make_card(run: RunState, o: Dictionary) -> Control:
 	pc.add_child(v)
 	var rec := ShopService.recommend(run)
 	if not rec.is_empty() and int(rec.uid) == int(o.uid) and not dim:
-		var rl := UiKit.label("★ Рекомендуем: " + str(rec.reason), 15, Color(1.0, 0.85, 0.4))
-		rl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-		v.add_child(rl)
+		var bsb := UiKit.tex_box("ui.badge_recommended", 8.0, 6.0)
+		if bsb != null:
+			# бейдж из арта партии 7: звезда в [8,8,32,32], текст в text_safe_rect [44,8,178,32]; причина — мелким под бейджем
+			var badge := PanelContainer.new()
+			badge.add_theme_stylebox_override("panel", bsb)
+			badge.custom_minimum_size = Vector2(0, 38)
+			var hb := HBoxContainer.new()
+			hb.add_theme_constant_override("separation", 6)
+			if AssetRegistry.file_exists("icon.hud.star"):
+				var star := TextureRect.new()
+				star.texture = AssetRegistry.get_texture("icon.hud.star")
+				star.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+				star.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+				star.custom_minimum_size = Vector2(24, 24)
+				hb.add_child(star)
+			hb.add_child(UiKit.label("Рекомендуем", 16, Color(1.0, 0.93, 0.7)))
+			badge.add_child(hb)
+			v.add_child(badge)
+			var rsn := UiKit.label(str(rec.reason), 14, Color(1.0, 0.85, 0.4))
+			rsn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+			v.add_child(rsn)
+		else:
+			var rl := UiKit.label("★ Рекомендуем: " + str(rec.reason), 15, Color(1.0, 0.85, 0.4))
+			rl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+			v.add_child(rl)
 		if card_sb != null:
 			card_sb.modulate_color = Color(1.0, 0.9, 0.55)
 	if o.kind == "complete":
@@ -267,6 +293,11 @@ func _make_card(run: RunState, o: Dictionary) -> Control:
 			_buy(uid))
 	v.add_child(btn)
 	return pc
+
+
+func _style_tabs() -> void:
+	for i in _tab_buttons.size():
+		UiKit.style_tab(_tab_buttons[i], i == _tab)
 
 
 func _small(text: String, col: Color = UiKit.TEXT) -> Label:
@@ -560,6 +591,10 @@ func _build_bottom(run: RunState) -> void:
 		var rst := ShopService.revive_status(run)
 		var rv := UiKit.button("Возрождение · %d  (в запасе %d)" % [ShopService.revive_price(run), run.revives], Vector2(0, 50), 19)
 		rv.tooltip_text = "Если героя убьют, расходуется одно возрождение и эта же волна начнётся заново."
+		if AssetRegistry.file_exists("icon.shop.revive"):
+			rv.icon = AssetRegistry.get_texture("icon.shop.revive")
+			rv.expand_icon = true
+			rv.add_theme_constant_override("icon_max_width", 36)
 		rv.disabled = not rst.ok
 		rv.pressed.connect(func():
 			var r2 := ShopService.buy_revive(_run())

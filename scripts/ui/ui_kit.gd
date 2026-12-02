@@ -44,11 +44,46 @@ static func tex_box(id: String, margin_x: float = 14.0, margin_y: float = 8.0, t
 	sb.axis_stretch_horizontal = StyleBoxTexture.AXIS_STRETCH_MODE_STRETCH
 	sb.axis_stretch_vertical = StyleBoxTexture.AXIS_STRETCH_MODE_STRETCH
 	sb.modulate_color = tint
-	sb.content_margin_left = margin_x
-	sb.content_margin_right = margin_x
-	sb.content_margin_top = margin_y
-	sb.content_margin_bottom = margin_y
+	if margin_x >= 0.0:                 # отрицательное значение — оставить поля содержимого по полям 9-slice (нужно ползункам/прокрутке)
+		sb.content_margin_left = margin_x
+		sb.content_margin_right = margin_x
+		sb.content_margin_top = margin_y
+		sb.content_margin_bottom = margin_y
 	return sb
+
+
+## Вкладка магазина (партия 7): активная/обычная/наведение/недоступна.
+static func style_tab(b: Button, active: bool) -> void:
+	var n := "ui.tab_active" if active else "ui.tab_normal"
+	var h := "ui.tab_active" if active else "ui.tab_hover"
+	var map := {"normal": n, "hover": h, "pressed": "ui.tab_active", "disabled": "ui.tab_disabled"}
+	for st in map:
+		var sb := tex_box(map[st], 10.0, 6.0)
+		if sb != null:
+			b.add_theme_stylebox_override(st, sb)
+	if active:
+		b.add_theme_color_override("font_color", Color(1.0, 0.92, 0.72))
+
+
+## Переключатель: дорожка 96×48 + отдельная шляпка, склеены в одну текстуру (off — шляпка слева, on — справа).
+static var _toggle_cache: Dictionary = {}
+
+
+static func toggle_tex(on: bool) -> Texture2D:
+	if _toggle_cache.has(on):
+		return _toggle_cache[on]
+	var tid := "ui.toggle_on" if on else "ui.toggle_off"
+	if not (AssetRegistry.file_exists(tid) and AssetRegistry.file_exists("ui.toggle_knob")):
+		return null
+	var img: Image = AssetRegistry.get_texture(tid).get_image()
+	img.convert(Image.FORMAT_RGBA8)
+	var knob: Image = AssetRegistry.get_texture("ui.toggle_knob").get_image()
+	knob.convert(Image.FORMAT_RGBA8)
+	var c := Vector2i(72, 24) if on else Vector2i(24, 24)
+	img.blend_rect(knob, Rect2i(0, 0, knob.get_width(), knob.get_height()), c - Vector2i(knob.get_width() / 2, knob.get_height() / 2))
+	var t := ImageTexture.create_from_image(img)
+	_toggle_cache[on] = t
+	return t
 
 
 ## Кнопка «главное действие» (янтарная): начать волну, купить, продолжить.
@@ -85,6 +120,40 @@ static func theme() -> Theme:
 			t.set_stylebox(st, "Button", bsb)
 			if st != "disabled":
 				t.set_stylebox(st, "OptionButton", bsb)
+	# партия 7: переключатели, ползунки, полосы прокрутки, выпадающие списки
+	var ton := toggle_tex(true)
+	var toff := toggle_tex(false)
+	if ton != null and toff != null:
+		for nm in ["checked", "checked_disabled", "radio_checked"]:
+			t.set_icon(nm, "CheckButton", ton)
+		for nm in ["unchecked", "unchecked_disabled", "radio_unchecked"]:
+			t.set_icon(nm, "CheckButton", toff)
+	var trk := tex_box("ui.slider_track", -1.0, -1.0)
+	if trk != null and AssetRegistry.file_exists("ui.slider_grabber"):
+		t.set_stylebox("slider", "HSlider", trk)
+		var fl := tex_box("ui.slider_fill", -1.0, -1.0)
+		if fl != null:
+			t.set_stylebox("grabber_area", "HSlider", fl)
+			t.set_stylebox("grabber_area_highlight", "HSlider", fl)
+		var gr := AssetRegistry.get_texture("ui.slider_grabber")
+		for nm in ["grabber", "grabber_highlight", "grabber_disabled"]:
+			t.set_icon(nm, "HSlider", gr)
+	var sct := tex_box("ui.scroll_track", -1.0, -1.0)
+	var scg := tex_box("ui.scroll_grabber", -1.0, -1.0)
+	if sct != null and scg != null:
+		for cls in ["VScrollBar", "HScrollBar"]:
+			t.set_stylebox("scroll", cls, sct)
+			for nm in ["grabber", "grabber_highlight", "grabber_pressed"]:
+				t.set_stylebox(nm, cls, scg)
+	var dn := tex_box("ui.dropdown_normal", 14.0, 8.0)
+	var dh := tex_box("ui.dropdown_hover", 14.0, 8.0)
+	if dn != null and dh != null:
+		t.set_stylebox("normal", "OptionButton", dn)
+		t.set_stylebox("hover", "OptionButton", dh)
+		t.set_stylebox("pressed", "OptionButton", dh)
+		if AssetRegistry.file_exists("icon.hud.arrow_down"):
+			t.set_icon("arrow", "OptionButton", AssetRegistry.get_texture("icon.hud.arrow_down"))
+			t.set_constant("arrow_margin", "OptionButton", 10)
 	var psb := tex_box("ui.panel_frame", 28.0, 24.0)
 	if psb != null:
 		t.set_stylebox("panel", "PanelContainer", psb)

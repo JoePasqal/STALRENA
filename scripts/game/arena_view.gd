@@ -10,6 +10,9 @@ var _marks: Array = []
 var _decals: Array = []
 var _water_nodes: Array = []
 var _blotches: Array = []
+var _tex_variants: Array = []      # A/B/C плитки пола одной локации (края совместимы; без поворотов и отражений)
+var _tile_seed := 0
+var _overlays: Array = []          # редкие прозрачные наложения пола: {pos, id, a}
 
 
 func setup(m: ArenaModel, location_id: String, p_tint: Color, seed_v: int) -> void:
@@ -17,6 +20,11 @@ func setup(m: ArenaModel, location_id: String, p_tint: Color, seed_v: int) -> vo
 	floor_id = "floor." + location_id
 	tint = p_tint
 	_tex = AssetRegistry.get_texture(floor_id)
+	_tex_variants = [_tex]
+	for suf in ["_b", "_c"]:
+		if AssetRegistry.file_exists(floor_id + suf):
+			_tex_variants.append(AssetRegistry.get_texture(floor_id + suf))
+	_tile_seed = seed_v
 	z_index = -20
 	_marks.clear()
 	_decals.clear()
@@ -37,6 +45,11 @@ func setup(m: ArenaModel, location_id: String, p_tint: Color, seed_v: int) -> vo
 			"pumping": col = [Color(0.05, 0.05, 0.07, 0.25), Color(0.4, 0.3, 0.2, 0.14), Color(0.02, 0.02, 0.03, 0.22), Color(0.55, 0.55, 0.55, 0.12)][kind]
 			"flooded": col = [Color(0.12, 0.16, 0.08, 0.28), Color(0.2, 0.25, 0.12, 0.2), Color(0.05, 0.08, 0.05, 0.25), Color(0.3, 0.32, 0.2, 0.14)][kind]
 		_decals.append({"p": p, "rx": rng.randf_range(14, 60), "ry": rng.randf_range(8, 34), "a": rng.randf() * PI, "col": col, "crack": kind == 3 and rng.randf() < 0.6, "seed": rng.randi()})
+	_overlays.clear()
+	for i in int(3 * area_k):
+		var oid := "floor.overlay_stain" if rng.randf() < 0.55 else "floor.overlay_wear"
+		if AssetRegistry.file_exists(oid):
+			_overlays.append({"pos": Vector2(rng.randf_range(0.0, m.size.x), rng.randf_range(0.0, m.size.y)), "id": oid, "a": rng.randf_range(0.2, 0.35)})
 	_blotches.clear()
 	for i in int(16 * area_k):
 		var warm := rng.randf() < 0.5
@@ -69,9 +82,15 @@ func _draw() -> void:
 		while x < sz.x:
 			var w := minf(ts.x, sz.x - x)
 			var h := minf(ts.y, sz.y - y)
-			draw_texture_rect_region(_tex, Rect2(x, y, w, h), Rect2(0, 0, w, h), tint)
+			var vi := absi(hash(Vector3i(int(x / ts.x), int(y / ts.y), _tile_seed))) % _tex_variants.size()
+			draw_texture_rect_region(_tex_variants[vi], Rect2(x, y, w, h), Rect2(0, 0, w, h), tint)
 			x += ts.x
 		y += ts.y
+	# наложения пола (партия 7): тёмные пятна и светлая потёртость, редко и со смещением
+	for ov in _overlays:
+		var ot := AssetRegistry.get_texture(str(ov.id))
+		var opv := AssetRegistry.get_pivot(str(ov.id))
+		draw_texture(ot, ov.pos - opv, Color(tint.r, tint.g, tint.b, float(ov.a) * 0.8))
 	# крупные мягкие пятна света/тени: ломают повтор плитки пола на большой арене
 	for bl in _blotches:
 		for ring in 4:

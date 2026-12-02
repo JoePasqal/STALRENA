@@ -24,6 +24,7 @@ var cooldown := 0.0
 var flame_tick := 0.0
 var medkit := Medkit.new()
 var contact_guard_left := 0.0
+var _pulse_t := 0.0
 var regen_on := false          # идёт пассивная регенерация модуля (значок лечения над героем)
 var invuln_left := 0.0         # неуязвимость после возрождения (любой урон)
 var since_damage := 99.0
@@ -138,6 +139,8 @@ func use_medkit() -> bool:
 	if ok:
 		Sfx.play("heal")
 		game.fx.flash(position, Color(0.55, 0.85, 1.0), 26.0)
+		game.fx.heal_pulse(position)
+		_pulse_t = 1.0
 	return ok
 
 
@@ -164,6 +167,11 @@ func tick(dt: float) -> void:
 	_move(dt)
 	_aim_and_fire(dt)
 	# аптечка: непрерывно по накопленному времени, урон не прерывает
+	if medkit.active:
+		_pulse_t -= dt
+		if _pulse_t <= 0.0:
+			_pulse_t = 1.0
+			game.fx.heal_pulse(position)          # пульс каждую секунду, пока идёт лечение аптечкой
 	var heal := medkit.tick(dt)
 	if heal > 0.0:
 		hp = minf(max_hp, hp + heal)
@@ -454,6 +462,12 @@ func _draw() -> void:
 		var hf := AssetRegistry.strip_frame("fx.heal", int(Time.get_ticks_msec() / 110.0) % 6)
 		if not hf.is_empty():
 			draw_texture_rect_region(hf.texture, Rect2(-60, -102, 120, 120), hf.region, Color(1, 1, 1, 0.85))
+	if invuln_left > 0.0 and not dead and AssetRegistry.file_exists("fx.revive_ring"):
+		# кольцо неуязвимости после возрождения — под телом; длительность задаёт invuln_left, а не длина анимации
+		var rid := "fx.revive_ring"
+		var rfr := AssetRegistry.strip_frame(rid, int(Time.get_ticks_msec() / 1000.0 * AssetRegistry.fps_hint(rid, 10.0)) % 6)
+		var rsc := AssetRegistry.get_scale(rid)
+		draw_texture_rect_region(rfr.texture, Rect2(-AssetRegistry.get_pivot(rid) * rsc, rfr.frame_px * rsc), rfr.region, Color(1, 1, 1, clampf(invuln_left, 0.0, 1.0)))
 	if (medkit.active or regen_on) and not dead:
 		# значок лечения над головой: аптечка с плюсом (крупнее — аптечка, мельче — регенерация модуля), лёгкое покачивание
 		var ht := AssetRegistry.get_texture("icon.hud.medkit") if AssetRegistry.file_exists("icon.hud.medkit") else null

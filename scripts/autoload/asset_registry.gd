@@ -175,7 +175,7 @@ func get_armor_frame(id: String, dir: String) -> Dictionary:
 
 ## Метаданные поставок арта (assets/art_meta/*.json): сокеты героя, хват/дуло оружия.
 var meta := {}
-const META_FILES := ["res://assets/art_meta/batch_02.json", "res://assets/art_meta/batch_04.json", "res://assets/art_meta/batch_05.json", "res://assets/art_meta/batch_06.json", "res://assets/art_meta/weapons.json"]
+const META_FILES := ["res://assets/art_meta/batch_02.json", "res://assets/art_meta/batch_04.json", "res://assets/art_meta/batch_05.json", "res://assets/art_meta/batch_06.json", "res://assets/art_meta/batch_07.json", "res://assets/art_meta/weapons.json"]
 
 
 func _load_meta() -> void:

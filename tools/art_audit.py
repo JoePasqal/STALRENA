@@ -112,6 +112,8 @@ for a in m["assets"]:
         info = f"{w}x{h}"
         hud = a["id"].startswith("icon.hud.")          # иконки HUD партии 6: 64x64, безопасное поле не менее 6 px
         want, field = ((64, 64), 6) if hud else ((256, 256), 16)
+        if a["id"] == "icon.hud.arrow_down":            # партия 7: стрелка списка 32x32 с полем >= 3 px по заказу
+            want, field = (32, 32), 3
         if (w, h) != want: notes.append(f"ожидалось {want[0]}x{want[1]}, получено {w}x{h}")
         bb = alpha_bbox(im)
         if bb and (bb[0] < field or bb[1] < field or bb[2] > w - field or bb[3] > h - field): notes.append(f"поле < {field} px: {bb}")
