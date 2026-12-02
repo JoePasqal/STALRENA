@@ -1,7 +1,7 @@
 {
   "batch": 7,
   "status": "passed",
-  "png_count": 4,
+  "png_count": 23,
   "nonempty_unique_frames": 14,
   "exact_rgba_canvases": true,
   "metadata_hashes_bbox_alpha": true,
@@ -15,6 +15,25 @@
     "icon.shop.revive",
     "icon.hud.revive",
     "fx.revive",
-    "fx.revive_ring"
+    "fx.revive_ring",
+    "ui.tab_normal",
+    "ui.tab_hover",
+    "ui.tab_active",
+    "ui.tab_disabled",
+    "ui.toggle_off",
+    "ui.toggle_on",
+    "ui.toggle_knob",
+    "ui.slider_track",
+    "ui.slider_fill",
+    "ui.slider_grabber",
+    "ui.scroll_track",
+    "ui.scroll_grabber",
+    "ui.timer_bar_frame",
+    "ui.timer_bar_fill",
+    "ui.badge_recommended",
+    "icon.hud.star",
+    "ui.dropdown_normal",
+    "ui.dropdown_hover",
+    "icon.hud.arrow_down"
   ]
 }

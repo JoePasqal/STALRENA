@@ -474,12 +474,806 @@
         64
       ],
       "transparent_center_required": true
+    },
+    "ui.tab_normal": {
+      "target_path": "res://assets/art/ui/kit/tab_normal.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        160,
+        48
+      ],
+      "bbox_px": [
+        2,
+        2,
+        158,
+        46
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.07330827067669173,
+      "upscaled": false,
+      "sha256": "ecb8f661c98dacbe541dcfb24305b7999691abc87b61285b655d96e76c6fc86c",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.07330827067669173,
+        0.06518518518518518
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224
+    },
+    "ui.tab_hover": {
+      "target_path": "res://assets/art/ui/kit/tab_hover.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        160,
+        48
+      ],
+      "bbox_px": [
+        2,
+        2,
+        158,
+        46
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.07303370786516854,
+      "upscaled": false,
+      "sha256": "9a1a45b6707804d076b4c25363c4e88717c646f20b9c14516cd4c7a76375c8d0",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.07303370786516854,
+        0.06480117820324006
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224
+    },
+    "ui.tab_active": {
+      "target_path": "res://assets/art/ui/kit/tab_active.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        160,
+        48
+      ],
+      "bbox_px": [
+        2,
+        2,
+        158,
+        46
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.07303370786516854,
+      "upscaled": false,
+      "sha256": "02a63227fd541a5d84f9bb517810d9b6a62f461e87c45a3aba9e963f46db19fc",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.07303370786516854,
+        0.06499261447562776
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224
+    },
+    "ui.tab_disabled": {
+      "target_path": "res://assets/art/ui/kit/tab_disabled.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        160,
+        48
+      ],
+      "bbox_px": [
+        2,
+        2,
+        158,
+        46
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.07303370786516854,
+      "upscaled": false,
+      "sha256": "80d165f4cc4b4d02488bcc0da54e9fcaf75124996552afa004e045e3621bd15b",
+      "alpha_extrema": [
+        0,
+        224
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.07303370786516854,
+        0.06480117820324006
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224
+    },
+    "ui.toggle_off": {
+      "target_path": "res://assets/art/ui/kit/toggle_off.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        48
+      ],
+      "bbox_px": [
+        2,
+        2,
+        94,
+        46
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1774,
+        887
+      ],
+      "source_to_png_scale": 0.07927927927927927,
+      "upscaled": false,
+      "sha256": "6efbc5ee9b3c1ee7fb8706a80a93bc59895937d9da5880dd8eb93c589778e97e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.054277286135693215,
+        0.07927927927927927
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224,
+      "knob_center_px": [
+        24,
+        24
+      ]
+    },
+    "ui.toggle_on": {
+      "target_path": "res://assets/art/ui/kit/toggle_on.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        48
+      ],
+      "bbox_px": [
+        2,
+        2,
+        94,
+        46
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1774,
+        887
+      ],
+      "source_to_png_scale": 0.07942238267148015,
+      "upscaled": false,
+      "sha256": "0a5cd9a84ed135343e4486aa6e2d4a47edf33e785dd85c0bf101068ecbe2af90",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.054341405788541054,
+        0.07942238267148015
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224,
+      "knob_center_px": [
+        72,
+        24
+      ]
+    },
+    "ui.toggle_knob": {
+      "target_path": "res://assets/art/ui/kit/toggle_knob.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        40,
+        40
+      ],
+      "bbox_px": [
+        2,
+        2,
+        37,
+        38
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.03048264182895851,
+      "upscaled": false,
+      "sha256": "a9a96e342d8572b6debca35f1b54e685179957ab8e93e188b5a122091954b4bd",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "resize_mode": "uniform"
+    },
+    "ui.slider_track": {
+      "target_path": "res://assets/art/ui/kit/slider_track.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        24
+      ],
+      "bbox_px": [
+        2,
+        2,
+        254,
+        22
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1295,
+        1214
+      ],
+      "source_to_png_scale": 0.20202020202020202,
+      "upscaled": false,
+      "sha256": "f98213752d72d694cc1380e16fd5360bb2a2c9a022d6ced7c3a2e8a02268d0ef",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.20015885623510724,
+        0.20202020202020202
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224,
+      "fill_rect_px": [
+        8,
+        4,
+        248,
+        20
+      ]
+    },
+    "ui.slider_fill": {
+      "target_path": "res://assets/art/ui/kit/slider_fill.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        16
+      ],
+      "bbox_px": [
+        0,
+        2,
+        256,
+        14
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1586,
+        992
+      ],
+      "source_to_png_scale": 0.16463022508038586,
+      "upscaled": false,
+      "sha256": "a3731359b65f7c2a30af8b568306f1c574c469194acb98f191a566b1765ac74d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.16463022508038586,
+        0.15789473684210525
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "seamless_axes": "x",
+      "nine_slice_px": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "nine_slice_edge_mode": "stretch"
+    },
+    "ui.slider_grabber": {
+      "target_path": "res://assets/art/ui/kit/slider_grabber.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        40,
+        40
+      ],
+      "bbox_px": [
+        2,
+        2,
+        38,
+        38
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.03035413153456998,
+      "upscaled": false,
+      "sha256": "3a88329ec0c6cd466f48af8a3e459cba163a2ebc14fe31cd34baca0fb53b0017",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "resize_mode": "uniform"
+    },
+    "ui.scroll_track": {
+      "target_path": "res://assets/art/ui/kit/scroll_track.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        24,
+        128
+      ],
+      "bbox_px": [
+        2,
+        2,
+        22,
+        126
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        941,
+        1672
+      ],
+      "source_to_png_scale": 0.09803921568627451,
+      "upscaled": false,
+      "sha256": "64f6a3f24a7ed93252b9fec963fc32284c7dd9563611b7083ca778d7a69caa6d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.09803921568627451,
+        0.07588739290085679
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224
+    },
+    "ui.scroll_grabber": {
+      "target_path": "res://assets/art/ui/kit/scroll_grabber.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        24,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        22,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        768,
+        2048
+      ],
+      "source_to_png_scale": 0.0425531914893617,
+      "upscaled": false,
+      "sha256": "aee57cda4dd501c27c0dd012d55e178454695fa37d65077fba207115f4350b51",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.0425531914893617,
+        0.02967359050445104
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224
+    },
+    "ui.timer_bar_frame": {
+      "target_path": "res://assets/art/ui/kit/timer_bar_frame.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        384,
+        40
+      ],
+      "bbox_px": [
+        2,
+        2,
+        382,
+        38
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1261,
+        1247
+      ],
+      "source_to_png_scale": 0.34951456310679613,
+      "upscaled": false,
+      "sha256": "b1baa8f52cb435d044024ffd4edd81218c8b0800b2a7696631dbf342f4063b0c",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.3064516129032258,
+        0.34951456310679613
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        16,
+        12,
+        16,
+        12
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224,
+      "fill_rect_px": [
+        18,
+        8,
+        366,
+        32
+      ]
+    },
+    "ui.timer_bar_fill": {
+      "target_path": "res://assets/art/ui/kit/timer_bar_fill.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        28
+      ],
+      "bbox_px": [
+        0,
+        2,
+        256,
+        26
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.22018348623853212,
+      "upscaled": false,
+      "sha256": "729bbe66372db0ccbff3923540c5fca4633cceded3977fb4ea9520dbbda88bfe",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.11797235023041475,
+        0.22018348623853212
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "seamless_axes": "x",
+      "nine_slice_px": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "nine_slice_edge_mode": "stretch"
+    },
+    "ui.badge_recommended": {
+      "target_path": "res://assets/art/ui/kit/badge_recommended.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        40
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        38
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.08768656716417911,
+      "upscaled": false,
+      "sha256": "7693a7303cfb1a1a6e94c965f411cdac5ad2838bfdfc42c86fbfc584ec0a8c9c",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.08768656716417911,
+        0.05429864253393665
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        16,
+        12,
+        16,
+        12
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224,
+      "text_safe_rect_px": [
+        44,
+        8,
+        178,
+        32
+      ],
+      "text_safe_rect_format": "ltrb_exclusive",
+      "icon_rect_px": [
+        8,
+        8,
+        32,
+        32
+      ]
+    },
+    "icon.hud.star": {
+      "target_path": "res://assets/art/ui/kit/hud_star.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        64,
+        64
+      ],
+      "bbox_px": [
+        8,
+        8,
+        56,
+        56
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.03944124897288414,
+      "upscaled": false,
+      "sha256": "8d8879a40650e44412b545119ec3dd8abbcaaf2602fde8ffa8e1abbf1e28b1a4",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "ui.dropdown_normal": {
+      "target_path": "res://assets/art/ui/kit/dropdown_normal.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        48
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        46
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.08979591836734693,
+      "upscaled": false,
+      "sha256": "954713dea6a4fbedd771d97365111fed8e2f969d4b446fdb9b712594d7cf834e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.08901515151515152,
+        0.08979591836734693
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224,
+      "arrow_center_px": [
+        164,
+        24
+      ]
+    },
+    "ui.dropdown_hover": {
+      "target_path": "res://assets/art/ui/kit/dropdown_hover.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        192,
+        48
+      ],
+      "bbox_px": [
+        2,
+        2,
+        190,
+        46
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.09263157894736843,
+      "upscaled": false,
+      "sha256": "689d764c93cb1a51373c7ead1760766645fc8e59e84298be024cf58c80ef7076",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "source_to_png_scale_xy": [
+        0.08956646021915197,
+        0.09263157894736843
+      ],
+      "resampling": "downsample_to_ui_geometry",
+      "nine_slice_px": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 224,
+      "arrow_center_px": [
+        164,
+        24
+      ]
+    },
+    "icon.hud.arrow_down": {
+      "target_path": "res://assets/art/ui/kit/hud_arrow_down.png",
+      "priority": 2,
+      "status": "prepared",
+      "canvas_px": [
+        32,
+        32
+      ],
+      "bbox_px": [
+        4,
+        8,
+        28,
+        24
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.02330097087378641,
+      "upscaled": false,
+      "sha256": "480fa74bcbc5edfb7d0365bda4a42d9ef2b9ac92ab732e6e29678ed868f492f1",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
     }
   },
   "priorities": {
     "1": {
       "status": "prepared",
       "png_count": 4,
+      "runtime_verified": false
+    },
+    "2": {
+      "status": "prepared",
+      "png_count": 19,
       "runtime_verified": false
     }
   },
