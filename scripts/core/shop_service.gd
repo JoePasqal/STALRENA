@@ -431,6 +431,9 @@ static func recommend(run: RunState) -> Dictionary:
 				if o.type == "armor" and run.equipped_armor == "":
 					score = 95.0
 					reason = "у вас нет брони — это больше ХП"
+				elif o.type == "weapon" and _weapon_potential(str(o.id)) >= _weapon_potential(run.equipped_weapon) * 1.4 and run.weapons.get(o.id) == null:
+					score = 105.0
+					reason = "мощнее вашего оружия (ранг 1: ×%.1f урона в секунду)" % (_weapon_potential(str(o.id)) / maxf(_weapon_potential(run.equipped_weapon), 1.0))
 				elif o.type == "weapon" and run.weapons.size() < 2:
 					score = 45.0
 					reason = "второе оружие на выбор"
@@ -444,3 +447,10 @@ static func recommend(run: RunState) -> Dictionary:
 			best_score = score
 			best = {"uid": int(o.uid), "reason": reason}
 	return best
+
+
+## Потенциал оружия для подсказок: урон в секунду на 1-м ранге без бонусов (ранг умножает всех одинаково).
+static func _weapon_potential(id: String) -> float:
+	var tmp := RunState.new_run(1)
+	tmp.weapons[id] = {"rank": 1, "mastery": 0}
+	return StatCalc.weapon_dps(StatCalc.weapon_stats(tmp, id))

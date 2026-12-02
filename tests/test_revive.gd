@@ -41,6 +41,23 @@ func _ready() -> void:
 	check(run.revives == int(GameData.B.revive.max_stock), "запас ограничен max_stock", str(run.revives))
 	var back := RunState.from_dict(JSON.parse_string(JSON.stringify(run.to_dict())))
 	check(back.revives == run.revives, "запас возрождений сохраняется в сохранении")
+	# рекомендуемая покупка: до 5-го уровня магазина; предпочитает части активного оружия, мощное базовое оружие вместо тупика
+	var rr := RunState.new_run(9)
+	rr.phase = "shop"
+	rr.coins = 200
+	rr.shop_level = 2
+	rr.offers = [
+		{"uid": 1, "kind": "module", "type": "", "id": "amplifier", "fam": "", "target_rank": 0, "price": 18, "bought": false},
+		{"uid": 2, "kind": "base", "type": "weapon", "id": "carbine", "fam": "", "target_rank": 0, "price": 36, "bought": false},
+		{"uid": 3, "kind": "part", "type": "weapon", "id": "pistol", "fam": "weapon:pistol", "target_rank": 2, "price": 10, "bought": false},
+	]
+	var rec := ShopService.recommend(rr)
+	check(not rec.is_empty() and int(rec.uid) == 2, "рекомендация: мощное базовое оружие выше частей слабого пистолета", str(rec))
+	rr.weapons["carbine"] = {"rank": 1, "mastery": 0}
+	rec = ShopService.recommend(rr)
+	check(not rec.is_empty() and int(rec.uid) == 3, "рекомендация: часть активного оружия, когда сильное уже куплено", str(rec))
+	rr.shop_level = 5
+	check(ShopService.recommend(rr).is_empty(), "рекомендации нет с 5-го уровня магазина")
 	# бой: гибель с возрождением
 	run.coins = 100
 	run.revives = 1
