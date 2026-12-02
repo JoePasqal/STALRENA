@@ -153,14 +153,24 @@ static func sell_module(run: RunState, id: String) -> Dictionary:
 
 
 # ---- мастерство -----------------------------------------------------------
+## Сколько мастерств можно купить за один визит: растёт с волной (данные shop.mastery.purchases_per_visit_stages),
+## чтобы поздняя игра не упиралась в «одна покупка за магазин», когда монет уже хватает.
+static func mastery_visit_limit(run: RunState) -> int:
+	var cfg: Dictionary = GameData.B.shop.mastery
+	for st in cfg.get("purchases_per_visit_stages", []):
+		if run.waves_completed < int(st.until_wave):
+			return int(st.purchases)
+	return int(cfg.get("total_purchases_per_shop_visit", 1))
+
+
 static func mastery_status(run: RunState, kind: String) -> Dictionary:
 	var cfg: Dictionary = GameData.B.shop.mastery
 	if not in_shop(run):
 		return fail("Только в магазине")
 	if run.waves_completed < 1:
 		return fail("Мастерство открывается после первой волны")
-	if run.mastery_bought_this_shop:
-		return fail("Мастерство уже куплено в этом магазине")
+	if run.mastery_count_this_shop >= mastery_visit_limit(run):
+		return fail("Лимит мастерства в этом магазине (%d)" % mastery_visit_limit(run))
 	var e: Dictionary
 	if kind == "weapon":
 		e = run.weapons.get(run.equipped_weapon, {})
@@ -186,6 +196,7 @@ static func buy_mastery(run: RunState, kind: String) -> Dictionary:
 	else:
 		run.armors[run.equipped_armor].mastery += 1
 	run.mastery_bought_this_shop = true
+	run.mastery_count_this_shop += 1
 	refresh_max_hp(run, old)
 	if in_shop(run):
 		run.hp = StatCalc.max_hp(run)

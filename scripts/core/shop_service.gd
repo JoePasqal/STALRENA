@@ -330,6 +330,7 @@ static func upgrade_shop(run: RunState) -> Dictionary:
 ## Вызывается один раз после победы (внутри Economy.complete_wave).
 static func on_enter_shop(run: RunState) -> void:
 	run.mastery_bought_this_shop = false
+	run.mastery_count_this_shop = 0
 	if run.shop_locked:
 		run.shop_locked = false         # замок действует на один вход; набор и пустые места сохраняются
 	else:

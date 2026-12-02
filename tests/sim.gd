@@ -91,10 +91,14 @@ func shop_phase() -> void:
 			greedy_buy(run)
 		# мастерство: броня чётные визиты, оружие нечётные; запас 18 на аптечку
 		var kinds: Array = ["armor", "weapon"] if _visit % 2 == 0 else ["weapon", "armor"]
-		for k in kinds:
-			if run.coins >= int(GameData.B.shop.mastery.cost) + 18 and Inventory.mastery_status(run, k).ok:
-				Inventory.buy_mastery(run, k)
-				break
+		var bought_any := true
+		while bought_any:
+			bought_any = false
+			for k in kinds:
+				if run.coins >= int(GameData.B.shop.mastery.cost) + 18 and Inventory.mastery_status(run, k).ok:
+					Inventory.buy_mastery(run, k)
+					bought_any = true
+					break
 		while run.medkits < 2 and run.coins >= int(GameData.B.medkit.price) and ShopService.medkit_status(run).ok:
 			ShopService.buy_medkit(run)
 	var up := ShopService.upgrade_status(run)

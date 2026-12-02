@@ -24,7 +24,8 @@ var offers: Array = []
 var offer_seq: int = 0
 var shop_locked: bool = false
 var pity: int = 0
-var mastery_bought_this_shop: bool = false
+var mastery_bought_this_shop: bool = false      # куплено хотя бы одно мастерство в этом визите
+var mastery_count_this_shop: int = 0            # сколько куплено в этом визите (лимит растёт с волной)
 var last_purchase: Dictionary = {}
 var coins_at_wave_start: int = 0
 var archetype_history: Array = []
@@ -129,6 +130,7 @@ func to_dict() -> Dictionary:
 		"shop_locked": shop_locked,
 		"pity": pity,
 		"mastery_bought_this_shop": mastery_bought_this_shop,
+		"mastery_count_this_shop": mastery_count_this_shop,
 		"last_purchase": last_purchase.duplicate(true),
 		"coins_at_wave_start": coins_at_wave_start,
 		"archetype_history": archetype_history.duplicate(),
@@ -190,6 +192,7 @@ static func from_dict(d: Dictionary) -> RunState:
 	r.shop_locked = bool(d.get("shop_locked", false))
 	r.pity = int(d.get("pity", 0))
 	r.mastery_bought_this_shop = bool(d.get("mastery_bought_this_shop", false))
+	r.mastery_count_this_shop = int(d.get("mastery_count_this_shop", 1 if r.mastery_bought_this_shop else 0))
 	r.last_purchase = d.get("last_purchase", {})
 	r.coins_at_wave_start = int(d.get("coins_at_wave_start", 0))
 	r.archetype_history = d.get("archetype_history", [])

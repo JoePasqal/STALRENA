@@ -491,6 +491,7 @@
       "cost": 80,
       "increment_fraction_of_rank_v_base": 0.05,
       "total_purchases_per_shop_visit": 1,
+      "purchases_per_visit_stages": [{"until_wave": 30, "purchases": 1}, {"until_wave": 80, "purchases": 2}, {"until_wave": 100000, "purchases": 3}],
       "separate_weapon_family_counters": true,
       "separate_armor_family_counters": true
     },

@@ -501,6 +501,18 @@ func t_mastery() -> void:
 	r3.waves_completed = 3
 	r3.coins = 500
 	check(not Inventory.buy_mastery(r3, "weapon").ok, "16: только на V ранге")
+	# лимит покупок за визит растёт с волной: 1 → 2 (с 31-й) → 3 (с 81-й)
+	for pair in [[5, 1], [29, 1], [30, 2], [79, 2], [80, 3], [129, 3]]:
+		var rl := fresh()
+		rl.waves_completed = pair[0]
+		rl.coins = 5000
+		rl.weapons.carbine = {"rank": 5, "mastery": 0}
+		rl.equipped_weapon = "carbine"
+		var got := 0
+		for i in 6:
+			if Inventory.buy_mastery(rl, "weapon").ok:
+				got += 1
+		check(got == pair[1] and Inventory.mastery_visit_limit(rl) == pair[1], "16: за визит на %d пройденных волнах можно %d мастерств" % [pair[0], pair[1]], str(got))
 	# броня: +5% от ХП V ранга
 	var r4 := fresh()
 	r4.waves_completed = 2
