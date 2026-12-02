@@ -90,5 +90,37 @@
   "ui.toggle_on": {
     "prompt": "Use case: precise-object-edit. Change ONLY state of the reference game control, preserve exact silhouette, geometry, material, framing and rivet positions. One blank pill-shaped toggle switch TRACK, same shape as off version, on state: restrained amber inner channel in copper rim. NO knob and NO symbols. Central field remains completely blank dark olive gray, no text or symbols. Genuine transparent RGBA, no shadow or outside bloom, no mockup. Native source large. Do not add a thumb/knob; it is separate.",
     "generator": "built-in imagegen"
+  },
+  "fx.fire_ground": {
+    "prompt": "Use case: stylized-concept. Production STALRENA hand-painted detailed 2D game VFX, slightly angled top-down camera. Genuine transparent RGBA source, NO surface plane, no cast shadow, no grid lines, no text, letters or numbers. EXACTLY 6 phases in a regular 3 columns x 2 rows SOURCE grid of equal cells. Every cell self-contained with at least 10% completely transparent margin; no particles or haze may overlap adjacent cells. Every source cell at least 256x256. Keep common scale and exact fixed origin in every cell. Exporter repacks to a horizontal strip. Small GROUND FIRE patch: low orange-red flame tongues and glowing embers rising above an open elliptical footprint. Six cycling phases of ongoing established fire, fixed base origin centered horizontally at 78.125% cell height. No fireball, no solid orange disk, no floor or black shadow.",
+    "generator": "built-in imagegen"
+  },
+  "fx.debris.wood": {
+    "prompt": "Use case: background-extraction. Remove ALL white paper and grid background from this six-frame wood debris sheet. Keep ONLY brown wood splinters and tiny ochre sawdust grains. Every other pixel is fully transparent. Preserve exact 3 columns x 2 rows, same six phases, positions and scale. True transparent RGBA cutout, no replacement matte, no outside shadow or haze, no new artwork.",
+    "generator": "built-in imagegen"
+  },
+  "fx.debris.dirt": {
+    "prompt": "Use case: stylized-concept. Production STALRENA hand-painted detailed 2D game VFX, slightly angled top-down camera. Genuine transparent RGBA source, NO surface plane, no cast shadow, no grid lines, no text, letters or numbers. EXACTLY 6 phases in a regular 3 columns x 2 rows SOURCE grid of equal cells. Every cell self-contained with at least 10% completely transparent margin; no particles or haze may overlap adjacent cells. Every source cell at least 256x256. Keep common scale and exact fixed origin in every cell. Exporter repacks to a horizontal strip. Projectile debris burst: only BROWN SOIL clods and tiny faint earth-brown dust grains. Six phases: tiny first chips, full debris ejection, expanding fragments, falling fragments, few residual bits, final sparse bits. Center fixed at cell center. No surface, no impact hole or background haze, no fireball, no other materials.",
+    "generator": "built-in imagegen"
+  },
+  "fx.coin_burst": {
+    "prompt": "Use case: background-extraction. Remove ALL pale white/gray haze, bloom clouds, flat patches and background from this eight-frame coin effect. Keep ONLY the individual gold coins and a few small star glints. Genuine fully transparent RGBA everywhere else, including between coins and across frame boundaries. Preserve exact 4 columns x 2 rows, same eight phases and positions/scale. No replacement matte, no extra glow, no text.",
+    "generator": "built-in imagegen"
+  },
+  "fx.debris.concrete": {
+    "prompt": "Use case: stylized-concept. Production STALRENA hand-painted detailed 2D game VFX, slightly angled top-down camera. Genuine transparent RGBA source, NO surface plane, no cast shadow, no grid lines, no text, letters or numbers. EXACTLY 6 phases in a regular 3 columns x 2 rows SOURCE grid of equal cells. Every cell self-contained with at least 10% completely transparent margin; no particles or haze may overlap adjacent cells. Every source cell at least 256x256. Keep common scale and exact fixed origin in every cell. Exporter repacks to a horizontal strip. Projectile debris burst: only small GRAY CONCRETE chips and chalk-gray dust. Six phases: tiny first chips, full debris ejection, expanding fragments, falling fragments, few residual bits, final sparse bits. Center fixed at cell center. No surface, no impact hole or background haze, no fireball, no other materials.",
+    "generator": "built-in imagegen"
+  },
+  "fx.heal_pulse": {
+    "prompt": "Use case: stylized-concept. Production STALRENA hand-painted detailed 2D game VFX, slightly angled top-down camera. Genuine transparent RGBA source, NO surface plane, no cast shadow, no grid lines, no text, letters or numbers. EXACTLY 6 phases in a regular 3 columns x 2 rows SOURCE grid of equal cells. Every cell self-contained with at least 10% completely transparent margin; no particles or haze may overlap adjacent cells. Every source cell at least 256x256. Keep common scale and exact fixed origin in every cell. Exporter repacks to a horizontal strip. Cold CYAN healing pulse: open low elliptical soft blue ring around hero feet, a few blue-white motes moving along the rim, six phases expanding/fading pulse. EMPTY fully transparent interior throughout, no solid disk, no plus sign or medical pouch, no person. Ring center locked at 50% cell width and 78.125% cell height.",
+    "generator": "built-in imagegen"
+  },
+  "fx.steam_ground": {
+    "prompt": "Use case: stylized-concept. Production STALRENA hand-painted detailed 2D game VFX, slightly angled top-down camera. Genuine transparent RGBA source, NO surface plane, no cast shadow, no grid lines, no text, letters or numbers. EXACTLY 6 phases in a regular 3 columns x 2 rows SOURCE grid of equal cells. Every cell self-contained with at least 10% completely transparent margin; no particles or haze may overlap adjacent cells. Every source cell at least 256x256. Keep common scale and exact fixed origin in every cell. Exporter repacks to a horizontal strip. Small GROUND STEAM vent effect: soft pale gray-white wisps curling upward from a tiny centered ground origin at 78.125% cell height. Six ongoing cycling phases, thin open translucent billows with clear gaps. No solid white cloud disk, no pipe or floor, no shadow.",
+    "generator": "built-in imagegen"
+  },
+  "fx.debris.metal": {
+    "prompt": "Use case: stylized-concept. Production STALRENA hand-painted detailed 2D game VFX, slightly angled top-down camera. Genuine transparent RGBA source, NO surface plane, no cast shadow, no grid lines, no text, letters or numbers. EXACTLY 6 phases in a regular 3 columns x 2 rows SOURCE grid of equal cells. Every cell self-contained with at least 10% completely transparent margin; no particles or haze may overlap adjacent cells. Every source cell at least 256x256. Keep common scale and exact fixed origin in every cell. Exporter repacks to a horizontal strip. Projectile debris burst: only dark GRAY METAL shards with a few bright warm-white pinpoint sparks. Six phases: tiny first chips, full debris ejection, expanding fragments, falling fragments, few residual bits, final sparse bits. Center fixed at cell center. No surface, no impact hole or background haze, no fireball, no other materials.",
+    "generator": "built-in imagegen"
   }
 }

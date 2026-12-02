@@ -1263,6 +1263,1507 @@
         255
       ],
       "runtime_verified": false
+    },
+    "fx.fire_ground": {
+      "target_path": "res://assets/art/fx/fire_ground.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1536,
+        256
+      ],
+      "bbox_px": [
+        14,
+        9,
+        1523,
+        236
+      ],
+      "pivot_px": [
+        128,
+        200
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.7639751552795031,
+      "upscaled": false,
+      "sha256": "4062922994acb53d0169a0f54d7423d96c0564d219cf13cf0a0620e634b8a6d1",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 6,
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            14,
+            69,
+            247,
+            226
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "22e0e14acfdb395605ea650ae44832fe039a1a7b5e173dcde1724c9f57e31b70",
+          "source_anchor_px": [
+            256.0,
+            428.0046324097109
+          ],
+          "registration_offset_px": [
+            -68,
+            -127
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            10,
+            38,
+            245,
+            229
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "d894b851d04f569e9eba533fa620ea3be904df8a458872653066528889728c7c",
+          "source_anchor_px": [
+            256.0,
+            425.62866524129504
+          ],
+          "registration_offset_px": [
+            -68,
+            -125
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            5,
+            13,
+            243,
+            236
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "8d77c8573e39981830a249005ad57ad2f187f2fb8bfa62edccd935fa49d30885",
+          "source_anchor_px": [
+            256.0,
+            414.907437567861
+          ],
+          "registration_offset_px": [
+            -68,
+            -117
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            16,
+            9,
+            247,
+            234
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "9c9025421ce8faaa1d940c4199a0a12ff77dd2f6066366ce18bfde95ffb33059",
+          "source_anchor_px": [
+            256.0,
+            416.9834705702958
+          ],
+          "registration_offset_px": [
+            -68,
+            -119
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            10,
+            56,
+            246,
+            230
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "7cd29046b404018a29e335e7194bd2dc35da3e6dfd30f3a29208817c82b2ccf8",
+          "source_anchor_px": [
+            256.0,
+            422.5016398018282
+          ],
+          "registration_offset_px": [
+            -68,
+            -123
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            9,
+            71,
+            243,
+            226
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "14d74c736457f6a1b55f69baf23a2fc999320a9145849d41e171bfeda00074a1",
+          "source_anchor_px": [
+            256.0,
+            428.09136198598327
+          ],
+          "registration_offset_px": [
+            -68,
+            -127
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "source_grid": [
+        3,
+        2
+      ],
+      "loop": true,
+      "fps_hint": 10,
+      "frame_origin_px": [
+        128,
+        200
+      ]
+    },
+    "fx.steam_ground": {
+      "target_path": "res://assets/art/fx/steam_ground.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1536,
+        256
+      ],
+      "bbox_px": [
+        94,
+        5,
+        1453,
+        202
+      ],
+      "pivot_px": [
+        128,
+        200
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.65,
+      "upscaled": false,
+      "sha256": "d98aec86434e8042278ce64bc65936fb6eefb2f9bbed330346f9c9df86d50342",
+      "alpha_extrema": [
+        0,
+        250
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 6,
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            94,
+            115,
+            169,
+            202
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "b3bd7c04a62f074389242ea2474b627662f279c4b4117b34cdc84a74a827d2a1",
+          "source_anchor_px": [
+            362.0,
+            323.0
+          ],
+          "registration_offset_px": [
+            -107,
+            -10
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            83,
+            62,
+            196,
+            202
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "8ac622aa8448da4136efbb3c783bbac9b344d4ea100d92aec28c5036cd9858c3",
+          "source_anchor_px": [
+            362.0,
+            323.0
+          ],
+          "registration_offset_px": [
+            -107,
+            -10
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            66,
+            21,
+            196,
+            202
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "daab1e21ad2a65164b1480a9c280521f674f30bd660e3c7dd0a4dfab1a1ff377",
+          "source_anchor_px": [
+            362.0,
+            323.0
+          ],
+          "registration_offset_px": [
+            -107,
+            -10
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            55,
+            5,
+            198,
+            202
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "c859a053bcc8d2d6f0035132ccec851a94095f2a1ac78cd672b0c697236fb185",
+          "source_anchor_px": [
+            362.0,
+            323.0
+          ],
+          "registration_offset_px": [
+            -107,
+            -10
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            75,
+            44,
+            186,
+            202
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "70166d9cf83a77fec28504623bc19ef421076c169cb9611ed905b484d56aef9b",
+          "source_anchor_px": [
+            362.0,
+            323.0
+          ],
+          "registration_offset_px": [
+            -107,
+            -10
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            82,
+            94,
+            173,
+            202
+          ],
+          "pivot_px": [
+            128,
+            200
+          ],
+          "rgba_sha256": "4841d0d7b9531e49b16d55c35cb8f5d70bb8292d0d13f8e84c4fbc739697338e",
+          "source_anchor_px": [
+            362.0,
+            323.0
+          ],
+          "registration_offset_px": [
+            -107,
+            -10
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "source_grid": [
+        3,
+        2
+      ],
+      "loop": true,
+      "fps_hint": 8,
+      "frame_origin_px": [
+        128,
+        200
+      ]
+    },
+    "fx.debris.concrete": {
+      "target_path": "res://assets/art/fx/debris/concrete.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        55,
+        5,
+        747,
+        119
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.251063829787234,
+      "upscaled": false,
+      "sha256": "f53a30bcda48a76f86c19f673a138308ea123de250a2f1a54fb5fb7096053e1b",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            55,
+            52,
+            76,
+            76
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "12f3b48202edfa40f14ea9e18fbc5e926cbdd049c81f4934ec71c0b2700a6961",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            0,
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            19,
+            25,
+            100,
+            101
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "202e5d402bb0110eb160c3a513a8e7972a37e452be132530f330894d7f1e1cce",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            0,
+            0
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            10,
+            9,
+            118,
+            114
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "a39fc2f90b0a53b7ca4bd4345d20df383088e3ec8e1ed4d666c16abec80bae06",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            0,
+            0
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            8,
+            5,
+            117,
+            119
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "99becc28b85fd4f2ea913e6e132c2ebf8718d0e219eb095aee824a9db1e53ab8",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            0,
+            0
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            11,
+            35,
+            108,
+            118
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "8995af909f9f18589958b2db8cd1f47a20448bf68bbe68e1f95ae93af70243a6",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            0,
+            0
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            12,
+            58,
+            107,
+            115
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "bd0d8e4f75e57bf2bb14624923fb21b26822309c4bdecb01166953fd9c8d36ca",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            0,
+            0
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "source_grid": [
+        3,
+        2
+      ],
+      "loop": false,
+      "fps_hint": 20,
+      "frame_origin_px": [
+        64,
+        64
+      ]
+    },
+    "fx.debris.wood": {
+      "target_path": "res://assets/art/fx/debris/wood.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        53,
+        14,
+        731,
+        118
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.2706422018348624,
+      "upscaled": false,
+      "sha256": "1f6bdf23307481bf6c1bb2de17e923d217d6ee4711c425252261d561cf1c5d07",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            53,
+            53,
+            77,
+            76
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "7bf32846a691f5118fbead01d7b6e88c9077b244bc5e54ede5ae0c181528a352",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -5,
+            -5
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            30,
+            31,
+            100,
+            96
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "d143948d282097e8be425dbfdb2e318358489c2d9788896fdfed573ee8f084e5",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -5,
+            -5
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            7,
+            15,
+            124,
+            116
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "bc20e936d09b42abe4ace8e3622dd0d6801a9e095e0530c43b23d9b170a67878",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -5,
+            -5
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            7,
+            14,
+            123,
+            118
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "c2826b9ad0714928cea62e604f36b1285a54933ca3af9809c080acbc3b3c2788",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -5,
+            -5
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            21,
+            29,
+            112,
+            109
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "e7117f22c73f8d7e342f2faf7750bd6b6cc9cd63dab99a809bc0792712424de8",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -5,
+            -5
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            36,
+            46,
+            91,
+            94
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "6081c1fbfeb9646f1dd11deff8f20de3ad49382063101d9a6156735fd8acdce7",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -5,
+            -5
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "source_grid": [
+        3,
+        2
+      ],
+      "loop": false,
+      "fps_hint": 20,
+      "frame_origin_px": [
+        64,
+        64
+      ]
+    },
+    "fx.debris.metal": {
+      "target_path": "res://assets/art/fx/debris/metal.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        55,
+        14,
+        739,
+        118
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.28095238095238095,
+      "upscaled": false,
+      "sha256": "3f719a5274c448a00a3e1acbdcbc3a1d58753df23f0a75446b956e4078e11069",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            55,
+            52,
+            76,
+            73
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "411d5600d125b9d1e001c703bc00eda52aa36539ba7bdda60df7dfbb65ec13a4",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -8,
+            -8
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            28,
+            31,
+            102,
+            96
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "02876e84c6d42665fe0115de75a29b99020d9b5413614dd09050658e6a60d6af",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -8,
+            -8
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            5,
+            14,
+            123,
+            115
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "bfa9718f19f5736abe4bfd8c68864b2963facdf6c16a703a352d824f1e7a1138",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -8,
+            -8
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            8,
+            17,
+            117,
+            118
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "c2dadba7849f4116b39bfc89d0f6ff9b0c24a78444c34494523f1aa42e78796b",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -8,
+            -8
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            21,
+            31,
+            109,
+            115
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "1b6ce09c761bf30039b28ae0bf15f5c04cc680531f39e921de77cd7015e2fd30",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -8,
+            -8
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            31,
+            47,
+            99,
+            97
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "9f7c77d21c49fb4369136776c65d253f08b8628ed95a379683c137c338036d55",
+          "source_anchor_px": [
+            256.0,
+            256.0
+          ],
+          "registration_offset_px": [
+            -8,
+            -8
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "source_grid": [
+        3,
+        2
+      ],
+      "loop": false,
+      "fps_hint": 20,
+      "frame_origin_px": [
+        64,
+        64
+      ]
+    },
+    "fx.debris.dirt": {
+      "target_path": "res://assets/art/fx/debris/dirt.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        128
+      ],
+      "bbox_px": [
+        51,
+        15,
+        725,
+        113
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.2783018867924528,
+      "upscaled": false,
+      "sha256": "bbffbf735858e11ba4d4897f6d576959f0858e32f7c92919f23b832d125a4e49",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            51,
+            51,
+            75,
+            77
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "49bd7f9ba4e6ea28cee7f23887e7ce49cfc82a84d636f51037cc2cf37dbbc897",
+          "source_anchor_px": [
+            362.0,
+            181.0
+          ],
+          "registration_offset_px": [
+            -37,
+            14
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            22,
+            27,
+            102,
+            99
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "9b3732f7191c8688d21088f870cba24d82255df9dcb8c8988da08bd0a84edadb",
+          "source_anchor_px": [
+            362.0,
+            181.0
+          ],
+          "registration_offset_px": [
+            -37,
+            14
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            10,
+            15,
+            123,
+            110
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "b5d615f82b99a88832bddce7c5b11e81e61d2ba890faec6291a6ad0f5dcdab0a",
+          "source_anchor_px": [
+            362.0,
+            181.0
+          ],
+          "registration_offset_px": [
+            -37,
+            14
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            14,
+            21,
+            114,
+            113
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "916ae7e4c39208f04d3ae939071b39e75795e05dd1ca292c4c2233b14ddfb42b",
+          "source_anchor_px": [
+            362.0,
+            181.0
+          ],
+          "registration_offset_px": [
+            -37,
+            14
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            24,
+            34,
+            102,
+            100
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "fc63bafc5567257b496311c0fa2ecbc7eeb71a89d6bc854377f3f8b394c0c680",
+          "source_anchor_px": [
+            362.0,
+            181.0
+          ],
+          "registration_offset_px": [
+            -37,
+            14
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            35,
+            45,
+            85,
+            94
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "6d79f5bca9e93ddc8e62ce0d05be61c55ab71c5f0c1f445f7c5431798147b1e2",
+          "source_anchor_px": [
+            362.0,
+            181.0
+          ],
+          "registration_offset_px": [
+            -37,
+            14
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "source_grid": [
+        3,
+        2
+      ],
+      "loop": false,
+      "fps_hint": 20,
+      "frame_origin_px": [
+        64,
+        64
+      ]
+    },
+    "fx.coin_burst": {
+      "target_path": "res://assets/art/fx/coin_burst.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        128
+      ],
+      "bbox_px": [
+        58,
+        9,
+        966,
+        108
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1774,
+        887
+      ],
+      "source_to_png_scale": 0.295,
+      "upscaled": false,
+      "sha256": "e01cc04552136623c915773cc41840fac4fdcdfeacfe62e39dbc0877024a64c4",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 8,
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            58,
+            60,
+            72,
+            72
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "39acc6daa192975706242dba84e4bc59702b0af200d01c733ff9d9be24df9739",
+          "source_anchor_px": [
+            222.0,
+            222.0
+          ],
+          "registration_offset_px": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            45,
+            38,
+            89,
+            88
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "24a616a39d21923fed032dbcf60a27ce04a442de1f12174b2e71960619686c41",
+          "source_anchor_px": [
+            221.5,
+            222.0
+          ],
+          "registration_offset_px": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            26,
+            24,
+            104,
+            96
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "8353734866327e583d60d24a1e35da5525f9bcb6873326aef1e09e7c56f43066",
+          "source_anchor_px": [
+            221.5,
+            222.0
+          ],
+          "registration_offset_px": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            5,
+            9,
+            121,
+            97
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "1eef7fa480afdab745683eff082a51ab54f693e8629eef5861c63b42edf90ca6",
+          "source_anchor_px": [
+            222.0,
+            222.0
+          ],
+          "registration_offset_px": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            12,
+            27,
+            118,
+            108
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "a8a20bef742f657639b2b6bc6b6f4214b94757b9bee1f6fb0a3085971976584a",
+          "source_anchor_px": [
+            222.0,
+            221.5
+          ],
+          "registration_offset_px": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            29,
+            49,
+            98,
+            107
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "b28022cfad1a2eed252f3339f765b64577c6391fda62fb42b44120f094387040",
+          "source_anchor_px": [
+            221.5,
+            221.5
+          ],
+          "registration_offset_px": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "index": 6,
+          "bbox_px": [
+            52,
+            57,
+            85,
+            82
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "f212a35ac57781185e09ea0556637f0f0006ee7be8857c253b44dc8577a3e255",
+          "source_anchor_px": [
+            221.5,
+            221.5
+          ],
+          "registration_offset_px": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "index": 7,
+          "bbox_px": [
+            60,
+            59,
+            70,
+            69
+          ],
+          "pivot_px": [
+            64,
+            64
+          ],
+          "rgba_sha256": "6310f0d956312b279e8c5a9b310fd8ed5c53104308bd3d0162d322ff262e3c82",
+          "source_anchor_px": [
+            222.0,
+            221.5
+          ],
+          "registration_offset_px": [
+            -1,
+            -1
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "source_grid": [
+        4,
+        2
+      ],
+      "loop": false,
+      "fps_hint": 14,
+      "frame_origin_px": [
+        64,
+        64
+      ]
+    },
+    "fx.heal_pulse": {
+      "target_path": "res://assets/art/fx/heal_pulse.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1152,
+        192
+      ],
+      "bbox_px": [
+        56,
+        115,
+        1136,
+        186
+      ],
+      "pivot_px": [
+        96,
+        150
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 0.4155251141552511,
+      "upscaled": false,
+      "sha256": "ab615ff71386058ce923ffb72c155c1a67d53e2d1647ec468d4b4efa179e3fdb",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        192,
+        192
+      ],
+      "frame_count": 6,
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            56,
+            131,
+            136,
+            167
+          ],
+          "pivot_px": [
+            96,
+            150
+          ],
+          "rgba_sha256": "33fd125cdbec97cb4cde0bf30a4c4253786ae1820eedc84e79c9c2ab6bdeaef3",
+          "source_anchor_px": [
+            256.5,
+            425.0
+          ],
+          "registration_offset_px": [
+            -11,
+            -27
+          ]
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            34,
+            125,
+            157,
+            175
+          ],
+          "pivot_px": [
+            96,
+            150
+          ],
+          "rgba_sha256": "55f7d5da7d899bfed16ac47f7b6422438df87d7e6693199c2f744b30698169ea",
+          "source_anchor_px": [
+            254.0,
+            413.5
+          ],
+          "registration_offset_px": [
+            -10,
+            -22
+          ]
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            12,
+            118,
+            182,
+            182
+          ],
+          "pivot_px": [
+            96,
+            150
+          ],
+          "rgba_sha256": "bc659b4402328bcfa09ca50242786e30b36b60e66510e2caf0bf387ee8fc5d09",
+          "source_anchor_px": [
+            255.5,
+            403.0
+          ],
+          "registration_offset_px": [
+            -10,
+            -17
+          ]
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            7,
+            115,
+            187,
+            184
+          ],
+          "pivot_px": [
+            96,
+            150
+          ],
+          "rgba_sha256": "5a5a89476c8e553d07ff728b474b69c35d4163d27184b2c9ace639b1f249cf61",
+          "source_anchor_px": [
+            253.0,
+            391.5
+          ],
+          "registration_offset_px": [
+            -9,
+            -13
+          ]
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            5,
+            117,
+            180,
+            186
+          ],
+          "pivot_px": [
+            96,
+            150
+          ],
+          "rgba_sha256": "64d4ff313f896d72208e477dd619b84d32a0682c121922ccfe156105465f6d54",
+          "source_anchor_px": [
+            261.5,
+            388.5
+          ],
+          "registration_offset_px": [
+            -13,
+            -11
+          ]
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            14,
+            119,
+            176,
+            182
+          ],
+          "pivot_px": [
+            96,
+            150
+          ],
+          "rgba_sha256": "111e15febbe7ed05de8032f25bb42e5df10b779a70bdf938cb324ed453adc280",
+          "source_anchor_px": [
+            268.5,
+            392.0
+          ],
+          "registration_offset_px": [
+            -16,
+            -13
+          ]
+        }
+      ],
+      "layout": "row_major",
+      "source_grid": [
+        3,
+        2
+      ],
+      "loop": false,
+      "fps_hint": 12,
+      "frame_origin_px": [
+        96,
+        150
+      ],
+      "transparent_center_required": true
     }
   },
   "priorities": {
@@ -1274,6 +2775,11 @@
     "2": {
       "status": "prepared",
       "png_count": 19,
+      "runtime_verified": false
+    },
+    "3": {
+      "status": "prepared",
+      "png_count": 8,
       "runtime_verified": false
     }
   },

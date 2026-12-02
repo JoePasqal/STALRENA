@@ -1,8 +1,8 @@
 {
   "batch": 7,
   "status": "passed",
-  "png_count": 23,
-  "nonempty_unique_frames": 14,
+  "png_count": 31,
+  "nonempty_unique_frames": 64,
   "exact_rgba_canvases": true,
   "metadata_hashes_bbox_alpha": true,
   "no_upscaling": true,
@@ -34,6 +34,14 @@
     "icon.hud.star",
     "ui.dropdown_normal",
     "ui.dropdown_hover",
-    "icon.hud.arrow_down"
+    "icon.hud.arrow_down",
+    "fx.fire_ground",
+    "fx.steam_ground",
+    "fx.debris.concrete",
+    "fx.debris.wood",
+    "fx.debris.metal",
+    "fx.debris.dirt",
+    "fx.coin_burst",
+    "fx.heal_pulse"
   ]
 }

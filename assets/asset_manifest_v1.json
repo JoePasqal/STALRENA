@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 274,
+  "asset_count": 282,
   "assets": [
     {
       "id": "hero.body",
@@ -4953,6 +4953,190 @@
       ],
       "has_alpha": true,
       "world_scale": 1
+    },
+    {
+      "id": "fx.fire_ground",
+      "target_path": "res://assets/art/fx/fire_ground.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1536,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        200
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.steam_ground",
+      "target_path": "res://assets/art/fx/steam_ground.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1536,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        200
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.debris.concrete",
+      "target_path": "res://assets/art/fx/debris/concrete.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.debris.wood",
+      "target_path": "res://assets/art/fx/debris/wood.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.debris.metal",
+      "target_path": "res://assets/art/fx/debris/metal.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.debris.dirt",
+      "target_path": "res://assets/art/fx/debris/dirt.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.coin_burst",
+      "target_path": "res://assets/art/fx/coin_burst.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 8,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "fx.heal_pulse",
+      "target_path": "res://assets/art/fx/heal_pulse.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1152,
+        192
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        96,
+        150
+      ],
+      "frame_px": [
+        192,
+        192
+      ],
+      "frame_count": 6,
+      "atlas_layout": "row_major"
     }
   ]
 }
