@@ -31,6 +31,7 @@ var archetype_history: Array = []
 var play_time: float = 0.0                       # секунды боя
 var stats: Dictionary = {}                       # kills, damage, shots, hits, purchases...
 var last_reward: Dictionary = {}                 # последняя выплата (для UI)
+var revives: int = 0                            # запас «Возрождений»: при гибели волна начинается заново
 var medkits: int = 1                             # запас аптечек: покупаются, неиспользованные переносятся
 var bonus_case: Dictionary = {}                  # {wave, options:[id,id,id]} — неоткрытый кейс; не перебрасывается при перезагрузке
 var active_debuff: Dictionary = {}               # {id, waves_left} — обязательный дебафф из ящика с проклятием
@@ -135,6 +136,7 @@ func to_dict() -> Dictionary:
 		"stats": stats.duplicate(true),
 		"last_reward": last_reward.duplicate(true),
 		"medkits": medkits,
+		"revives": revives,
 		"bonus_case": bonus_case.duplicate(true),
 		"active_bonus": active_bonus.duplicate(true),
 		"active_debuff": active_debuff.duplicate(true),
@@ -195,6 +197,7 @@ static func from_dict(d: Dictionary) -> RunState:
 	r.stats = d.get("stats", {})
 	r.last_reward = d.get("last_reward", {})
 	r.medkits = clampi(int(d.get("medkits", 1)), 0, int(GameData.B.medkit.max_stock))
+	r.revives = clampi(int(d.get("revives", 0)), 0, int(GameData.B.revive.max_stock))
 	r.bonus_case = d.get("bonus_case", {})
 	if r.bonus_case.has("wave"):
 		r.bonus_case["wave"] = int(r.bonus_case.wave)

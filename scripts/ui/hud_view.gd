@@ -50,6 +50,13 @@ func show_wave_intro(run: RunState, gw: int, plan: Dictionary) -> void:
 	_banner_t = _banner_total
 
 
+func show_banner_msg(title: String, sub: String) -> void:
+	_banner_title = title
+	_banner_sub = sub
+	_banner_total = 2.4
+	_banner_t = _banner_total
+
+
 func show_wave_complete(res: Dictionary) -> void:
 	var rw: Dictionary = res.reward
 	_banner_title = "Волна %d пройдена" % int(res.wave)
@@ -172,6 +179,9 @@ func _draw() -> void:
 		draw_string(f, Vector2(0, m.y + (72 if ab.is_empty() else 94)), "Дебафф: %s · только этот раунд" % dbf.name, HORIZONTAL_ALIGNMENT_CENTER, size.x, 18, Color(1.0, 0.5, 0.4))
 	# ---- аптечка
 	var mk := "Аптечек: %d" % pl.medkit.stock
+	if run.revives > 0:
+		var ry := m.y + (100.0 if touch_on else 144.0)
+		draw_string(f, Vector2(m.x, ry), "Возрождений: %d" % run.revives, HORIZONTAL_ALIGNMENT_LEFT, -1, 18, Color(1.0, 0.82, 0.45))
 	if not touch_on:
 		draw_rect(Rect2(m + Vector2(0, 86), Vector2(176, 32)), Color(0, 0, 0, 0.5))
 		var mx := 8.0

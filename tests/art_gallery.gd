@@ -34,6 +34,7 @@ func _ready() -> void:
 	if mode in ["death", "all"]: await death_frames()
 	if mode == "locations": await locations_shots()
 	if mode == "pipes": await pipes_shots()
+	if mode == "heal": await heal_shot()
 	if mode == "atm6": await atm6_shots()
 	if mode == "hud6": await hud6_shots()
 	if mode == "weaponfx": await weapon_fx_sheets()
@@ -106,6 +107,12 @@ func _crop() -> Image:
 	var img := get_viewport().get_texture().get_image()
 	var c := img.get_size() / 2
 	return img.get_region(Rect2i(c.x - 150, c.y - 190, 300, 300))
+
+
+func _crop_tall() -> Image:
+	var img := get_viewport().get_texture().get_image()
+	var c := img.get_size() / 2
+	return img.get_region(Rect2i(c.x - 150, c.y - 260, 300, 300))
 
 
 func _sheet(rows: Array, cols: int, name: String) -> void:
@@ -691,3 +698,24 @@ func atm6_shots() -> void:
 			game.fx.step(0.05)
 		await _f(3)
 		get_viewport().get_texture().get_image().save_png("%s/atm_%s%s.png" % [out, it[1], "_demo_lights" if fake_light else ""])
+
+
+## Значок лечения над героем: аптечка (крупный) и регенерация модуля (мелкий).
+func heal_shot() -> void:
+	game.cam.zoom = Vector2(2.0, 2.0)
+	game.player.visible = true
+	var pl: Player = game.player
+	_setup_player("carbine", "", Vector2.RIGHT)
+	pl.debug_muzzle = false
+	pl.hp = pl.max_hp * 0.4
+	pl.medkit.stock = 2
+	pl.use_medkit()
+	game.sim_step(0.1)
+	await _f(3)
+	var a := _crop_tall()
+	pl.medkit.clear_effect()
+	pl.regen_on = true
+	pl._update_visuals(0.0)
+	await _f(3)
+	var b := _crop_tall()
+	_sheet([a, b], 2, "heal_icons")

@@ -353,7 +353,7 @@ func _launch_wave() -> void:
 	var sz := queue.size()
 	batch_size = clampi(int(ceil(sz / 28.0)), 1, 8)           # ~одна порция каждые 3–4 с на протяжении раунда
 	var wcfg: Dictionary = GameData.B.waves
-	round_limit = float(wcfg.get("boss_round_seconds", 120.0)) if plan.boss else float(wcfg.get("round_seconds", 120.0))
+	round_limit = WaveMath.round_seconds(gw, plan.boss)
 	var n_batches := maxi(int(ceil(sz / float(batch_size))), 1)
 	spawn_interval = clampf(round_limit * float(wcfg.get("spawn_window_fraction", 0.85)) / n_batches, 1.0, 8.0)   # спавн растянут по времени раунда
 	spawn_timer = 1.2
@@ -841,8 +841,24 @@ func _log_wave(res: Dictionary) -> void:
 	Session.balance_log(entry)
 
 
+## Возрождение: тратится одно, та же волна начинается заново (монеты/экипировка/аптечки как перед волной — в бою они не менялись).
+func _use_revive() -> void:
+	run.revives -= 1
+	run.stats["revives_used"] = int(run.stats.get("revives_used", 0)) + 1
+	Session.balance_log({"revive": true, "wave": run.next_wave(), "secs": snappedf(wave_time, 0.1)})
+	Session.save()
+	get_tree().paused = false
+	_launch_wave()
+	player.invuln_left = float(GameData.B.revive.invulnerable_seconds)
+	hud.show_banner_msg("Возрождение! Волна %d начинается заново" % gw, "Осталось возрождений: %d" % run.revives)
+	Sfx.play("pick_buff")
+
+
 func _on_player_dead() -> void:
 	if state != St.COMBAT:
+		return
+	if run.revives > 0:
+		_use_revive()
 		return
 	state = St.GAMEOVER
 	var src := player.killer if player.killer != "" else _last_hurt_source

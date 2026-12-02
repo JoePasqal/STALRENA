@@ -24,6 +24,8 @@ var cooldown := 0.0
 var flame_tick := 0.0
 var medkit := Medkit.new()
 var contact_guard_left := 0.0
+var regen_on := false          # идёт пассивная регенерация модуля (значок лечения над героем)
+var invuln_left := 0.0         # неуязвимость после возрождения (любой урон)
 var since_damage := 99.0
 var knock_vel := Vector2.ZERO
 var target = null
@@ -68,6 +70,7 @@ func setup(g, run: RunState) -> void:
 	medkit = Medkit.new()
 	medkit.reset_for_wave(run.medkits)   # минимум одна; купленные и сохранённые переносятся
 	contact_guard_left = 0.0
+	invuln_left = 0.0
 	since_damage = 99.0
 	dead = false
 	death_t = 0.0
@@ -106,7 +109,7 @@ func _build_visuals(run: RunState) -> void:
 
 
 func take_damage(amount: float, source: String, contact: bool) -> void:
-	if dead or amount <= 0.0:
+	if dead or amount <= 0.0 or invuln_left > 0.0:
 		return
 	if contact:
 		if contact_guard_left > 0.0:
@@ -154,6 +157,7 @@ func tick(dt: float) -> void:
 		_update_visuals(dt)
 		return
 	contact_guard_left = maxf(contact_guard_left - dt, 0.0)
+	invuln_left = maxf(invuln_left - dt, 0.0)
 	since_damage += dt
 	hit_flash = maxf(hit_flash - dt, 0.0)
 	_move(dt)
@@ -164,7 +168,8 @@ func tick(dt: float) -> void:
 		hp = minf(max_hp, hp + heal)
 	# пассивная регенерация модуля: только в бою, после паузы без урона
 	var rf := float(stats.regen_fraction)
-	if rf > 0.0 and since_damage >= float(stats.regen_delay) and hp < max_hp:
+	regen_on = rf > 0.0 and since_damage >= float(stats.regen_delay) and hp < max_hp
+	if regen_on:
 		hp = minf(max_hp, hp + max_hp * rf * dt)
 	_update_visuals(dt)
 
@@ -448,6 +453,16 @@ func _draw() -> void:
 		var hf := AssetRegistry.strip_frame("fx.heal", int(Time.get_ticks_msec() / 110.0) % 6)
 		if not hf.is_empty():
 			draw_texture_rect_region(hf.texture, Rect2(-60, -102, 120, 120), hf.region, Color(1, 1, 1, 0.85))
+	if (medkit.active or regen_on) and not dead:
+		# значок лечения над головой: аптечка с плюсом (крупнее — аптечка, мельче — регенерация модуля), лёгкое покачивание
+		var ht := AssetRegistry.get_texture("icon.hud.medkit") if AssetRegistry.file_exists("icon.hud.medkit") else null
+		var bob := sin(Time.get_ticks_msec() / 220.0) * 3.0
+		var sz := 38.0 if medkit.active else 26.0
+		if ht != null:
+			draw_texture_rect(ht, Rect2(-sz * 0.5, -92.0 - bob - sz * 0.5, sz, sz), false, Color(1, 1, 1, 0.95 if medkit.active else 0.75))
+		else:
+			draw_rect(Rect2(-3, -118.0 - bob, 6, 18), Color(0.4, 1.0, 0.5))
+			draw_rect(Rect2(-9, -112.0 - bob, 18, 6), Color(0.4, 1.0, 0.5))
 	if debug_muzzle and not dead:
 		var mp := muzzle_point() - position + Vector2(0, -ProjectileManager.HEIGHT)
 		draw_line(mp + Vector2(-6, 0), mp + Vector2(6, 0), Color(1, 0, 1), 2.0)

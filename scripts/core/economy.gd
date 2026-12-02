@@ -10,6 +10,9 @@ static func reward_for(global_wave: int, coins_at_start: int, is_boss: bool, coi
 	var growth := mini(int(e.reward_growth_per_wave_after_first) * (global_wave - 1), int(e.max_growth_reward))
 	var interest := mini(int(floor(coins_at_start / float(e.interest_per_saved_coins))) * int(e.interest_per_step), int(e.interest_cap))
 	var boss := int(e.boss_bonus) if is_boss else 0
+	# поздний рост выплаты: после 30-й волны +0.8 монеты за волну (растёт вместе с ХП врагов, чтобы мастерство не «замирало»)
+	var late := int(floor(maxf(float(global_wave - int(e.get("late_growth_start_wave", 100000))), 0.0) * float(e.get("late_growth_per_wave", 0.0))))
+	growth += late
 	var subtotal := base + growth + interest + boss
 	var extra := int(floor(subtotal * coin_bonus))             # бонус-кейс «Золотая жила»
 	return {"base": base, "growth": growth, "interest": interest, "boss": boss, "bonus": extra, "total": subtotal + extra}

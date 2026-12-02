@@ -164,7 +164,7 @@ func refresh() -> void:
 	var sec := run.sector_of(gw)
 	var boss := run.is_boss_wave(gw)
 	_top_label.text = "Магазин · волна %d (с.%d, %d/%d)%s" % [gw, sec, run.local_wave_of(gw), int(GameData.B.waves.sector_length), " · БОСС" if boss else ""]
-	_coins_label.text = "Монеты: %d · Аптечек: %d" % [run.coins, run.medkits]
+	_coins_label.text = ("Монеты: %d · Аптечек: %d" % [run.coins, run.medkits]) + ((" · Возрождений: %d" % run.revives) if run.revives > 0 else "")
 	var ab := BonusService.active_def(run)
 	if not ab.is_empty():
 		_top_label.text += "  · Бонус: %s (%d вол.)" % [ab.name, int(run.active_bonus.waves_left)]
@@ -209,6 +209,13 @@ func _make_card(run: RunState, o: Dictionary) -> Control:
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 4)
 	pc.add_child(v)
+	var rec := ShopService.recommend(run)
+	if not rec.is_empty() and int(rec.uid) == int(o.uid) and not dim:
+		var rl := UiKit.label("★ Рекомендуем: " + str(rec.reason), 15, Color(1.0, 0.85, 0.4))
+		rl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		v.add_child(rl)
+		if card_sb != null:
+			card_sb.modulate_color = Color(1.0, 0.9, 0.55)
 	if o.kind == "complete":
 		v.add_child(UiKit.label("Сборка завершена", 22, UiKit.MUTED, HORIZONTAL_ALIGNMENT_CENTER))
 		v.add_child(_small("Всё доступное снаряжение собрано. Развивайтесь через мастерство (V ранг) и модули.", UiKit.MUTED))
@@ -549,6 +556,22 @@ func _build_bottom(run: RunState) -> void:
 			toast(str(r.reason), false)
 		refresh())
 	_start_box.add_child(mk)
+	if run.waves_completed >= int(GameData.B.revive.min_completed_wave) or run.revives > 0:
+		var rst := ShopService.revive_status(run)
+		var rv := UiKit.button("Возрождение · %d  (в запасе %d)" % [ShopService.revive_price(run), run.revives], Vector2(0, 50), 19)
+		rv.tooltip_text = "Если героя убьют, расходуется одно возрождение и эта же волна начнётся заново."
+		rv.disabled = not rst.ok
+		rv.pressed.connect(func():
+			var r2 := ShopService.buy_revive(_run())
+			if r2.ok:
+				Sfx.play("buy")
+				Session.save()
+				toast("Возрождение куплено. В запасе: %d (при гибели волна начнётся заново)" % int(r2.stock), true)
+			else:
+				Sfx.play("deny")
+				toast(str(r2.reason), false)
+			refresh())
+		_start_box.add_child(rv)
 	var go := UiKit.button("Начать волну %d  ▶" % run.next_wave(), Vector2(0, 64), 26)
 	UiKit.primary(go)
 	go.add_theme_color_override("font_color", Color(1.0, 0.9, 0.7))

@@ -31,6 +31,15 @@
     "starting_armor": null,
     "starting_coins": 100
   },
+  "revive": {
+    "min_completed_wave": 10,
+    "price_at_min_wave": 50,
+    "price_max": 100,
+    "price_growth_per_wave": 0.5,
+    "max_stock": 3,
+    "invulnerable_seconds": 2.0,
+    "note_owner": "Добавлено 02.12.2026 по просьбе владельца: после 10-й пройденной волны в магазине продаётся «Возрождение» за 50–100 монет (цена растёт с волной). При гибели героя расходуется одно, и ТА ЖЕ волна начинается заново (монеты, экипировка, аптечки как были перед волной). Запас сохраняется между раундами."
+  },
   "medkit": {
     "stock_at_wave_start": 1,
     "carry_over": true,
@@ -562,6 +571,8 @@
     "interest_cap": 10,
     "interest_snapshot": "after_shop_before_wave",
     "boss_bonus": 30,
+    "late_growth_start_wave": 30,
+    "late_growth_per_wave": 0.8,
     "kill_rewards": 0,
     "defeat_reward": 0
   },
@@ -618,6 +629,8 @@
       "breather": 10
     },
     "round_seconds": 120,
+    "round_stages": [{"until_wave": 30, "seconds": 75}, {"until_wave": 80, "seconds": 90}, {"until_wave": 100000, "seconds": 120}],
+    "boss_round_min_seconds": 90,
     "boss_round_seconds": 120,
     "spawn_window_fraction": 0.85,
     "round_budget_scale": 2.2,

@@ -40,10 +40,11 @@ func _ready() -> void:
 	GameData.load_all()
 	SaveService.base_dir = "user://test_saves"
 	DirAccess.make_dir_recursive_absolute("user://test_saves")
-	check(float(GameData.B.waves.round_seconds) == 120.0 and float(GameData.B.waves.boss_round_seconds) == 120.0, "данные: раунд 120 с")
+	check(WaveMath.round_seconds(5, false) == 75.0 and WaveMath.round_seconds(31, false) == 90.0 and WaveMath.round_seconds(81, false) == 120.0 and WaveMath.round_seconds(130, false) == 120.0, "данные: раунд 75/90/120 с по этапам")
+	check(WaveMath.round_seconds(12, true) == 90.0 and WaveMath.round_seconds(84, true) == 120.0, "босс: не короче 90 с")
 	# обычный раунд: спавн растянут, раунд завершается по таймеру
 	await new_game(4)
-	check(game.round_limit == 120.0, "round_limit = 120")
+	check(game.round_limit == 75.0, "round_limit волны 5 = 75")
 	var total: int = game.queue.size()
 	var pl: Player = game.player
 	var spawned_10 := 0
@@ -57,9 +58,9 @@ func _ready() -> void:
 		if steps == 600:
 			left_at_10 = game.queue.size()
 	check(game.state == game.St.WAVE_COMPLETE, "раунд завершился победой", str(game.state))
-	check(game.wave_time <= 120.05, "раунд не длиннее 120 с", str(game.wave_time))
-	check(left_at_10 >= int(total * 0.6), "спавн растянут: к 10-й секунде осталось в очереди ≥60%%", "%d из %d" % [left_at_10, total])
-	check(game.wave_time >= 60.0, "раунд длится заметно дольше старой «зачистки за 15–40 с»", str(game.wave_time))
+	check(game.wave_time <= 75.05, "раунд не длиннее 75 с", str(game.wave_time))
+	check(left_at_10 >= int(total * 0.5), "спавн растянут: к 10-й секунде осталось в очереди ≥50%%", "%d из %d" % [left_at_10, total])
+	check(game.wave_time >= 40.0, "раунд длится заметно дольше старой «зачистки за 15–40 с»", str(game.wave_time))
 	# таймер, даже если враги живы: принудительно держим живого врага
 	await new_game(4)
 	game.queue.clear()
@@ -75,7 +76,7 @@ func _ready() -> void:
 	while game.state == game.St.COMBAT and steps < 60 * 130:
 		game.sim_step(1.0 / 60.0)
 		steps += 1
-	check(game.state == game.St.WAVE_COMPLETE and absf(game.wave_time - 120.0) < 0.1, "живой враг: раунд всё равно закончился ровно на 120 с", str(game.wave_time))
+	check(game.state == game.St.WAVE_COMPLETE and absf(game.wave_time - 75.0) < 0.1, "живой враг: раунд всё равно закончился ровно на 75 с", str(game.wave_time))
 	check(game.enemies.is_empty() and game.hazards.count() == 0, "по таймеру убраны враги и поля")
 	check(Session.run.waves_completed == 5, "волна засчитана по таймеру")
 	check(bool(game.wave_result.get("timeout", false)), "результат помечен как «время вышло»")
@@ -106,7 +107,7 @@ func _ready() -> void:
 		game.sim_step(1.0 / 60.0)
 		game.player.hp = game.player.max_hp
 		steps += 1
-	check(game.state == game.St.WAVE_COMPLETE and absf(game.wave_time - 120.0) < 0.1, "босс жив: раунд закончился на 120 с", str(game.wave_time))
+	check(game.state == game.St.WAVE_COMPLETE and absf(game.wave_time - 90.0) < 0.1, "босс жив: раунд закончился на 90 с", str(game.wave_time))
 	check(run.coins - c1 == Economy.reward_for(12, snap, false).total and not bool(game.wave_result.boss_killed), "босс жив: награда без бонуса +30")
 	# аптечки: покупка, накопление, перенос
 	var r := RunState.new_run(3)

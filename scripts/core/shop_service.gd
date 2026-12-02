@@ -365,3 +365,81 @@ static func buy_medkit(run: RunState) -> Dictionary:
 	run.coins -= int(st.cost)
 	run.medkits += 1
 	return {"ok": true, "stock": run.medkits, "price": int(st.cost)}
+
+
+## «Возрождение»: продаётся после min_completed_wave пройденных волн; цена растёт с номером волны (50 → 100).
+static func revive_price(run: RunState) -> int:
+	var cfg: Dictionary = GameData.B.revive
+	var extra := float(cfg.price_growth_per_wave) * maxf(float(run.waves_completed - int(cfg.min_completed_wave)), 0.0)
+	return int(minf(float(cfg.price_at_min_wave) + extra, float(cfg.price_max)))
+
+
+static func revive_status(run: RunState) -> Dictionary:
+	if not Inventory.in_shop(run):
+		return fail("Только в магазине")
+	var cfg: Dictionary = GameData.B.revive
+	if run.waves_completed < int(cfg.min_completed_wave):
+		return fail("Откроется после %d-й волны" % int(cfg.min_completed_wave))
+	if run.revives >= int(cfg.max_stock):
+		return fail("Максимум возрождений")
+	var cost := revive_price(run)
+	if run.coins < cost:
+		return {"ok": false, "reason": "Не хватает монет", "cost": cost}
+	return {"ok": true, "cost": cost}
+
+
+static func buy_revive(run: RunState) -> Dictionary:
+	var st := revive_status(run)
+	if not st.ok:
+		return st
+	run.coins -= int(st.cost)
+	run.revives += 1
+	return {"ok": true, "stock": run.revives, "price": int(st.cost)}
+
+
+## Рекомендуемая покупка для новичка (показывается, пока уровень магазина ниже 5): сначала части активного оружия,
+## затем брони, затем модули; доступные по монетам выше недоступных. Возвращает {uid, reason} или пустой словарь.
+static func recommend(run: RunState) -> Dictionary:
+	if run.shop_level >= 5:
+		return {}
+	var best: Dictionary = {}
+	var best_score := -1.0
+	for o in run.offers:
+		if o.bought or o.kind == "complete":
+			continue
+		var st := offer_status(run, o)
+		if not st.ok:
+			continue
+		var score := 0.0
+		var reason := ""
+		match o.kind:
+			"part":
+				if o.fam == "weapon:" + run.equipped_weapon:
+					score = 100.0
+					reason = "усиливает ваше оружие"
+				elif o.fam == "armor:" + run.equipped_armor and run.equipped_armor != "":
+					score = 90.0
+					reason = "усиливает вашу броню"
+				else:
+					score = 20.0
+					reason = "пригодится для запасного снаряжения"
+			"module":
+				score = 70.0
+				reason = "даёт постоянный бонус"
+			"base":
+				if o.type == "armor" and run.equipped_armor == "":
+					score = 95.0
+					reason = "у вас нет брони — это больше ХП"
+				elif o.type == "weapon" and run.weapons.size() < 2:
+					score = 45.0
+					reason = "второе оружие на выбор"
+				else:
+					score = 10.0
+					reason = "дополнительное снаряжение"
+		if run.coins >= int(o.price):
+			score += 50.0                       # то, что можно купить сейчас, важнее
+		score -= float(o.price) * 0.05
+		if score > best_score:
+			best_score = score
+			best = {"uid": int(o.uid), "reason": reason}
+	return best

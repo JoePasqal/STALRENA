@@ -2,6 +2,20 @@ class_name WaveMath
 extends RefCounted
 ## Масштабирование по глобальной волне — линейное, без накопления множителей.
 
+## Длительность раунда по этапам (из данных): ранние волны короче, чтобы забег до 130-й не растягивался на 4+ часа.
+## Босс: не короче boss_round_min_seconds (или смерть босса раньше).
+static func round_seconds(gw: int, boss: bool) -> float:
+	var w: Dictionary = GameData.B.waves
+	var secs := float(w.get("round_seconds", 120.0))
+	for st in w.get("round_stages", []):
+		if gw <= int(st.until_wave):
+			secs = float(st.seconds)
+			break
+	if boss:
+		secs = maxf(secs, float(w.get("boss_round_min_seconds", secs)))
+	return secs
+
+
 static func hp_mult(gw: int) -> float:
 	return 1.0 + float(GameData.B.scaling.enemy_hp_linear_per_wave) * (gw - 1)
 
