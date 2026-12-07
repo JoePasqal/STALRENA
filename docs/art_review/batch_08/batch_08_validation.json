@@ -1,12 +1,19 @@
 {
   "batch": 8,
   "status": "passed",
-  "png_count": 77,
-  "frame_count": 270,
+  "png_count": 85,
+  "frame_count": 278,
   "variants_exact_alpha_and_bbox": 37,
   "old_manifest_entries_preserved": true,
   "existing_files_unchanged_except_manifest": true,
   "no_upscaling": true,
   "rgba_and_hashes": true,
-  "runtime_verified": false
+  "runtime_verified": false,
+  "old_assets_png_byte_identical": 293,
+  "manifest_count": 378,
+  "animation_strips_have_unique_frames": true,
+  "enemy_palette_consistent_across_animations": true,
+  "weapon_grip_muzzle_preserved": true,
+  "menu_composite_byte_identical": true,
+  "hollow_ui_fx_centers_clear": true
 }

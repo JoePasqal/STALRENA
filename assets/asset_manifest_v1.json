@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 370,
+  "asset_count": 378,
   "assets": [
     {
       "id": "hero.body",
@@ -5844,7 +5844,8 @@
         128,
         128
       ],
-      "frame_count": 8
+      "frame_count": 8,
+      "atlas_layout": "row_major"
     },
     {
       "id": "fx.ui_glow_recommend",
@@ -5867,7 +5868,8 @@
         256,
         64
       ],
-      "frame_count": 6
+      "frame_count": 6,
+      "atlas_layout": "row_major"
     },
     {
       "id": "fx.ui_coin_fly",
@@ -5890,7 +5892,8 @@
         64,
         64
       ],
-      "frame_count": 6
+      "frame_count": 6,
+      "atlas_layout": "row_major"
     },
     {
       "id": "fx.ui_press_ring",
@@ -5913,7 +5916,8 @@
         128,
         128
       ],
-      "frame_count": 6
+      "frame_count": 6,
+      "atlas_layout": "row_major"
     },
     {
       "id": "enemy.drifter.walk_b",
@@ -5936,7 +5940,13 @@
         256,
         256
       ],
-      "frame_count": 12
+      "frame_count": 12,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.drifter.attack_b",
@@ -5959,7 +5969,13 @@
         256,
         256
       ],
-      "frame_count": 9
+      "frame_count": 9,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.drifter.death_b",
@@ -5982,7 +5998,11 @@
         256,
         256
       ],
-      "frame_count": 4
+      "frame_count": 4,
+      "atlas_layout": "row_major",
+      "directions": [
+        "shared"
+      ]
     },
     {
       "id": "corpse.drifter_b",
@@ -6023,7 +6043,13 @@
         256,
         256
       ],
-      "frame_count": 12
+      "frame_count": 12,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.runner.attack_b",
@@ -6046,7 +6072,13 @@
         256,
         256
       ],
-      "frame_count": 9
+      "frame_count": 9,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.runner.death_b",
@@ -6069,7 +6101,11 @@
         256,
         256
       ],
-      "frame_count": 4
+      "frame_count": 4,
+      "atlas_layout": "row_major",
+      "directions": [
+        "shared"
+      ]
     },
     {
       "id": "corpse.runner_b",
@@ -6110,7 +6146,13 @@
         256,
         256
       ],
-      "frame_count": 12
+      "frame_count": 12,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.brute.attack_b",
@@ -6133,7 +6175,13 @@
         256,
         256
       ],
-      "frame_count": 9
+      "frame_count": 9,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.brute.death_b",
@@ -6156,7 +6204,11 @@
         256,
         256
       ],
-      "frame_count": 4
+      "frame_count": 4,
+      "atlas_layout": "row_major",
+      "directions": [
+        "shared"
+      ]
     },
     {
       "id": "corpse.brute_b",
@@ -6197,7 +6249,13 @@
         256,
         256
       ],
-      "frame_count": 12
+      "frame_count": 12,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.gunner.attack_b",
@@ -6220,7 +6278,13 @@
         256,
         256
       ],
-      "frame_count": 9
+      "frame_count": 9,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.gunner.death_b",
@@ -6243,7 +6307,11 @@
         256,
         256
       ],
-      "frame_count": 4
+      "frame_count": 4,
+      "atlas_layout": "row_major",
+      "directions": [
+        "shared"
+      ]
     },
     {
       "id": "corpse.gunner_b",
@@ -6284,7 +6352,13 @@
         256,
         256
       ],
-      "frame_count": 12
+      "frame_count": 12,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.charger.attack_b",
@@ -6307,7 +6381,13 @@
         256,
         256
       ],
-      "frame_count": 9
+      "frame_count": 9,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.charger.death_b",
@@ -6330,7 +6410,11 @@
         256,
         256
       ],
-      "frame_count": 4
+      "frame_count": 4,
+      "atlas_layout": "row_major",
+      "directions": [
+        "shared"
+      ]
     },
     {
       "id": "corpse.charger_b",
@@ -6371,7 +6455,13 @@
         256,
         256
       ],
-      "frame_count": 12
+      "frame_count": 12,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.spitter.attack_b",
@@ -6394,7 +6484,13 @@
         256,
         256
       ],
-      "frame_count": 9
+      "frame_count": 9,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.spitter.death_b",
@@ -6417,7 +6513,11 @@
         256,
         256
       ],
-      "frame_count": 4
+      "frame_count": 4,
+      "atlas_layout": "row_major",
+      "directions": [
+        "shared"
+      ]
     },
     {
       "id": "corpse.spitter_b",
@@ -6458,7 +6558,13 @@
         256,
         256
       ],
-      "frame_count": 12
+      "frame_count": 12,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.flanker.attack_b",
@@ -6481,7 +6587,13 @@
         256,
         256
       ],
-      "frame_count": 9
+      "frame_count": 9,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.flanker.death_b",
@@ -6504,7 +6616,11 @@
         256,
         256
       ],
-      "frame_count": 4
+      "frame_count": 4,
+      "atlas_layout": "row_major",
+      "directions": [
+        "shared"
+      ]
     },
     {
       "id": "corpse.flanker_b",
@@ -6545,7 +6661,13 @@
         256,
         256
       ],
-      "frame_count": 12
+      "frame_count": 12,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.carrier.attack_b",
@@ -6568,7 +6690,13 @@
         256,
         256
       ],
-      "frame_count": 9
+      "frame_count": 9,
+      "atlas_layout": "row_major",
+      "directions": [
+        "S",
+        "E",
+        "N"
+      ]
     },
     {
       "id": "enemy.carrier.death_b",
@@ -6591,7 +6719,11 @@
         256,
         256
       ],
-      "frame_count": 4
+      "frame_count": 4,
+      "atlas_layout": "row_major",
+      "directions": [
+        "shared"
+      ]
     },
     {
       "id": "corpse.carrier_b",
@@ -6632,7 +6764,9 @@
         256,
         256
       ],
-      "frame_count": 22
+      "frame_count": 22,
+      "atlas_layout": "row_major",
+      "mirror_W_from": "E"
     },
     {
       "id": "hero.body.skin_night",
@@ -6655,7 +6789,9 @@
         256,
         256
       ],
-      "frame_count": 22
+      "frame_count": 22,
+      "atlas_layout": "row_major",
+      "mirror_W_from": "E"
     },
     {
       "id": "weapon.pistol.skin_gold",
@@ -6749,6 +6885,128 @@
       "canvas_px": [
         256,
         256
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "ui.menu_layer_sky",
+      "target_path": "res://assets/art/ui/menu_layers/sky.png",
+      "kind": "menu_layer",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1920,
+        1080
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "ui.menu_layer_far",
+      "target_path": "res://assets/art/ui/menu_layers/far.png",
+      "kind": "menu_layer",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1920,
+        1080
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "ui.menu_layer_mid",
+      "target_path": "res://assets/art/ui/menu_layers/mid.png",
+      "kind": "menu_layer",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1920,
+        1080
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "ui.menu_layer_fore",
+      "target_path": "res://assets/art/ui/menu_layers/fore.png",
+      "kind": "menu_layer",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1920,
+        1080
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "fx.menu_smoke",
+      "target_path": "res://assets/art/fx/ui/menu_smoke.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        2048,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 8,
+      "atlas_layout": "row_major"
+    },
+    {
+      "id": "ui.grade_night",
+      "target_path": "res://assets/art/ui/grades/night.png",
+      "kind": "grade",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1280,
+        720
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "ui.grade_dusk",
+      "target_path": "res://assets/art/ui/grades/dusk.png",
+      "kind": "grade",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1280,
+        720
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "ui.grade_rain",
+      "target_path": "res://assets/art/ui/grades/rain.png",
+      "kind": "grade",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1280,
+        720
       ],
       "has_alpha": true,
       "world_scale": 1

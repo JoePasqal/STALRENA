@@ -537,5 +537,61 @@
     "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.skin.weapon_gold. The original pistol, carbine and shotgun with restrained brushed gold/brass metal and black grips, compact arrangement of three guns as a single cosmetic preview emblem, each pointing right. No rectangular card frame, text, letters or numbers. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
     "generator": "built-in imagegen",
     "export": "crop/downsample/register"
+  },
+  "ui.menu_layer_sky": {
+    "id": "ui.menu_layer_sky",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-9f4c185a-4ea4-4d71-a6c5-9d73bba8fddb.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.menu_layer_sky. Extract ONLY the sunset sky and clouds, reconstruct sky behind trees and buildings across whole canvas. No trees, horizon, ground, factory or hero. Match exact current menu background reference, painting style, warm copper sunset, rusted industrial sawmill, muted olive setting. No writing or UI. Output complete layer on canvas native 2560x1440 or larger, aspect 16:9, preserve reference object coordinates proportionally. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "ui.menu_layer_far": {
+    "id": "ui.menu_layer_far",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-8cfc41b5-e035-4bb3-98c7-494666483238.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.menu_layer_far. Extract ONLY the distant forest band and background vegetation along the horizon, maintain exact original position and scale; transparent sky above and foreground below. No foreground trees or structures. Match exact current menu background reference, painting style, warm copper sunset, rusted industrial sawmill, muted olive setting. No writing or UI. Output complete layer on canvas native 2560x1440 or larger, aspect 16:9, preserve reference object coordinates proportionally. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "ui.menu_layer_mid": {
+    "id": "ui.menu_layer_mid",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-0ad719f8-b29e-4100-95de-022502846290.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.menu_layer_mid. Extract ONLY the large sawmill industrial building on the right, silo and horizontal pipe bridge and middle-distance tree mass on left, at exact original coordinates; other regions transparent. No hero or foreground barriers. Match exact current menu background reference, painting style, warm copper sunset, rusted industrial sawmill, muted olive setting. No writing or UI. Output complete layer on canvas native 2560x1440 or larger, aspect 16:9, preserve reference object coordinates proportionally. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "ui.menu_layer_fore": {
+    "id": "ui.menu_layer_fore",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-048cb43f-d1c6-448c-80a7-c8afcbdce7d2.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.menu_layer_fore. Extract ONLY the foreground cracked muddy ground, puddles, concrete barriers, hero at bottom right, and near logs/crates/vegetation, same position and scale; transparent above these objects. Match exact current menu background reference, painting style, warm copper sunset, rusted industrial sawmill, muted olive setting. No writing or UI. Output complete layer on canvas native 2560x1440 or larger, aspect 16:9, preserve reference object coordinates proportionally. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "fx.menu_smoke": {
+    "id": "fx.menu_smoke",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-8a220f3e-9253-4b15-9c88-2fdba2f36acc.png",
+    "prompt": "Background extraction of the attached smoke sprite sheet. Keep exactly eight wisps in a 4-column 2-row equal-cell grid, same positions and shape. Remove all white background paper between wisps and at EVERY cell border. Genuine transparent RGBA canvas, alpha zero empty space. Preserve soft translucent beige-gray smoke ONLY; do not make a cloud-shaped white paper cutout, no ground or shadows. Keep the same eight smoke wisps without adding anything.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "ui.grade_night": {
+    "id": "ui.grade_night",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-9b0b8c53-96d6-4bf4-8e50-dc22198256f9.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.grade_night. very subtle desaturated cool indigo-blue transparent evening tint, soft cool top haze and slightly darker corners. A flat full-frame color-grade overlay only, no scene, landscape or objects, no text. Maximum intended alpha around 35–55 out of 255; underlying arena must stay clearly visible. Native source at least 1920x1080, aspect 16:9, genuine translucent RGBA color field with no underlying image. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "ui.grade_dusk": {
+    "id": "ui.grade_dusk",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-c902b597-9ff8-4192-88d7-034acb00b6aa.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.grade_dusk. very subtle warm amber-copper transparent dusk tint, soft warm top glow and gentle darker corners. A flat full-frame color-grade overlay only, no scene, landscape or objects, no text. Maximum intended alpha around 35–55 out of 255; underlying arena must stay clearly visible. Native source at least 1920x1080, aspect 16:9, genuine translucent RGBA color field with no underlying image. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "ui.grade_rain": {
+    "id": "ui.grade_rain",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-f19b2877-c304-4b34-819d-3a1244022107.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.grade_rain. very subtle cool gray-blue overcast transparent tint and sparse fine low-opacity rain streaks; no large raindrops or opaque fog. A flat full-frame color-grade overlay only, no scene, landscape or objects, no text. Maximum intended alpha around 35–55 out of 255; underlying arena must stay clearly visible. Native source at least 1920x1080, aspect 16:9, genuine translucent RGBA color field with no underlying image. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
   }
 }

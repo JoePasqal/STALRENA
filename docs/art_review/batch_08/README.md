@@ -81,6 +81,14 @@
 | 4 | `icon.skin.hero_desert` | `res://assets/art/ui/skins/hero_desert.png` | 256×256 | None |
 | 4 | `icon.skin.hero_night` | `res://assets/art/ui/skins/hero_night.png` | 256×256 | None |
 | 4 | `icon.skin.weapon_gold` | `res://assets/art/ui/skins/weapon_gold.png` | 256×256 | None |
+| 5 | `ui.menu_layer_sky` | `res://assets/art/ui/menu_layers/sky.png` | 1920×1080 | None |
+| 5 | `ui.menu_layer_far` | `res://assets/art/ui/menu_layers/far.png` | 1920×1080 | None |
+| 5 | `ui.menu_layer_mid` | `res://assets/art/ui/menu_layers/mid.png` | 1920×1080 | None |
+| 5 | `ui.menu_layer_fore` | `res://assets/art/ui/menu_layers/fore.png` | 1920×1080 | None |
+| 5 | `fx.menu_smoke` | `res://assets/art/fx/ui/menu_smoke.png` | 2048×256 | [128, 208] |
+| 5 | `ui.grade_night` | `res://assets/art/ui/grades/night.png` | 1280×720 | None |
+| 5 | `ui.grade_dusk` | `res://assets/art/ui/grades/dusk.png` | 1280×720 | None |
+| 5 | `ui.grade_rain` | `res://assets/art/ui/grades/rain.png` | 1280×720 | None |
 
 ## Файлы просмотра
 
@@ -92,3 +100,7 @@
 - [priority_03_original_vs_b.png](priority_03_original_vs_b.png)
 - [priority_04_animation_preview.gif](priority_04_animation_preview.gif)
 - [priority_04_contact.png](priority_04_contact.png)
+- [priority_05_animation_preview.gif](priority_05_animation_preview.gif)
+- [priority_05_contact.png](priority_05_contact.png)
+- [priority_05_grades_preview.png](priority_05_grades_preview.png)
+- [priority_05_menu_composite.png](priority_05_menu_composite.png)

@@ -9077,6 +9077,451 @@
         255
       ],
       "runtime_verified": false
+    },
+    "ui.menu_layer_sky": {
+      "target_path": "res://assets/art/ui/menu_layers/sky.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        1920,
+        1080
+      ],
+      "bbox_px": [
+        0,
+        0,
+        1890,
+        473
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1920,
+        1080
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "2d335da74d28c28e24342b0a54ee417701f7aacbfe01721afbb71fe2a3df873d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "ui.menu_bg",
+      "original_target_path": "res://assets/art/ui/menu_bg.png",
+      "composition_order": [
+        "sky",
+        "far",
+        "mid",
+        "fore"
+      ],
+      "composition_origin_px": [
+        0,
+        0
+      ],
+      "composition_mode": "pixel_partition_static_exact",
+      "matte_from_generated_layer": true,
+      "mask_alignment_refined": true,
+      "mask_resampling_only": true,
+      "parallax_ready": false
+    },
+    "ui.menu_layer_far": {
+      "target_path": "res://assets/art/ui/menu_layers/far.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        1920,
+        1080
+      ],
+      "bbox_px": [
+        590,
+        65,
+        1010,
+        378
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1920,
+        1080
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "3f0191ce72f2c48ec824536527711b3a8e9224618e81293d658f6e63805ae569",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "ui.menu_bg",
+      "original_target_path": "res://assets/art/ui/menu_bg.png",
+      "composition_order": [
+        "sky",
+        "far",
+        "mid",
+        "fore"
+      ],
+      "composition_origin_px": [
+        0,
+        0
+      ],
+      "composition_mode": "pixel_partition_static_exact",
+      "matte_from_generated_layer": true,
+      "mask_alignment_refined": true,
+      "mask_resampling_only": true,
+      "parallax_ready": false
+    },
+    "ui.menu_layer_mid": {
+      "target_path": "res://assets/art/ui/menu_layers/mid.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        1920,
+        1080
+      ],
+      "bbox_px": [
+        0,
+        0,
+        1920,
+        474
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1920,
+        1080
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "5ffa7ab76b1b8734152dcfd6d1265f910da870279293acc520b69c1157632439",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "ui.menu_bg",
+      "original_target_path": "res://assets/art/ui/menu_bg.png",
+      "composition_order": [
+        "sky",
+        "far",
+        "mid",
+        "fore"
+      ],
+      "composition_origin_px": [
+        0,
+        0
+      ],
+      "composition_mode": "pixel_partition_static_exact",
+      "matte_from_generated_layer": true,
+      "mask_alignment_refined": true,
+      "mask_resampling_only": true,
+      "parallax_ready": false
+    },
+    "ui.menu_layer_fore": {
+      "target_path": "res://assets/art/ui/menu_layers/fore.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        1920,
+        1080
+      ],
+      "bbox_px": [
+        0,
+        354,
+        1920,
+        1080
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1920,
+        1080
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "1472b19525ff1ba63aa025e58e35af5e5956a809e2d18cbec039ac5dcf68063f",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "ui.menu_bg",
+      "original_target_path": "res://assets/art/ui/menu_bg.png",
+      "composition_order": [
+        "sky",
+        "far",
+        "mid",
+        "fore"
+      ],
+      "composition_origin_px": [
+        0,
+        0
+      ],
+      "composition_mode": "pixel_partition_static_exact",
+      "matte_from_generated_layer": true,
+      "mask_alignment_refined": true,
+      "mask_resampling_only": true,
+      "parallax_ready": false
+    },
+    "fx.menu_smoke": {
+      "target_path": "res://assets/art/fx/ui/menu_smoke.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        2048,
+        256
+      ],
+      "bbox_px": [
+        58,
+        7,
+        2002,
+        248
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 1,
+      "source_size_px": [
+        1774,
+        887
+      ],
+      "source_to_png_scale": 0.5540540540540541,
+      "upscaled": false,
+      "sha256": "6cff03aa5920315726e7abd055b863c2de80d83360634d78f29cd2e57c6bcc08",
+      "alpha_extrema": [
+        0,
+        252
+      ],
+      "runtime_verified": false,
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 8,
+      "frames": [
+        {
+          "index": 0,
+          "bbox_px": [
+            58,
+            44,
+            203,
+            248
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "81a03683c229a69c8f4a6ab70bd736d3590db0291fa32c0945c5de189602e6b1"
+        },
+        {
+          "index": 1,
+          "bbox_px": [
+            54,
+            30,
+            211,
+            247
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "79ef4aa8e2324b01cdd75e63924d7fee6936d1ad305f2dfdd6776633ac60666a"
+        },
+        {
+          "index": 2,
+          "bbox_px": [
+            54,
+            14,
+            215,
+            245
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "afe0250a21895403a40fece31ebcc082a3d55b0e832bad8b202ee6572324aac4"
+        },
+        {
+          "index": 3,
+          "bbox_px": [
+            48,
+            7,
+            222,
+            242
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "e3a7a2f499d1156e5d275d3d915aed8edb7db3ebd90e6f0d7b971ad1024e4a0c"
+        },
+        {
+          "index": 4,
+          "bbox_px": [
+            45,
+            7,
+            220,
+            240
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "29795d844bee29f526fcebda3e0eb44a6efa5ce71b40649be147f2e94d8fad58"
+        },
+        {
+          "index": 5,
+          "bbox_px": [
+            50,
+            8,
+            224,
+            240
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "9c11b878447979cfa2dfbb06b4b6e8cd9bbfc975c9a47eac544750f8a792fd9a"
+        },
+        {
+          "index": 6,
+          "bbox_px": [
+            56,
+            10,
+            216,
+            242
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "bd10d6bedae31f20c4a5c2da2a043938e7b6f5f1cbc14b7218dfbb9fb6b14127"
+        },
+        {
+          "index": 7,
+          "bbox_px": [
+            56,
+            19,
+            210,
+            246
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "0a891e074e45a9ee7b9148f27e5ac1ae0806d1875d2f48d99448fe673a4b11e8"
+        }
+      ],
+      "layout": "row_major",
+      "source_grid": [
+        4,
+        2
+      ],
+      "loop": true,
+      "fps_hint": 8,
+      "frame_origin_px": [
+        128,
+        208
+      ]
+    },
+    "ui.grade_night": {
+      "target_path": "res://assets/art/ui/grades/night.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        1280,
+        720
+      ],
+      "bbox_px": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1672,
+        941
+      ],
+      "source_to_png_scale": 0.7655502392344498,
+      "upscaled": false,
+      "sha256": "03be6869c2298a8a4e71a4f27d57881c32858b384936598b5f269bb3dfb8bfbd",
+      "alpha_extrema": [
+        36,
+        48
+      ],
+      "runtime_verified": false,
+      "blend_mode": "normal_alpha_over",
+      "recommended_opacity": 1.0,
+      "max_alpha": 48,
+      "layer": "above_world_below_ui"
+    },
+    "ui.grade_dusk": {
+      "target_path": "res://assets/art/ui/grades/dusk.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        1280,
+        720
+      ],
+      "bbox_px": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1672,
+        941
+      ],
+      "source_to_png_scale": 0.7655502392344498,
+      "upscaled": false,
+      "sha256": "f385019496fa74832e4fdeaea322e776098094d693986c75df7f12facdc7bc80",
+      "alpha_extrema": [
+        32,
+        48
+      ],
+      "runtime_verified": false,
+      "blend_mode": "normal_alpha_over",
+      "recommended_opacity": 1.0,
+      "max_alpha": 48,
+      "layer": "above_world_below_ui"
+    },
+    "ui.grade_rain": {
+      "target_path": "res://assets/art/ui/grades/rain.png",
+      "priority": 5,
+      "status": "prepared",
+      "canvas_px": [
+        1280,
+        720
+      ],
+      "bbox_px": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1672,
+        941
+      ],
+      "source_to_png_scale": 0.7655502392344498,
+      "upscaled": false,
+      "sha256": "9582604cebc27410b162b685ce43aaa49dae0ed5cfc5f0380c1403846a13777a",
+      "alpha_extrema": [
+        35,
+        48
+      ],
+      "runtime_verified": false,
+      "blend_mode": "normal_alpha_over",
+      "recommended_opacity": 1.0,
+      "max_alpha": 48,
+      "layer": "above_world_below_ui"
     }
   },
   "priorities": {
@@ -9099,7 +9544,31 @@
       "status": "prepared",
       "png_count": 8,
       "runtime_verified": false
+    },
+    "5": {
+      "status": "prepared",
+      "png_count": 8,
+      "runtime_verified": false
     }
   },
-  "disputed": []
+  "disputed": [],
+  "technical_validation": {
+    "batch": 8,
+    "status": "passed",
+    "png_count": 85,
+    "frame_count": 278,
+    "variants_exact_alpha_and_bbox": 37,
+    "old_manifest_entries_preserved": true,
+    "existing_files_unchanged_except_manifest": true,
+    "no_upscaling": true,
+    "rgba_and_hashes": true,
+    "runtime_verified": false,
+    "old_assets_png_byte_identical": 293,
+    "manifest_count": 378,
+    "animation_strips_have_unique_frames": true,
+    "enemy_palette_consistent_across_animations": true,
+    "weapon_grip_muzzle_preserved": true,
+    "menu_composite_byte_identical": true,
+    "hollow_ui_fx_centers_clear": true
+  }
 }
