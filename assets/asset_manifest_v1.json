@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 326,
+  "asset_count": 330,
   "assets": [
     {
       "id": "hero.body",
@@ -5822,6 +5822,98 @@
       ],
       "has_alpha": true,
       "world_scale": 1
+    },
+    {
+      "id": "fx.ui_sparkle",
+      "target_path": "res://assets/art/fx/ui/ui_sparkle.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 8
+    },
+    {
+      "id": "fx.ui_glow_recommend",
+      "target_path": "res://assets/art/fx/ui/ui_glow_recommend.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1536,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "pivot_px": [
+        128,
+        32
+      ],
+      "frame_px": [
+        256,
+        64
+      ],
+      "frame_count": 6
+    },
+    {
+      "id": "fx.ui_coin_fly",
+      "target_path": "res://assets/art/fx/ui/ui_coin_fly.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        384,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "pivot_px": [
+        32,
+        32
+      ],
+      "frame_px": [
+        64,
+        64
+      ],
+      "frame_count": 6
+    },
+    {
+      "id": "fx.ui_press_ring",
+      "target_path": "res://assets/art/fx/ui/ui_press_ring.png",
+      "kind": "fx_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "pivot_px": [
+        64,
+        64
+      ],
+      "frame_px": [
+        128,
+        128
+      ],
+      "frame_count": 6
     }
   ]
 }

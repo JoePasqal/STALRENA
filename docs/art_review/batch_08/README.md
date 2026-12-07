@@ -37,7 +37,13 @@
 | 1 | `icon.achievement.medkit_master_off` | `res://assets/art/ui/achievements/medkit_master_off.png` | 96×96 | None |
 | 1 | `icon.achievement.crit_streak_on` | `res://assets/art/ui/achievements/crit_streak_on.png` | 96×96 | None |
 | 1 | `icon.achievement.crit_streak_off` | `res://assets/art/ui/achievements/crit_streak_off.png` | 96×96 | None |
+| 2 | `fx.ui_sparkle` | `res://assets/art/fx/ui/ui_sparkle.png` | 1024×128 | [64, 64] |
+| 2 | `fx.ui_glow_recommend` | `res://assets/art/fx/ui/ui_glow_recommend.png` | 1536×64 | [128, 32] |
+| 2 | `fx.ui_coin_fly` | `res://assets/art/fx/ui/ui_coin_fly.png` | 384×64 | [32, 32] |
+| 2 | `fx.ui_press_ring` | `res://assets/art/fx/ui/ui_press_ring.png` | 768×128 | [64, 64] |
 
 ## Файлы просмотра
 
 - [priority_01_contact.png](priority_01_contact.png)
+- [priority_02_animation_preview.gif](priority_02_animation_preview.gif)
+- [priority_02_contact.png](priority_02_contact.png)

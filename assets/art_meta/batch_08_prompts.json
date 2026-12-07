@@ -229,5 +229,33 @@
     "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.crit_streak_off. One achievement emblem: three tightly grouped red-orange impact sparks over a small gold target, critical hits. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
     "generator": "built-in imagegen",
     "export": "crop/downsample/register"
+  },
+  "fx.ui_sparkle": {
+    "id": "fx.ui_sparkle",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-f1d2cbe6-a9e3-4c45-ae31-5595cae4ac7e.png",
+    "prompt": "Edit target: extract the exact eight gold sparkle clusters from the attached sprite sheet. Remove ALL white paper and gray-white matte and ALL background pixels between stars. Genuinely transparent RGBA clear empty canvas, not translucent white. Keep exactly eight cells, four columns and two rows, every star cluster and position and gold colors unchanged. No new elements, labels or shadows. Only background extraction.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "fx.ui_glow_recommend": {
+    "id": "fx.ui_glow_recommend",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-d7c1e011-20c5-4ac3-9701-e7154fc5bdc7.png",
+    "prompt": "Edit target: background extraction ONLY. Preserve exactly the SIX cells in three columns by two rows, positions and size of each existing effect unchanged. Remove the entire colored and gray background matte, haze sheets and all paper between cells. Output genuine RGBA transparent pixels, empty corner of EVERY cell must have alpha ZERO. Keep only the thin colored glowing rings/edges and tiny sparks. Inside the rings and at center of EVERY cell must be fully transparent alpha ZERO. No disc, no filled center or matte glow sheet. Do not redraw geometry, no text.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "fx.ui_coin_fly": {
+    "id": "fx.ui_coin_fly",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-924fed21-28e7-4c30-b9cc-5a8d4b82ff82.png",
+    "prompt": "Edit target: background extraction ONLY. Preserve exactly the SIX cells in three columns by two rows, positions and size of each existing effect unchanged. Remove the entire colored and gray background matte, haze sheets and all paper between cells. Output genuine RGBA transparent pixels, empty corner of EVERY cell must have alpha ZERO. Keep only the gold coins with star embossing, no outside shadow or haze. Do not redraw geometry, no text.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "fx.ui_press_ring": {
+    "id": "fx.ui_press_ring",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-0712cb54-695d-4a99-b047-89577600b948.png",
+    "prompt": "Edit target: background extraction ONLY. Preserve exactly the SIX cells in three columns by two rows, positions and size of each existing effect unchanged. Remove the entire colored and gray background matte, haze sheets and all paper between cells. Output genuine RGBA transparent pixels, empty corner of EVERY cell must have alpha ZERO. Keep only the thin colored glowing rings/edges and tiny sparks. Inside the rings and at center of EVERY cell must be fully transparent alpha ZERO. No disc, no filled center or matte glow sheet. Do not redraw geometry, no text.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
   }
 }
