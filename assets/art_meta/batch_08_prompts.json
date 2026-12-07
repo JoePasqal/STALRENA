@@ -257,5 +257,229 @@
     "prompt": "Edit target: background extraction ONLY. Preserve exactly the SIX cells in three columns by two rows, positions and size of each existing effect unchanged. Remove the entire colored and gray background matte, haze sheets and all paper between cells. Output genuine RGBA transparent pixels, empty corner of EVERY cell must have alpha ZERO. Keep only the thin colored glowing rings/edges and tiny sparks. Inside the rings and at center of EVERY cell must be fully transparent alpha ZERO. No disc, no filled center or matte glow sheet. Do not redraw geometry, no text.",
     "generator": "built-in imagegen",
     "export": "crop/downsample/register"
+  },
+  "enemy.drifter.walk_b": {
+    "id": "enemy.drifter.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-472397cd-b9d2-49f6-bda6-3412f45abb5c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.drifter.walk_b. Color variant B of the exact reference sprite atlas: faded rust-red coat, dirty ochre cloth and gray skin. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.drifter.attack_b": {
+    "id": "enemy.drifter.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-472397cd-b9d2-49f6-bda6-3412f45abb5c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.drifter.walk_b. Color variant B of the exact reference sprite atlas: faded rust-red coat, dirty ochre cloth and gray skin. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.drifter.death_b": {
+    "id": "enemy.drifter.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-472397cd-b9d2-49f6-bda6-3412f45abb5c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.drifter.walk_b. Color variant B of the exact reference sprite atlas: faded rust-red coat, dirty ochre cloth and gray skin. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "corpse.drifter_b": {
+    "id": "enemy.drifter.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-472397cd-b9d2-49f6-bda6-3412f45abb5c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.drifter.walk_b. Color variant B of the exact reference sprite atlas: faded rust-red coat, dirty ochre cloth and gray skin. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.runner.walk_b": {
+    "id": "enemy.runner.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-a85a1793-044f-4afd-8d0b-8b12aca5168c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.runner.walk_b. Color variant B of the exact reference sprite atlas: dusty ochre-gray mottled hide with charcoal patches; keep the exact mutant hound anatomy and do not add clothes. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.runner.attack_b": {
+    "id": "enemy.runner.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-a85a1793-044f-4afd-8d0b-8b12aca5168c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.runner.walk_b. Color variant B of the exact reference sprite atlas: dusty ochre-gray mottled hide with charcoal patches; keep the exact mutant hound anatomy and do not add clothes. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.runner.death_b": {
+    "id": "enemy.runner.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-a85a1793-044f-4afd-8d0b-8b12aca5168c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.runner.walk_b. Color variant B of the exact reference sprite atlas: dusty ochre-gray mottled hide with charcoal patches; keep the exact mutant hound anatomy and do not add clothes. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "corpse.runner_b": {
+    "id": "enemy.runner.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-a85a1793-044f-4afd-8d0b-8b12aca5168c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.runner.walk_b. Color variant B of the exact reference sprite atlas: dusty ochre-gray mottled hide with charcoal patches; keep the exact mutant hound anatomy and do not add clothes. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.brute.walk_b": {
+    "id": "enemy.brute.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-88c7bba6-2172-481b-be8c-8d86ac1d9ba5.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.brute.walk_b. Color variant B of the exact reference sprite atlas: cold slate-gray armor plates with worn rust seams and pale scarred skin. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.brute.attack_b": {
+    "id": "enemy.brute.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-88c7bba6-2172-481b-be8c-8d86ac1d9ba5.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.brute.walk_b. Color variant B of the exact reference sprite atlas: cold slate-gray armor plates with worn rust seams and pale scarred skin. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.brute.death_b": {
+    "id": "enemy.brute.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-88c7bba6-2172-481b-be8c-8d86ac1d9ba5.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.brute.walk_b. Color variant B of the exact reference sprite atlas: cold slate-gray armor plates with worn rust seams and pale scarred skin. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "corpse.brute_b": {
+    "id": "enemy.brute.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-88c7bba6-2172-481b-be8c-8d86ac1d9ba5.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.brute.walk_b. Color variant B of the exact reference sprite atlas: cold slate-gray armor plates with worn rust seams and pale scarred skin. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.gunner.walk_b": {
+    "id": "enemy.gunner.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-65f8b960-7d84-49e9-9580-f12f8e1b6dd4.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.gunner.walk_b. Color variant B of the exact reference sprite atlas: faded maroon-brown armor, dark gray gear and small brass fittings. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.gunner.attack_b": {
+    "id": "enemy.gunner.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-65f8b960-7d84-49e9-9580-f12f8e1b6dd4.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.gunner.walk_b. Color variant B of the exact reference sprite atlas: faded maroon-brown armor, dark gray gear and small brass fittings. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.gunner.death_b": {
+    "id": "enemy.gunner.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-65f8b960-7d84-49e9-9580-f12f8e1b6dd4.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.gunner.walk_b. Color variant B of the exact reference sprite atlas: faded maroon-brown armor, dark gray gear and small brass fittings. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "corpse.gunner_b": {
+    "id": "enemy.gunner.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-65f8b960-7d84-49e9-9580-f12f8e1b6dd4.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.gunner.walk_b. Color variant B of the exact reference sprite atlas: faded maroon-brown armor, dark gray gear and small brass fittings. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.charger.walk_b": {
+    "id": "enemy.charger.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-fb60cfcd-7e59-42f4-b7eb-7cead8862cc7.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.charger.walk_b. Color variant B of the exact reference sprite atlas: weathered dark ochre hide and charcoal scars. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.charger.attack_b": {
+    "id": "enemy.charger.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-fb60cfcd-7e59-42f4-b7eb-7cead8862cc7.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.charger.walk_b. Color variant B of the exact reference sprite atlas: weathered dark ochre hide and charcoal scars. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.charger.death_b": {
+    "id": "enemy.charger.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-fb60cfcd-7e59-42f4-b7eb-7cead8862cc7.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.charger.walk_b. Color variant B of the exact reference sprite atlas: weathered dark ochre hide and charcoal scars. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "corpse.charger_b": {
+    "id": "enemy.charger.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-fb60cfcd-7e59-42f4-b7eb-7cead8862cc7.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.charger.walk_b. Color variant B of the exact reference sprite atlas: weathered dark ochre hide and charcoal scars. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.spitter.walk_b": {
+    "id": "enemy.spitter.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-4773766e-8a75-43aa-85aa-f32ab0f7a39b.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.spitter.walk_b. Color variant B of the exact reference sprite atlas: sickly muted moss-green skin with dark rust-brown gear, restrained toxic olive accents. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.spitter.attack_b": {
+    "id": "enemy.spitter.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-4773766e-8a75-43aa-85aa-f32ab0f7a39b.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.spitter.walk_b. Color variant B of the exact reference sprite atlas: sickly muted moss-green skin with dark rust-brown gear, restrained toxic olive accents. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.spitter.death_b": {
+    "id": "enemy.spitter.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-4773766e-8a75-43aa-85aa-f32ab0f7a39b.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.spitter.walk_b. Color variant B of the exact reference sprite atlas: sickly muted moss-green skin with dark rust-brown gear, restrained toxic olive accents. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "corpse.spitter_b": {
+    "id": "enemy.spitter.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-4773766e-8a75-43aa-85aa-f32ab0f7a39b.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.spitter.walk_b. Color variant B of the exact reference sprite atlas: sickly muted moss-green skin with dark rust-brown gear, restrained toxic olive accents. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.flanker.walk_b": {
+    "id": "enemy.flanker.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-c3031283-f7cb-436a-8841-35a25ec1a45b.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.flanker.walk_b. Color variant B of the exact reference sprite atlas: slate blue-gray cloth and dull copper fasteners. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.flanker.attack_b": {
+    "id": "enemy.flanker.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-c3031283-f7cb-436a-8841-35a25ec1a45b.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.flanker.walk_b. Color variant B of the exact reference sprite atlas: slate blue-gray cloth and dull copper fasteners. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.flanker.death_b": {
+    "id": "enemy.flanker.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-c3031283-f7cb-436a-8841-35a25ec1a45b.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.flanker.walk_b. Color variant B of the exact reference sprite atlas: slate blue-gray cloth and dull copper fasteners. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "corpse.flanker_b": {
+    "id": "enemy.flanker.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-c3031283-f7cb-436a-8841-35a25ec1a45b.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.flanker.walk_b. Color variant B of the exact reference sprite atlas: slate blue-gray cloth and dull copper fasteners. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.carrier.walk_b": {
+    "id": "enemy.carrier.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-2f65ac29-7cc1-45c5-9e44-276ab432f346.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.carrier.walk_b. Color variant B of the exact reference sprite atlas: dark moss-gray body with muted violet-brown infected sacs and rust straps. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.carrier.attack_b": {
+    "id": "enemy.carrier.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-2f65ac29-7cc1-45c5-9e44-276ab432f346.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.carrier.walk_b. Color variant B of the exact reference sprite atlas: dark moss-gray body with muted violet-brown infected sacs and rust straps. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "enemy.carrier.death_b": {
+    "id": "enemy.carrier.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-2f65ac29-7cc1-45c5-9e44-276ab432f346.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.carrier.walk_b. Color variant B of the exact reference sprite atlas: dark moss-gray body with muted violet-brown infected sacs and rust straps. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "corpse.carrier_b": {
+    "id": "enemy.carrier.walk_b",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-2f65ac29-7cc1-45c5-9e44-276ab432f346.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.carrier.walk_b. Color variant B of the exact reference sprite atlas: dark moss-gray body with muted violet-brown infected sacs and rust straps. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
   }
 }

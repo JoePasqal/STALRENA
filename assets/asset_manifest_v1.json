@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 330,
+  "asset_count": 362,
   "assets": [
     {
       "id": "hero.body",
@@ -5914,6 +5914,702 @@
         128
       ],
       "frame_count": 6
+    },
+    {
+      "id": "enemy.drifter.walk_b",
+      "target_path": "res://assets/art/enemies/drifter_walk_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 12
+    },
+    {
+      "id": "enemy.drifter.attack_b",
+      "target_path": "res://assets/art/enemies/drifter_attack_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 9
+    },
+    {
+      "id": "enemy.drifter.death_b",
+      "target_path": "res://assets/art/enemies/drifter_death_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 4
+    },
+    {
+      "id": "corpse.drifter_b",
+      "target_path": "res://assets/art/corpses/drifter_b.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        160
+      ]
+    },
+    {
+      "id": "enemy.runner.walk_b",
+      "target_path": "res://assets/art/enemies/runner_walk_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 12
+    },
+    {
+      "id": "enemy.runner.attack_b",
+      "target_path": "res://assets/art/enemies/runner_attack_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 9
+    },
+    {
+      "id": "enemy.runner.death_b",
+      "target_path": "res://assets/art/enemies/runner_death_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 4
+    },
+    {
+      "id": "corpse.runner_b",
+      "target_path": "res://assets/art/corpses/runner_b.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        160
+      ]
+    },
+    {
+      "id": "enemy.brute.walk_b",
+      "target_path": "res://assets/art/enemies/brute_walk_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 12
+    },
+    {
+      "id": "enemy.brute.attack_b",
+      "target_path": "res://assets/art/enemies/brute_attack_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 9
+    },
+    {
+      "id": "enemy.brute.death_b",
+      "target_path": "res://assets/art/enemies/brute_death_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 4
+    },
+    {
+      "id": "corpse.brute_b",
+      "target_path": "res://assets/art/corpses/brute_b.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        160
+      ]
+    },
+    {
+      "id": "enemy.gunner.walk_b",
+      "target_path": "res://assets/art/enemies/gunner_walk_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 12
+    },
+    {
+      "id": "enemy.gunner.attack_b",
+      "target_path": "res://assets/art/enemies/gunner_attack_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 9
+    },
+    {
+      "id": "enemy.gunner.death_b",
+      "target_path": "res://assets/art/enemies/gunner_death_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 4
+    },
+    {
+      "id": "corpse.gunner_b",
+      "target_path": "res://assets/art/corpses/gunner_b.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        160
+      ]
+    },
+    {
+      "id": "enemy.charger.walk_b",
+      "target_path": "res://assets/art/enemies/charger_walk_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 12
+    },
+    {
+      "id": "enemy.charger.attack_b",
+      "target_path": "res://assets/art/enemies/charger_attack_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 9
+    },
+    {
+      "id": "enemy.charger.death_b",
+      "target_path": "res://assets/art/enemies/charger_death_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 4
+    },
+    {
+      "id": "corpse.charger_b",
+      "target_path": "res://assets/art/corpses/charger_b.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        160
+      ]
+    },
+    {
+      "id": "enemy.spitter.walk_b",
+      "target_path": "res://assets/art/enemies/spitter_walk_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 12
+    },
+    {
+      "id": "enemy.spitter.attack_b",
+      "target_path": "res://assets/art/enemies/spitter_attack_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 9
+    },
+    {
+      "id": "enemy.spitter.death_b",
+      "target_path": "res://assets/art/enemies/spitter_death_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 4
+    },
+    {
+      "id": "corpse.spitter_b",
+      "target_path": "res://assets/art/corpses/spitter_b.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        160
+      ]
+    },
+    {
+      "id": "enemy.flanker.walk_b",
+      "target_path": "res://assets/art/enemies/flanker_walk_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 12
+    },
+    {
+      "id": "enemy.flanker.attack_b",
+      "target_path": "res://assets/art/enemies/flanker_attack_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 9
+    },
+    {
+      "id": "enemy.flanker.death_b",
+      "target_path": "res://assets/art/enemies/flanker_death_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 4
+    },
+    {
+      "id": "corpse.flanker_b",
+      "target_path": "res://assets/art/corpses/flanker_b.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        160
+      ]
+    },
+    {
+      "id": "enemy.carrier.walk_b",
+      "target_path": "res://assets/art/enemies/carrier_walk_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 12
+    },
+    {
+      "id": "enemy.carrier.attack_b",
+      "target_path": "res://assets/art/enemies/carrier_attack_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        768,
+        768
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 9
+    },
+    {
+      "id": "enemy.carrier.death_b",
+      "target_path": "res://assets/art/enemies/carrier_death_b.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 4
+    },
+    {
+      "id": "corpse.carrier_b",
+      "target_path": "res://assets/art/corpses/carrier_b.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        160
+      ]
     }
   ]
 }

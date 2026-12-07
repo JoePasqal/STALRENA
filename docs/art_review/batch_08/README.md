@@ -41,9 +41,44 @@
 | 2 | `fx.ui_glow_recommend` | `res://assets/art/fx/ui/ui_glow_recommend.png` | 1536×64 | [128, 32] |
 | 2 | `fx.ui_coin_fly` | `res://assets/art/fx/ui/ui_coin_fly.png` | 384×64 | [32, 32] |
 | 2 | `fx.ui_press_ring` | `res://assets/art/fx/ui/ui_press_ring.png` | 768×128 | [64, 64] |
+| 3 | `enemy.drifter.walk_b` | `res://assets/art/enemies/drifter_walk_b.png` | 1024×768 | [128, 208] |
+| 3 | `enemy.drifter.attack_b` | `res://assets/art/enemies/drifter_attack_b.png` | 768×768 | [128, 208] |
+| 3 | `enemy.drifter.death_b` | `res://assets/art/enemies/drifter_death_b.png` | 1024×256 | [128, 208] |
+| 3 | `corpse.drifter_b` | `res://assets/art/corpses/drifter_b.png` | 256×256 | [128, 160] |
+| 3 | `enemy.runner.walk_b` | `res://assets/art/enemies/runner_walk_b.png` | 1024×768 | [128, 208] |
+| 3 | `enemy.runner.attack_b` | `res://assets/art/enemies/runner_attack_b.png` | 768×768 | [128, 208] |
+| 3 | `enemy.runner.death_b` | `res://assets/art/enemies/runner_death_b.png` | 1024×256 | [128, 208] |
+| 3 | `corpse.runner_b` | `res://assets/art/corpses/runner_b.png` | 256×256 | [128, 160] |
+| 3 | `enemy.brute.walk_b` | `res://assets/art/enemies/brute_walk_b.png` | 1024×768 | [128, 208] |
+| 3 | `enemy.brute.attack_b` | `res://assets/art/enemies/brute_attack_b.png` | 768×768 | [128, 208] |
+| 3 | `enemy.brute.death_b` | `res://assets/art/enemies/brute_death_b.png` | 1024×256 | [128, 208] |
+| 3 | `corpse.brute_b` | `res://assets/art/corpses/brute_b.png` | 256×256 | [128, 160] |
+| 3 | `enemy.gunner.walk_b` | `res://assets/art/enemies/gunner_walk_b.png` | 1024×768 | [128, 208] |
+| 3 | `enemy.gunner.attack_b` | `res://assets/art/enemies/gunner_attack_b.png` | 768×768 | [128, 208] |
+| 3 | `enemy.gunner.death_b` | `res://assets/art/enemies/gunner_death_b.png` | 1024×256 | [128, 208] |
+| 3 | `corpse.gunner_b` | `res://assets/art/corpses/gunner_b.png` | 256×256 | [128, 160] |
+| 3 | `enemy.charger.walk_b` | `res://assets/art/enemies/charger_walk_b.png` | 1024×768 | [128, 208] |
+| 3 | `enemy.charger.attack_b` | `res://assets/art/enemies/charger_attack_b.png` | 768×768 | [128, 208] |
+| 3 | `enemy.charger.death_b` | `res://assets/art/enemies/charger_death_b.png` | 1024×256 | [128, 208] |
+| 3 | `corpse.charger_b` | `res://assets/art/corpses/charger_b.png` | 256×256 | [128, 160] |
+| 3 | `enemy.spitter.walk_b` | `res://assets/art/enemies/spitter_walk_b.png` | 1024×768 | [128, 208] |
+| 3 | `enemy.spitter.attack_b` | `res://assets/art/enemies/spitter_attack_b.png` | 768×768 | [128, 208] |
+| 3 | `enemy.spitter.death_b` | `res://assets/art/enemies/spitter_death_b.png` | 1024×256 | [128, 208] |
+| 3 | `corpse.spitter_b` | `res://assets/art/corpses/spitter_b.png` | 256×256 | [128, 160] |
+| 3 | `enemy.flanker.walk_b` | `res://assets/art/enemies/flanker_walk_b.png` | 1024×768 | [128, 208] |
+| 3 | `enemy.flanker.attack_b` | `res://assets/art/enemies/flanker_attack_b.png` | 768×768 | [128, 208] |
+| 3 | `enemy.flanker.death_b` | `res://assets/art/enemies/flanker_death_b.png` | 1024×256 | [128, 208] |
+| 3 | `corpse.flanker_b` | `res://assets/art/corpses/flanker_b.png` | 256×256 | [128, 160] |
+| 3 | `enemy.carrier.walk_b` | `res://assets/art/enemies/carrier_walk_b.png` | 1024×768 | [128, 208] |
+| 3 | `enemy.carrier.attack_b` | `res://assets/art/enemies/carrier_attack_b.png` | 768×768 | [128, 208] |
+| 3 | `enemy.carrier.death_b` | `res://assets/art/enemies/carrier_death_b.png` | 1024×256 | [128, 208] |
+| 3 | `corpse.carrier_b` | `res://assets/art/corpses/carrier_b.png` | 256×256 | [128, 160] |
 
 ## Файлы просмотра
 
 - [priority_01_contact.png](priority_01_contact.png)
 - [priority_02_animation_preview.gif](priority_02_animation_preview.gif)
 - [priority_02_contact.png](priority_02_contact.png)
+- [priority_03_animation_preview.gif](priority_03_animation_preview.gif)
+- [priority_03_contact.png](priority_03_contact.png)
+- [priority_03_original_vs_b.png](priority_03_original_vs_b.png)

@@ -1582,6 +1582,6166 @@
         64,
         64
       ]
+    },
+    "enemy.drifter.walk_b": {
+      "target_path": "res://assets/art/enemies/drifter_walk_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "bbox_px": [
+        73,
+        55,
+        936,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "e4b3e1e3623fe8126a171e19c20c48499ba1086713663ca956d33eb28be10bc0",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.drifter.walk",
+      "original_target_path": "res://assets/art/enemies/drifter_walk.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.1511627906976745,
+        0.9863013698630138,
+        0.8548387096774194
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "262096d857a83362753159c7010a17a9123dfc27825739d545136c3affd19b97",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            88,
+            55,
+            168,
+            208
+          ],
+          "rgba_sha256": "4489d069529fd833901e7d7983e17a7f4b7490c35ecbaedf47008a9a6a39e26e"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            89,
+            59,
+            168,
+            208
+          ],
+          "rgba_sha256": "b0d0975eb9438bf0f9632336af2d84c4944083e77f28ad08a8a7edead8296713"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            89,
+            57,
+            167,
+            208
+          ],
+          "rgba_sha256": "547064063663d95f574225e4755990ac181cce632ae2be93a410522033426b8e"
+        },
+        {
+          "direction": "S",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            89,
+            59,
+            167,
+            208
+          ],
+          "rgba_sha256": "870f5b4bbd8e7ed96aef14552ef656e071079b343bc2f7cc96e4c659f73cb91e"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            73,
+            59,
+            183,
+            208
+          ],
+          "rgba_sha256": "83666d4da0cee8119664c6eb80e0b1d07cf37d224494b2816c93010252f0b224"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            89,
+            57,
+            167,
+            208
+          ],
+          "rgba_sha256": "23204539c0212fd6ef1393bd2ddb89548e3c26facbf6ad7bf15cddd7c1c4b66f"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            72,
+            58,
+            184,
+            208
+          ],
+          "rgba_sha256": "06923dd3fae6b949824c42a6ef4a8c1704d978d80072bb6ca95100481284e281"
+        },
+        {
+          "direction": "E",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            89,
+            58,
+            168,
+            208
+          ],
+          "rgba_sha256": "0f2a8d1e19fa15ca65c34be8e8b5b33e1fb464f5e2924390f302a0ae0e37c5cc"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            91,
+            59,
+            166,
+            208
+          ],
+          "rgba_sha256": "a00255c546db03c7df149e2eb94963821f445fee72bad47fe93fa35220ee8b6d"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 9,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            91,
+            61,
+            166,
+            208
+          ],
+          "rgba_sha256": "05dcf4f46108435a73221ad4dd98af248830c722c92d38b351be9287eb3cd360"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 10,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            90,
+            57,
+            166,
+            208
+          ],
+          "rgba_sha256": "7e4d55d75d66afafd40c7ef4a2211e42734f048f7b801fd296080eacbaad1c12"
+        },
+        {
+          "direction": "N",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 11,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            91,
+            57,
+            166,
+            208
+          ],
+          "rgba_sha256": "beafe93d8d838d8c671c28bca060ca5a721dba39b125ffa35a1a47ac6a0d68c5"
+        }
+      ],
+      "layout": "4x3_S_E_N",
+      "frame_count": 12,
+      "reference_height_px_by_direction": [
+        150,
+        150,
+        150
+      ],
+      "animation": "walk",
+      "loop": true,
+      "fps_hint": 8,
+      "visible_extent_world_px": [
+        431.5,
+        332.5
+      ],
+      "max_frame_extent_world_px": [
+        56.0,
+        76.5
+      ]
+    },
+    "enemy.drifter.attack_b": {
+      "target_path": "res://assets/art/enemies/drifter_attack_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        768
+      ],
+      "bbox_px": [
+        74,
+        58,
+        688,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        768,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "a82ab039441c93dbc1c40e29ca442abadaf12bd2f88cbd14e8a9227a6ce268aa",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.drifter.attack",
+      "original_target_path": "res://assets/art/enemies/drifter_attack.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.1511627906976745,
+        0.9863013698630138,
+        0.8548387096774194
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "2ee21d52973b1b6b7a6c4b25e402202d1fa7280848349ff030317a1a2f969f0e",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            74,
+            58,
+            183,
+            208
+          ],
+          "rgba_sha256": "ed4ffdbd7558e4a975c03414821b998df64c2860a7580248eb99f5414344a403"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            81,
+            58,
+            175,
+            208
+          ],
+          "rgba_sha256": "38e6f897749e7926e1680273f190abcfb1e4153092d36651fe834496ce67c326"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            83,
+            67,
+            173,
+            208
+          ],
+          "rgba_sha256": "c787828cbf68ff8ed8ba18c4dddaed74000ac7b41602971f3aeeac4d1ad4139b"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            82,
+            58,
+            174,
+            208
+          ],
+          "rgba_sha256": "150f7cbb5b801fc360d55cc6de3470d829487ab030daa1a51dcf49d1a422a139"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            51,
+            56,
+            205,
+            208
+          ],
+          "rgba_sha256": "ae1b38f8d0b7be32a0d2b02d3bfc094d9d68941eed95b643e679f1f3ab304c70"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            85,
+            64,
+            172,
+            208
+          ],
+          "rgba_sha256": "4c02128c7d092a969eb56a16c0eb42b3f94f959aac37c4091f544c639017dc32"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            77,
+            58,
+            179,
+            208
+          ],
+          "rgba_sha256": "74763c50b94c4adccb7ed88a3b95229997098969da0a2cc3f404d1d894ff6647"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            56,
+            54,
+            201,
+            208
+          ],
+          "rgba_sha256": "14e71cfd3602cbfdbeeaad20063719649a433669b88edfc67dfedbf539f3fd0b"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            81,
+            62,
+            176,
+            208
+          ],
+          "rgba_sha256": "1e6ccf3f08738d037ebbb7c390367382663d025f0d974b0709012490db859a2a"
+        }
+      ],
+      "layout": "3x3_S_E_N",
+      "frame_count": 9,
+      "reference_height_px_by_direction": [
+        150,
+        150,
+        150
+      ],
+      "animation": "attack",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        307.0,
+        331.0
+      ],
+      "max_frame_extent_world_px": [
+        77.0,
+        77.0
+      ]
+    },
+    "enemy.drifter.death_b": {
+      "target_path": "res://assets/art/enemies/drifter_death_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "bbox_px": [
+        87,
+        58,
+        976,
+        208
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "9bbf7d9543fff8924c91d00e2c9f3e159399a7f2511ee8a52d0a4222bc1b2b1f",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.drifter.death",
+      "original_target_path": "res://assets/art/enemies/drifter_death.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.1511627906976745,
+        0.9863013698630138,
+        0.8548387096774194
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "323691cfc6741e1dbd89f12bb050ca97eee44ea54197314f90bf589aba3d456c",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            87,
+            58,
+            170,
+            208
+          ],
+          "rgba_sha256": "d755689fc87dc9b8cda384243002eae9880d39ec1026e75927bad1be13564f9c"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            79,
+            90,
+            177,
+            208
+          ],
+          "rgba_sha256": "f1caf89fac1d0970b2fb3f16c209532ba7c4b210b10aed8cd42ab4f9a804cf39"
+        },
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            58,
+            104,
+            198,
+            208
+          ],
+          "rgba_sha256": "6d07e23ad57ffddfe83c138088e5071e69d5263e41a25873c59c8d91a98db04a"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            48,
+            141,
+            208,
+            208
+          ],
+          "rgba_sha256": "a0f9f7dddc74a08da189e2f844e2d26d1f3c7130587fbce85960e9cd0ed1477f"
+        }
+      ],
+      "layout": "4x1_shared",
+      "frame_count": 4,
+      "reference_height_px_by_direction": [
+        150,
+        150,
+        150
+      ],
+      "animation": "death",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        444.5,
+        75.0
+      ],
+      "max_frame_extent_world_px": [
+        80.0,
+        75.0
+      ]
+    },
+    "corpse.drifter_b": {
+      "target_path": "res://assets/art/corpses/drifter_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        48,
+        127,
+        208,
+        194
+      ],
+      "pivot_px": [
+        128,
+        160
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "2856e3c6c774bf0d88d96331fe7fb615c69781176bf49d35539a69e04d47dcd2",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "corpse.drifter",
+      "original_target_path": "res://assets/art/corpses/drifter.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.1511627906976745,
+        0.9863013698630138,
+        0.8548387096774194
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "0ff6576314c2045a81374a9feed0f4d76c2a0b2ea77161bf4a28d4b920dda2e0",
+      "frame": 3,
+      "spawn_offset_from_actor_px": [
+        0,
+        -34
+      ],
+      "spawn_offset_from_actor_world_px": [
+        0.0,
+        -17.0
+      ],
+      "note": "Same painted final death pose at same scale, reanchored from feet pivot to corpse body center. Spawn at actor position + spawn_offset_from_actor_world_px to avoid a transition jump. No independent rescaling.",
+      "visible_extent_world_px": [
+        80.0,
+        33.5
+      ]
+    },
+    "enemy.runner.walk_b": {
+      "target_path": "res://assets/art/enemies/runner_walk_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "bbox_px": [
+        36,
+        56,
+        985,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "e8a6f40ec39ec422b018d214c0d22e3b1cb9d1cd6812f3752e66b0afdbea28fa",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.runner.walk",
+      "original_target_path": "res://assets/art/enemies/runner_walk.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0727272727272728,
+        0.9891304347826088,
+        0.782051282051282
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "667f798f6b5e177a5181bdd606820deb33542062497b72ea676a9d9939d91e41",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            100,
+            56,
+            156,
+            208
+          ],
+          "rgba_sha256": "7a4c5e9ffb61db83497dd7ba4c4198cd056b31cb59dfaf2a7520077e285cea04"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            103,
+            67,
+            154,
+            208
+          ],
+          "rgba_sha256": "be2116feb9686f26558f2bbf775b8dcc7a06882c298cea531f644b3feb8e7822"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            101,
+            59,
+            155,
+            208
+          ],
+          "rgba_sha256": "94ce0f6407f41382941b2e2203388bfd63f2642a3ad4ca0092ee5255f9da378a"
+        },
+        {
+          "direction": "S",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            102,
+            73,
+            154,
+            208
+          ],
+          "rgba_sha256": "0699dfe14e81f7fea829a048fd27d78a7869a828e9e787942b2f085efcf97eb3"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            36,
+            116,
+            220,
+            208
+          ],
+          "rgba_sha256": "e5d0d503751eacff456685feb90a065400af96e70b9822b0ce150ad80d34352f"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            40,
+            120,
+            217,
+            208
+          ],
+          "rgba_sha256": "2112d52c144f66a5507f66c05d5ed5f9779b33e4663802811e5f30ce329bae97"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            37,
+            118,
+            220,
+            208
+          ],
+          "rgba_sha256": "15c1494761a3e1da0ba49d434a9c7ed81838d4a7c8ebd464acd487dc9f25843d"
+        },
+        {
+          "direction": "E",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            39,
+            118,
+            217,
+            208
+          ],
+          "rgba_sha256": "5ff306a639ff5ff5105fb3a8a9e2ec4a2a7d53b0e07ab177ffe06ecf4ca925af"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            104,
+            58,
+            153,
+            208
+          ],
+          "rgba_sha256": "cad5be0c5afa7747447d7d009353c9ddeb40676c0a80be6d321f7cd213394483"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 9,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            104,
+            73,
+            153,
+            208
+          ],
+          "rgba_sha256": "33c84abafb8ea431259caa7523c7711498c9796ad1e8586a16f653b390bcd39c"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 10,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            104,
+            57,
+            153,
+            208
+          ],
+          "rgba_sha256": "40c3801cc18a7de56d6ec19a83fe67f6a94d0eb392581de827ea1128c5e2750d"
+        },
+        {
+          "direction": "N",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 11,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            103,
+            68,
+            153,
+            208
+          ],
+          "rgba_sha256": "59e8fbd8d16e8561a5249c319fee700b350cbd1315ff517688ac6f9318297cca"
+        }
+      ],
+      "layout": "4x3_S_E_N",
+      "frame_count": 12,
+      "reference_height_px_by_direction": [
+        145,
+        90,
+        145
+      ],
+      "animation": "walk",
+      "loop": true,
+      "fps_hint": 8,
+      "visible_extent_world_px": [
+        474.5,
+        332.0
+      ],
+      "max_frame_extent_world_px": [
+        92.0,
+        76.0
+      ]
+    },
+    "enemy.runner.attack_b": {
+      "target_path": "res://assets/art/enemies/runner_attack_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        768
+      ],
+      "bbox_px": [
+        51,
+        63,
+        718,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        768,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "1f059483f7ee73e67e9d51fab6efc7f407d3fcce02e9e934d36457defa4eea56",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.runner.attack",
+      "original_target_path": "res://assets/art/enemies/runner_attack.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0727272727272728,
+        0.9891304347826088,
+        0.782051282051282
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "e9f7e249dec39c0aabe6810e680132249cfda4e24fc2f6169e683891e5fa8290",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            97,
+            63,
+            160,
+            208
+          ],
+          "rgba_sha256": "1adea8fb7bac923233b02f7b14b0f36c3c80953caa29341e64067574bab6ed55"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            88,
+            63,
+            169,
+            208
+          ],
+          "rgba_sha256": "29344460232281edb2c9c58127f1cdb0480e902f11844c92e4b479f49c079f04"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            96,
+            64,
+            160,
+            208
+          ],
+          "rgba_sha256": "3ecb8713474895fdcb592db946e913aa21a7ccb44b1c8b2a1668d8f0d74a5b0d"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            51,
+            118,
+            206,
+            208
+          ],
+          "rgba_sha256": "6a967bb9348c556cbee2d41e2ace6b3a988605c3b56a3c3bde79cbfb3d74bf00"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            41,
+            128,
+            216,
+            208
+          ],
+          "rgba_sha256": "874ee7bd69888b1d7b93086c03af04fd17301834d50aa6fbebd715db9fa1e463"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            50,
+            117,
+            206,
+            208
+          ],
+          "rgba_sha256": "3ddd0b411406189d94224c36a8a75846afe6308df1dd09c26b95a3ec3951100b"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            98,
+            63,
+            158,
+            208
+          ],
+          "rgba_sha256": "a4d40415ed6b11203529b62bd5595cb61e1f3ae4a08c693a791390acd201e52e"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            94,
+            63,
+            162,
+            208
+          ],
+          "rgba_sha256": "11ff0b17ea829d5647f4c01c5687c2940f28aa1456a867c29b35f4adc800fc1e"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            98,
+            60,
+            159,
+            208
+          ],
+          "rgba_sha256": "15fc3b0a8bbdd8d40eddfbbf8b38b808d6205c93a54cdffdc4dd056a5b727bcd"
+        }
+      ],
+      "layout": "3x3_S_E_N",
+      "frame_count": 9,
+      "reference_height_px_by_direction": [
+        145,
+        90,
+        145
+      ],
+      "animation": "attack",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        333.5,
+        328.5
+      ],
+      "max_frame_extent_world_px": [
+        87.5,
+        74.0
+      ]
+    },
+    "enemy.runner.death_b": {
+      "target_path": "res://assets/art/enemies/runner_death_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "bbox_px": [
+        54,
+        63,
+        1008,
+        208
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "9c4527b47fcbe327421017c5e162e18080ddb6b746788220912e29417ac66800",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.runner.death",
+      "original_target_path": "res://assets/art/enemies/runner_death.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0727272727272728,
+        0.9891304347826088,
+        0.782051282051282
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "567d3c965fdc14817da4f6d4547bd30477d1804f5d037f236d4bf2b4101f16f9",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            54,
+            63,
+            202,
+            208
+          ],
+          "rgba_sha256": "a9a1a364646f2ac84a411d834039a7a4507f0454697e748d70164e92d4db7ec0"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            37,
+            95,
+            219,
+            208
+          ],
+          "rgba_sha256": "afbe4bc8f7810da771971afa663dcbe7be68265f8c2c31268b1c446247674840"
+        },
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            32,
+            95,
+            224,
+            208
+          ],
+          "rgba_sha256": "a9ad45976ef6d19e9b05e8d2e8cd8e1645ee969751f2e241268f5da49ecef7f3"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            16,
+            121,
+            240,
+            208
+          ],
+          "rgba_sha256": "d7b4f0dff41e4aa595b037de4f41839d6dc299df76903e4ff94a18eb501c40d6"
+        }
+      ],
+      "layout": "4x1_shared",
+      "frame_count": 4,
+      "reference_height_px_by_direction": [
+        145,
+        90,
+        145
+      ],
+      "animation": "death",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        477.0,
+        72.5
+      ],
+      "max_frame_extent_world_px": [
+        112.0,
+        72.5
+      ]
+    },
+    "corpse.runner_b": {
+      "target_path": "res://assets/art/corpses/runner_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        16,
+        117,
+        240,
+        204
+      ],
+      "pivot_px": [
+        128,
+        160
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "94afe0b440e224560e4c9c4ad23785eed069db05f36fc75a39d5f93ec0b085ea",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "corpse.runner",
+      "original_target_path": "res://assets/art/corpses/runner.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0727272727272728,
+        0.9891304347826088,
+        0.782051282051282
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "354b909d6fbb7f613cf27255dd2c9ea32b5f96827f7b81d54ecba972188b97cb",
+      "frame": 3,
+      "spawn_offset_from_actor_px": [
+        0,
+        -44
+      ],
+      "spawn_offset_from_actor_world_px": [
+        0.0,
+        -22.0
+      ],
+      "note": "Same painted final death pose at same scale, reanchored from feet pivot to corpse body center. Spawn at actor position + spawn_offset_from_actor_world_px to avoid a transition jump. No independent rescaling.",
+      "visible_extent_world_px": [
+        112.0,
+        43.5
+      ]
+    },
+    "enemy.brute.walk_b": {
+      "target_path": "res://assets/art/enemies/brute_walk_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "bbox_px": [
+        61,
+        35,
+        957,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "58265f4c1b265aaa7786aff3c1f057a3c01f7e6d825828defadb9a3e41321c3b",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.brute.walk",
+      "original_target_path": "res://assets/art/enemies/brute_walk.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0833333333333333,
+        1.0365853658536583,
+        1.0447761194029852
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "ab9c93f89ddeedb2337a77a812c763c99b2aad4a2db0835ef609006788b14044",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            69,
+            35,
+            187,
+            208
+          ],
+          "rgba_sha256": "9ae81a664b9d330649400143ec9ff5f703984d3e2683355af929d9ea674ac334"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            66,
+            39,
+            190,
+            208
+          ],
+          "rgba_sha256": "e8d6bddbefa9f910147f6fe3046f66caa8681a01f6d99cbebb5fabf1a96ab50c"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            66,
+            37,
+            190,
+            208
+          ],
+          "rgba_sha256": "46a4cd0e548f8950e6a6924c0c6b5bc2ccdfcefb1005c23cf26fe9c92f5d0528"
+        },
+        {
+          "direction": "S",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            68,
+            39,
+            189,
+            208
+          ],
+          "rgba_sha256": "5b4ba7355d67ad4f6ed7ad518c81dd2df1ec44cc53890db9b0d3a2e8cd7752bd"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            61,
+            38,
+            195,
+            208
+          ],
+          "rgba_sha256": "b2afba1ce0ae3d4829658212aa49946317562873aee32ff8b595f2f61b80deb1"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            85,
+            37,
+            172,
+            208
+          ],
+          "rgba_sha256": "5b2c942d2e1c7fb75371f06a0ed33fe0fe23eec15c82cfb673b21f8667228c64"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            57,
+            39,
+            199,
+            208
+          ],
+          "rgba_sha256": "c455707784d4f4cd842a4074bfbbc37ba336afe6ef50625529635897a25fd5bb"
+        },
+        {
+          "direction": "E",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            80,
+            38,
+            176,
+            208
+          ],
+          "rgba_sha256": "f82f586e909f32ac36a982ca7afdbb0c22c68e1a6f0ca3510bb1a83253a3bf19"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            69,
+            38,
+            188,
+            208
+          ],
+          "rgba_sha256": "01a7d5d4ebf6b5c990564e1e2da5ee902295e245fd4652845ee3174f43125044"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 9,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            69,
+            39,
+            188,
+            208
+          ],
+          "rgba_sha256": "5b0c034f524157c6ed053e004143c4da63ae244c58e336023fa2030280ac1ad4"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 10,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            68,
+            38,
+            189,
+            208
+          ],
+          "rgba_sha256": "b4f7ad5341d76487655f74527f15bbad031c07cdb5f0e293e7e2e25f15442611"
+        },
+        {
+          "direction": "N",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 11,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            71,
+            37,
+            185,
+            208
+          ],
+          "rgba_sha256": "f887f724eddff276cefcf2d19a01f05e74f618c39f3fb7673c6badcdd1e9d109"
+        }
+      ],
+      "layout": "4x3_S_E_N",
+      "frame_count": 12,
+      "reference_height_px_by_direction": [
+        170,
+        170,
+        170
+      ],
+      "animation": "walk",
+      "loop": true,
+      "fps_hint": 8,
+      "visible_extent_world_px": [
+        448.0,
+        342.5
+      ],
+      "max_frame_extent_world_px": [
+        71.0,
+        86.5
+      ]
+    },
+    "enemy.brute.attack_b": {
+      "target_path": "res://assets/art/enemies/brute_attack_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        768
+      ],
+      "bbox_px": [
+        50,
+        38,
+        716,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        768,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "8cee9bcfee47923bc5e5cb5a89930a24db565d1239d685b557ce3c66be86f854",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.brute.attack",
+      "original_target_path": "res://assets/art/enemies/brute_attack.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0833333333333333,
+        1.0365853658536583,
+        1.0447761194029852
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "653ec189ef223712bf0d3b7f3aebfcc062457a10762f05a7109373257a458605",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            50,
+            38,
+            206,
+            208
+          ],
+          "rgba_sha256": "b142f696e38dfe7a1dfad0e310f0137455a004414ef056c13aab4fcf64d2e9e5"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            54,
+            63,
+            202,
+            208
+          ],
+          "rgba_sha256": "182bccf98b7f54699c88973263b9ba1026885ab9912badcef31e275ce2579d5e"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            53,
+            45,
+            204,
+            208
+          ],
+          "rgba_sha256": "e9e8774d44e80827f17d33328d9e58b41aab2e114e0209b03f868cfb99e1cfe8"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            77,
+            38,
+            179,
+            208
+          ],
+          "rgba_sha256": "1944fb65f4f9b0b55e72ff2866ec6a4f6d8f84230b3079fd98d57eefdc2f684e"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            47,
+            61,
+            210,
+            208
+          ],
+          "rgba_sha256": "99db8c3d845d5f457e2bc61d034a3442422b3f3d333cdac403ea364f5b69e9af"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            80,
+            49,
+            177,
+            208
+          ],
+          "rgba_sha256": "0a877a5595a88efbe4e150da953b01de7c06f8b0a0118834dd0ab733691664c7"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            60,
+            38,
+            197,
+            208
+          ],
+          "rgba_sha256": "a542ca2d165f27aaf7ca156bde4bfcb0dad7431e8c67e716de59d1c881c066d4"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            47,
+            62,
+            210,
+            208
+          ],
+          "rgba_sha256": "00ae93be7a22af66daef8f335f85ad96627e82d844a3bff2b30b251478d8e71e"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            53,
+            40,
+            203,
+            208
+          ],
+          "rgba_sha256": "5cc8ed5a572c3f070645936f9f291d05a589baec03de35f03cd8aaedd78ee97c"
+        }
+      ],
+      "layout": "3x3_S_E_N",
+      "frame_count": 9,
+      "reference_height_px_by_direction": [
+        170,
+        170,
+        170
+      ],
+      "animation": "attack",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        333.0,
+        341.0
+      ],
+      "max_frame_extent_world_px": [
+        81.5,
+        85.0
+      ]
+    },
+    "enemy.brute.death_b": {
+      "target_path": "res://assets/art/enemies/brute_death_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "bbox_px": [
+        63,
+        38,
+        998,
+        208
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "edd3400bcc7597b930233c9286505a5909359fb44f18566181b6ff2cff8fdf0e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.brute.death",
+      "original_target_path": "res://assets/art/enemies/brute_death.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0833333333333333,
+        1.0365853658536583,
+        1.0447761194029852
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "d068d8de792fb9e6d12b3a596a253f31c0cc8593980cd646fe8f85c8e1f47de9",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            63,
+            38,
+            194,
+            208
+          ],
+          "rgba_sha256": "92ae1d7492a4897f9639e86cd9ae1eb34f027b18aaa3adb02807d86081c3b5ed"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            56,
+            63,
+            201,
+            208
+          ],
+          "rgba_sha256": "6b078ad5b628ab861dfca92da4475550bafff7997f7d63674d84a344d89da18a"
+        },
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            33,
+            87,
+            224,
+            208
+          ],
+          "rgba_sha256": "76e6299bfab13dab34540047c5d4ccef05ad4ff5337c08a23b8994972f58e404"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            27,
+            119,
+            230,
+            208
+          ],
+          "rgba_sha256": "0862c24e640115ea9bbb7e81a8dc535bb5d13822fb27929eaa65c6c20b5f2136"
+        }
+      ],
+      "layout": "4x1_shared",
+      "frame_count": 4,
+      "reference_height_px_by_direction": [
+        170,
+        170,
+        170
+      ],
+      "animation": "death",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        467.5,
+        85.0
+      ],
+      "max_frame_extent_world_px": [
+        101.5,
+        85.0
+      ]
+    },
+    "corpse.brute_b": {
+      "target_path": "res://assets/art/corpses/brute_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        27,
+        116,
+        230,
+        205
+      ],
+      "pivot_px": [
+        128,
+        160
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "b1a47e726ef02d731051b56ba764265ce1316bf0dc839ddea12a278778a4c10c",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "corpse.brute",
+      "original_target_path": "res://assets/art/corpses/brute.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0833333333333333,
+        1.0365853658536583,
+        1.0447761194029852
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "9c2f50dc38657b096d97cfe3581bb68ac71b9a0633e82619fdb3a2a56bc03d67",
+      "frame": 3,
+      "spawn_offset_from_actor_px": [
+        0,
+        -45
+      ],
+      "spawn_offset_from_actor_world_px": [
+        0.0,
+        -22.5
+      ],
+      "note": "Same painted final death pose at same scale, reanchored from feet pivot to corpse body center. Spawn at actor position + spawn_offset_from_actor_world_px to avoid a transition jump. No independent rescaling.",
+      "visible_extent_world_px": [
+        101.5,
+        44.5
+      ]
+    },
+    "enemy.gunner.walk_b": {
+      "target_path": "res://assets/art/enemies/gunner_walk_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "bbox_px": [
+        81,
+        55,
+        937,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "68bef3cbfafe42f09cd845fc849cfc644de179bc6dfb863d05e4f5a9845763a5",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.gunner.walk",
+      "original_target_path": "res://assets/art/enemies/gunner_walk.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.925,
+        0.8550724637681161,
+        0.9122807017543859
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "8c2b50feda74279e60cc6de293b2e7a5067013a523e5c57298cfd233c092daf2",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            90,
+            55,
+            166,
+            208
+          ],
+          "rgba_sha256": "3153b4e0814f238b017d78c41f18b54275d17d62943a65cba004bae1de5bb0c3"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            91,
+            60,
+            166,
+            208
+          ],
+          "rgba_sha256": "b6dde67ce0c22cd032a9376066a152abbc188d19dabdc9a3084ca1cbb7433cc6"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            91,
+            56,
+            165,
+            208
+          ],
+          "rgba_sha256": "d878239e8f4ecda7c5b13fb78991ab3654d9b82086ac0bd6ac6a3f63ad1d7420"
+        },
+        {
+          "direction": "S",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            92,
+            62,
+            164,
+            208
+          ],
+          "rgba_sha256": "83c6e109e1f3b190edf0cb552d1f19be61c3aa8d424a03671c054e92bb54e669"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            81,
+            58,
+            175,
+            208
+          ],
+          "rgba_sha256": "e2b2d44f2ff95e233d8c1564631186c3266ee6d66499d31162f91f89f82e7c67"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            87,
+            58,
+            169,
+            208
+          ],
+          "rgba_sha256": "e0e4d17add7da2026c9163d4307b4d45731a184e0b4f1023775719beb209e272"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            81,
+            59,
+            175,
+            208
+          ],
+          "rgba_sha256": "86f43f7d0445218d0b0405a7b7f2d9e42df817ebffe6f6910e9f6c1370cc637f"
+        },
+        {
+          "direction": "E",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            88,
+            57,
+            169,
+            208
+          ],
+          "rgba_sha256": "5f7eabd383b252a7aa029ea02cb5ab9c033359e9d826a289f3b170ffe5ce8695"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            92,
+            58,
+            165,
+            208
+          ],
+          "rgba_sha256": "d39c7f60c2e4e16f1f48947af96665493f1843bf744923bd2d6716790e74cf77"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 9,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            92,
+            63,
+            165,
+            208
+          ],
+          "rgba_sha256": "a7cb257d55d3542a563dbfc3e73fed15341745a31d4b111795a9ef0fa0c452ee"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 10,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            92,
+            59,
+            165,
+            208
+          ],
+          "rgba_sha256": "87eb547d59317a77f5597103bbfa5314b7f47eb63aa32dfbff15003e10b1b5b5"
+        },
+        {
+          "direction": "N",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 11,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            92,
+            61,
+            165,
+            208
+          ],
+          "rgba_sha256": "28e559d7958e68a17e695d4201efdecd7cc542ea55ae60b47e622f8ec17146a6"
+        }
+      ],
+      "layout": "4x3_S_E_N",
+      "frame_count": 12,
+      "reference_height_px_by_direction": [
+        150,
+        150,
+        148
+      ],
+      "animation": "walk",
+      "loop": true,
+      "fps_hint": 8,
+      "visible_extent_world_px": [
+        428.0,
+        332.5
+      ],
+      "max_frame_extent_world_px": [
+        47.0,
+        76.5
+      ]
+    },
+    "enemy.gunner.attack_b": {
+      "target_path": "res://assets/art/enemies/gunner_attack_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        768
+      ],
+      "bbox_px": [
+        82,
+        58,
+        695,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        768,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "044458b9b8ce1158400782c527a38619cf8968b625212163fc84951b37970dfc",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.gunner.attack",
+      "original_target_path": "res://assets/art/enemies/gunner_attack.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.925,
+        0.8550724637681161,
+        0.9122807017543859
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "0cecb5a9d725df1e806ec548b033b1ff6a3b0e350a4f3466dbb4d8de13942493",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            86,
+            58,
+            171,
+            208
+          ],
+          "rgba_sha256": "d4729096664b8680f1ca68d465171345b5df48c9a3a24f089f840c8786c8f85e"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            70,
+            62,
+            186,
+            208
+          ],
+          "rgba_sha256": "4f02be542e7cb7a8326d092e222ea75f83ed3cfd80e05bf5bfb694d9d2455640"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            81,
+            60,
+            176,
+            208
+          ],
+          "rgba_sha256": "b6d65f43870d5ec3140b8f9b432173fa173c3bb5b0b20856d5dfd96a3e0d8b97"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            82,
+            58,
+            174,
+            208
+          ],
+          "rgba_sha256": "6dcc44901f81af8dd5828813f3fc8cef7781d6a376f2430aa71adc1c6a541a87"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            57,
+            60,
+            199,
+            208
+          ],
+          "rgba_sha256": "be3f8626fca22d9e7c36b355dc0a71a2f11c5c5cfdddc1be911c9e8baf8077ba"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            74,
+            59,
+            183,
+            208
+          ],
+          "rgba_sha256": "1939a4b07e31345c4fe5267202d60d0b27c765cdf44bc6d2ffcba8141ded82a9"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            87,
+            60,
+            170,
+            208
+          ],
+          "rgba_sha256": "620ee51e0d9c0723ff899fc59cc2233419fa3818653c3356911c38fd5df7c5ee"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            70,
+            59,
+            186,
+            208
+          ],
+          "rgba_sha256": "9ba8bf34b129f2453d40c8b2244f1866502c078f0e71be1e66a377633944f076"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            82,
+            58,
+            174,
+            208
+          ],
+          "rgba_sha256": "a5c1c77346f690f9dbb6b8eb0ad45671b6f065c0ad4b7c6a6de10dd1de2a6171"
+        }
+      ],
+      "layout": "3x3_S_E_N",
+      "frame_count": 9,
+      "reference_height_px_by_direction": [
+        150,
+        150,
+        148
+      ],
+      "animation": "attack",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        306.5,
+        331.0
+      ],
+      "max_frame_extent_world_px": [
+        71.0,
+        75.0
+      ]
+    },
+    "enemy.gunner.death_b": {
+      "target_path": "res://assets/art/enemies/gunner_death_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "bbox_px": [
+        86,
+        58,
+        982,
+        208
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "81cffcbe9522ba60a1f16b1f22ef2bdf8ca79e408f54e56b5502dd5a7184c363",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.gunner.death",
+      "original_target_path": "res://assets/art/enemies/gunner_death.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.925,
+        0.8550724637681161,
+        0.9122807017543859
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "4c28602593aeb29c320b6dddf0a3b7ec2262342a479474cf23983be092309ffb",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            86,
+            58,
+            171,
+            208
+          ],
+          "rgba_sha256": "6fc307ad553642320730bc8d4843d435ac20976653b5a58d0a07588c7dfcbfaa"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            79,
+            87,
+            177,
+            208
+          ],
+          "rgba_sha256": "f9b2b79ea722841af15469e5615cb5e9e9d66bc274bc181c2c708447b7a633cb"
+        },
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            54,
+            112,
+            202,
+            208
+          ],
+          "rgba_sha256": "ef0cfa4ed60e368d640bb54261e48ee95f9c8b795b6173fe9aa1bdf741e675a0"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            43,
+            133,
+            214,
+            208
+          ],
+          "rgba_sha256": "4f5ce67b40424a2af33b50b671288b27e57eb21df6373ca69e8ceca7edd3db74"
+        }
+      ],
+      "layout": "4x1_shared",
+      "frame_count": 4,
+      "reference_height_px_by_direction": [
+        150,
+        150,
+        148
+      ],
+      "animation": "death",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        448.0,
+        75.0
+      ],
+      "max_frame_extent_world_px": [
+        85.5,
+        75.0
+      ]
+    },
+    "corpse.gunner_b": {
+      "target_path": "res://assets/art/corpses/gunner_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        43,
+        123,
+        214,
+        198
+      ],
+      "pivot_px": [
+        128,
+        160
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "dd1b0abbcb4566923c018e492137017ab4e9213c37594ce864083ab9691cef1a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "corpse.gunner",
+      "original_target_path": "res://assets/art/corpses/gunner.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.925,
+        0.8550724637681161,
+        0.9122807017543859
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "7907eb33b2ec0e281936ff4334402cf19ca25e7032909272cad422e7706be6e2",
+      "frame": 3,
+      "spawn_offset_from_actor_px": [
+        0,
+        -38
+      ],
+      "spawn_offset_from_actor_world_px": [
+        0.0,
+        -19.0
+      ],
+      "note": "Same painted final death pose at same scale, reanchored from feet pivot to corpse body center. Spawn at actor position + spawn_offset_from_actor_world_px to avoid a transition jump. No independent rescaling.",
+      "visible_extent_world_px": [
+        85.5,
+        37.5
+      ]
+    },
+    "enemy.charger.walk_b": {
+      "target_path": "res://assets/art/enemies/charger_walk_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "bbox_px": [
+        26,
+        59,
+        999,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "608efe97fffb706fc8e495f2fab46acdf94c8d0923e66457c41d02bc8bfcee3a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.charger.walk",
+      "original_target_path": "res://assets/art/enemies/charger_walk.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0309278350515465,
+        0.8780487804878048,
+        0.661764705882353
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "f059703ec737ecd5bad6013f194c366f7c94a162d4020b69408c1793c5bc568e",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            82,
+            59,
+            175,
+            208
+          ],
+          "rgba_sha256": "4c381d6839281b2811da3ae84fb669e19c3a1ce98c20a716f141a45fd3aea385"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            82,
+            62,
+            175,
+            208
+          ],
+          "rgba_sha256": "4bddb6fd15849d07a213758504b0039e9af3ee4def4a79e4b302d5aa6a756511"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            80,
+            60,
+            176,
+            208
+          ],
+          "rgba_sha256": "20638c4450370896ec5994fedb619b53f325a90125d80179331796007737c6a2"
+        },
+        {
+          "direction": "S",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            80,
+            63,
+            177,
+            208
+          ],
+          "rgba_sha256": "297166119eafea99c7c0022a0a6f37cbe4b049c73414e81e7fa12746ae0eeabf"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            26,
+            78,
+            231,
+            208
+          ],
+          "rgba_sha256": "e73a7827e3c67f016b6d3e043a741bd4f02de5ba8256e5fbdf3c7ad90f3e472f"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            14,
+            80,
+            242,
+            208
+          ],
+          "rgba_sha256": "1e8ec75d50ee8dc0f268026866030a317ea73f63618849f41e1d12a3fd87ad8a"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            21,
+            74,
+            235,
+            208
+          ],
+          "rgba_sha256": "0ded943e3a58291c511834b2fbb011a315050c7e3bda0f11001a3b31a1a029ed"
+        },
+        {
+          "direction": "E",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            26,
+            76,
+            231,
+            208
+          ],
+          "rgba_sha256": "59ce78ec7f1aa13c16468b19bc7b7488ecf41fe13fc37261108f36dc5d82ebd5"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            82,
+            60,
+            174,
+            208
+          ],
+          "rgba_sha256": "6f263a306453f3712dd7c9137f9008bccda713eaaf95846ae8045641adefc84c"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 9,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            83,
+            62,
+            174,
+            208
+          ],
+          "rgba_sha256": "1982e94a8d5ee4be820757f6744a8daba405aa0d0acec71f9e1d036791e62ac4"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 10,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            83,
+            59,
+            174,
+            208
+          ],
+          "rgba_sha256": "ff720bd2fd7f67083ba190d52387f492bb9b3352ba576494418022fbe5b32d97"
+        },
+        {
+          "direction": "N",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 11,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            82,
+            62,
+            174,
+            208
+          ],
+          "rgba_sha256": "9004369cb344fc66508d019a5591ec7d606931efdbdbdeaea951433d3626c7bb"
+        }
+      ],
+      "layout": "4x3_S_E_N",
+      "frame_count": 12,
+      "reference_height_px_by_direction": [
+        147,
+        131,
+        147
+      ],
+      "animation": "walk",
+      "loop": true,
+      "fps_hint": 8,
+      "visible_extent_world_px": [
+        486.5,
+        330.5
+      ],
+      "max_frame_extent_world_px": [
+        114.0,
+        74.5
+      ]
+    },
+    "enemy.charger.attack_b": {
+      "target_path": "res://assets/art/enemies/charger_attack_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        768
+      ],
+      "bbox_px": [
+        30,
+        61,
+        738,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        768,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "b3236e13521c1df5394107ba04c757d9acc0f39c3679f12d5cf34e6dbb12de8d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.charger.attack",
+      "original_target_path": "res://assets/art/enemies/charger_attack.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0309278350515465,
+        0.8780487804878048,
+        0.661764705882353
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "6f20fd39726392b234c21b74bc5ffa8c3dee2c8e814292c37b537f88e6909b5f",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            78,
+            61,
+            179,
+            208
+          ],
+          "rgba_sha256": "94e50a6f4186205e24eb4d69494d477d99e3aef7064a120b8109ff2c95f5c993"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            64,
+            72,
+            193,
+            208
+          ],
+          "rgba_sha256": "27e673e35fe671e6f2968a9eac5b99c5cd556b2d99618c268fcd1b8f12e5616a"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            78,
+            61,
+            179,
+            208
+          ],
+          "rgba_sha256": "b45fb020c5e0c8cee8a4442949b545459c0a1d688bc2811382dd49ed0ac302c1"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            30,
+            77,
+            227,
+            208
+          ],
+          "rgba_sha256": "11ffa06c112697fbad61cbae28ae9da289ab00ea03d0882c764496a916b40238"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            22,
+            84,
+            235,
+            208
+          ],
+          "rgba_sha256": "a5b6817b15224f220ef1bd5e5dc472c6e2965740a57e66bdc05b379cc2e24e1f"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            30,
+            82,
+            226,
+            208
+          ],
+          "rgba_sha256": "1eaa9a470f5a85d6e87dea05bebd94b4021c3ad0875b77d7fb81a8f01aea5986"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            78,
+            61,
+            179,
+            208
+          ],
+          "rgba_sha256": "ea0385c7100a31ace8400c472015dcb93c03a370821e36c0b348162cf503a0f4"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            69,
+            75,
+            188,
+            208
+          ],
+          "rgba_sha256": "ee5ec355f87f67f645a5eddcda70ae7c292f22313347391585a930f3a1461e27"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            76,
+            59,
+            180,
+            208
+          ],
+          "rgba_sha256": "a668e3e2751e48a7b6b3a42c5a5797ecb77127ff8658eb742033f98bdefdd96b"
+        }
+      ],
+      "layout": "3x3_S_E_N",
+      "frame_count": 9,
+      "reference_height_px_by_direction": [
+        147,
+        131,
+        147
+      ],
+      "animation": "attack",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        354.0,
+        329.5
+      ],
+      "max_frame_extent_world_px": [
+        106.5,
+        74.5
+      ]
+    },
+    "enemy.charger.death_b": {
+      "target_path": "res://assets/art/enemies/charger_death_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "bbox_px": [
+        50,
+        61,
+        996,
+        208
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "8a6823d2a6c5c6d464ece8586e074919fca6324ec8bfaa790ffc8e7f6ffc92b0",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.charger.death",
+      "original_target_path": "res://assets/art/enemies/charger_death.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0309278350515465,
+        0.8780487804878048,
+        0.661764705882353
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "c42acbb7609e44e808ebc4560ecf8c90ac730dae21da994dafb61b71a7f356e8",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            50,
+            61,
+            206,
+            208
+          ],
+          "rgba_sha256": "be644a97ba0853628a4cd792bc7409b6236a3a2b9b7179621fd8b1100c8d44a7"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            40,
+            85,
+            216,
+            208
+          ],
+          "rgba_sha256": "afb17762063c3ec1d8169051aa0fb48c58d1033312a03fdcdc34df4b7bdb25d9"
+        },
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            39,
+            102,
+            217,
+            208
+          ],
+          "rgba_sha256": "73b8551c58cb49028a08728f758e5777d3ea07ef988302811ddf21717f306228"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            28,
+            117,
+            228,
+            208
+          ],
+          "rgba_sha256": "c3dfd7adaf4322cb0a78b636b01a59433fa5772f0d5c66dafdf24c961a05095a"
+        }
+      ],
+      "layout": "4x1_shared",
+      "frame_count": 4,
+      "reference_height_px_by_direction": [
+        147,
+        131,
+        147
+      ],
+      "animation": "death",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        473.0,
+        73.5
+      ],
+      "max_frame_extent_world_px": [
+        100.0,
+        73.5
+      ]
+    },
+    "corpse.charger_b": {
+      "target_path": "res://assets/art/corpses/charger_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        28,
+        115,
+        228,
+        206
+      ],
+      "pivot_px": [
+        128,
+        160
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "2dd75882df116de1f0357db847e411a05311aef56366f4d9e5daaf9f94098a7a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "corpse.charger",
+      "original_target_path": "res://assets/art/corpses/charger.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.0309278350515465,
+        0.8780487804878048,
+        0.661764705882353
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "f2749894b3e2438eee994937ff750257d1b29e81cc934cbca582be86123d1e6a",
+      "frame": 3,
+      "spawn_offset_from_actor_px": [
+        0,
+        -46
+      ],
+      "spawn_offset_from_actor_world_px": [
+        0.0,
+        -23.0
+      ],
+      "note": "Same painted final death pose at same scale, reanchored from feet pivot to corpse body center. Spawn at actor position + spawn_offset_from_actor_world_px to avoid a transition jump. No independent rescaling.",
+      "visible_extent_world_px": [
+        100.0,
+        45.5
+      ]
+    },
+    "enemy.spitter.walk_b": {
+      "target_path": "res://assets/art/enemies/spitter_walk_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "bbox_px": [
+        54,
+        90,
+        961,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "d76c3a7c8ebab9827829d6bd1ae61c76bf33553debfdf9271ad367400f69ffa6",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.spitter.walk",
+      "original_target_path": "res://assets/art/enemies/spitter_walk.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.8899082568807339,
+        0.881720430107527,
+        0.6716417910447762
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "4051daad51677cf4ff5c529a9d2610f7481442d77793dce890252b90c6cdd1e6",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            80,
+            90,
+            176,
+            208
+          ],
+          "rgba_sha256": "60d84ef098698064828128e444fc07b1983cb7e6752ee7a0ea1764886d329c09"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            82,
+            96,
+            174,
+            208
+          ],
+          "rgba_sha256": "60c04a2219d44d4c3dfc8eb0c6096638d822da891ad860c9ca20820871c1db5a"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            80,
+            90,
+            176,
+            208
+          ],
+          "rgba_sha256": "629a7d24a6548057f452a30606320886e6ad34e53cd14357d5e52ec6aff1a52f"
+        },
+        {
+          "direction": "S",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            82,
+            98,
+            174,
+            208
+          ],
+          "rgba_sha256": "a5cc02e55e9c5d7f9d93c60eea7a58c9ec42b82e6a8fa2957f8f1e29dba6a0ef"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            54,
+            92,
+            203,
+            208
+          ],
+          "rgba_sha256": "70ba5a99c3c53afe75e16092be9b63dac87b738c25f01f0770132fb0f89099a2"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            65,
+            96,
+            191,
+            208
+          ],
+          "rgba_sha256": "147014a02b4ffe85b5627ebffce7e606dfac8782fa48cb9676a51775686c5a24"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            53,
+            91,
+            203,
+            208
+          ],
+          "rgba_sha256": "ed806d54492c6726a90a7582526d779487551253e4463cb540e207c5c0ec52ed"
+        },
+        {
+          "direction": "E",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            63,
+            94,
+            193,
+            208
+          ],
+          "rgba_sha256": "a39e76ba9ccc3ca3c8d08a4db6f1b6926b019d821a37e1b1d99040526137d909"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            81,
+            86,
+            176,
+            208
+          ],
+          "rgba_sha256": "6b71109d244fbe99c67a1f28611165ecf00d02bcc07536c70f37b63bd866d7d1"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 9,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            80,
+            95,
+            176,
+            208
+          ],
+          "rgba_sha256": "5df860d4588e359946598b76d1cf2c656ddff38e736d44dfb2e0e9020af1cff5"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 10,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            79,
+            92,
+            178,
+            208
+          ],
+          "rgba_sha256": "185b38c9879df0ee367201ef1ed08f0f2daefe40f1d6a1111182fdc0ab0bd0b6"
+        },
+        {
+          "direction": "N",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 11,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            80,
+            94,
+            176,
+            208
+          ],
+          "rgba_sha256": "d6be170f3c78d3377f93ce3e7e923fb4b3fd1db195bb46865d7de97cf41eb182"
+        }
+      ],
+      "layout": "4x3_S_E_N",
+      "frame_count": 12,
+      "reference_height_px_by_direction": [
+        115,
+        115,
+        115
+      ],
+      "animation": "walk",
+      "loop": true,
+      "fps_hint": 8,
+      "visible_extent_world_px": [
+        453.5,
+        315.0
+      ],
+      "max_frame_extent_world_px": [
+        75.0,
+        61.0
+      ]
+    },
+    "enemy.spitter.attack_b": {
+      "target_path": "res://assets/art/enemies/spitter_attack_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        768
+      ],
+      "bbox_px": [
+        57,
+        87,
+        721,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        768,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "9fed4fa7966c9ca92894600f12e55af585102d3a67d55a1bc0fd25e4a56793b0",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.spitter.attack",
+      "original_target_path": "res://assets/art/enemies/spitter_attack.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.8899082568807339,
+        0.881720430107527,
+        0.6716417910447762
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "209e3de913ab1617f11f71f77e0370b15281298257b119a9db711dce8bb771a3",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            64,
+            93,
+            192,
+            208
+          ],
+          "rgba_sha256": "1e70b065c1bc7aa57fd3958521742423bc5c01cb62163eeeda4594695a67e3e7"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            52,
+            87,
+            205,
+            208
+          ],
+          "rgba_sha256": "47cde50260998bd2384012bb9d2612ce79c3553f18567c230cc9e0078fbaacad"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            64,
+            93,
+            193,
+            208
+          ],
+          "rgba_sha256": "f3fdc03ac7b94b4e88cd23de50e233f5ddc4233415af51c65459d7f04fdcf161"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            63,
+            93,
+            193,
+            208
+          ],
+          "rgba_sha256": "6283baf13003ac5dca9f4768b4760c9a8ed11f691f12b2fdf3ffd3e43b107ea0"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            35,
+            94,
+            221,
+            208
+          ],
+          "rgba_sha256": "a2d5516d331cad55c0b14a17678aefb4ccfa98563649afe41276c2db16763a07"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            47,
+            95,
+            209,
+            208
+          ],
+          "rgba_sha256": "2afdff7575b530f2f0d7ecc5445439aab5e86bc40c0a2fe0d4610b33817511fb"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            57,
+            93,
+            200,
+            208
+          ],
+          "rgba_sha256": "3a50e8778bcfe02555139a87b06af7a11310b956e466be3e3f470c2703bed3b8"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            54,
+            81,
+            202,
+            208
+          ],
+          "rgba_sha256": "4a23bc8f5bec733ef7621c236581b89b3c4fea5a1f3dcd9e4e4ea330c53a38b6"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            58,
+            95,
+            199,
+            208
+          ],
+          "rgba_sha256": "545183daea3bcb67ef3cd50b10582a0c77da49d700bda059758ccb9e45f168ec"
+        }
+      ],
+      "layout": "3x3_S_E_N",
+      "frame_count": 9,
+      "reference_height_px_by_direction": [
+        115,
+        115,
+        115
+      ],
+      "animation": "attack",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        332.0,
+        316.5
+      ],
+      "max_frame_extent_world_px": [
+        93.0,
+        63.5
+      ]
+    },
+    "enemy.spitter.death_b": {
+      "target_path": "res://assets/art/enemies/spitter_death_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "bbox_px": [
+        67,
+        93,
+        982,
+        208
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "b596db2e211b034b63e0d43e0589350ebfbe291cb9b9f73f506a49a0de4a4bcf",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.spitter.death",
+      "original_target_path": "res://assets/art/enemies/spitter_death.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.8899082568807339,
+        0.881720430107527,
+        0.6716417910447762
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "b4493d61c34e67b99ea17ae0fb7a7690e9bb878e732b36b53b1e08f09d15a426",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            67,
+            93,
+            190,
+            208
+          ],
+          "rgba_sha256": "73cd25f2fa09b6825c48a4322b87f0f10ba977979c80968d48907d0266457ac8"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            55,
+            101,
+            202,
+            208
+          ],
+          "rgba_sha256": "46b02584dd749d4f0e074ee767fe7372edb0a2f1a8146529cfd27598bd62398b"
+        },
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            52,
+            113,
+            204,
+            208
+          ],
+          "rgba_sha256": "d1ef5303cbb8a614d6bfa5a2afc06f975ee6b4e83cab45405338b9e8a930f139"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            43,
+            126,
+            214,
+            208
+          ],
+          "rgba_sha256": "3c9087cedc8596cc9a0c39746986f5f95c07f099d7dfa0478a8db45e78455e88"
+        }
+      ],
+      "layout": "4x1_shared",
+      "frame_count": 4,
+      "reference_height_px_by_direction": [
+        115,
+        115,
+        115
+      ],
+      "animation": "death",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        457.5,
+        57.5
+      ],
+      "max_frame_extent_world_px": [
+        85.5,
+        57.5
+      ]
+    },
+    "corpse.spitter_b": {
+      "target_path": "res://assets/art/corpses/spitter_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        43,
+        119,
+        214,
+        201
+      ],
+      "pivot_px": [
+        128,
+        160
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "34c066e375e59091419ead5bae6daa3bd9b6c65c591f77d420b2db2cb0b30db8",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "corpse.spitter",
+      "original_target_path": "res://assets/art/corpses/spitter.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.8899082568807339,
+        0.881720430107527,
+        0.6716417910447762
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "aa3df86f96cfadba183d635d1156954964b221a6a0dc180b60b1f057324443a2",
+      "frame": 3,
+      "spawn_offset_from_actor_px": [
+        0,
+        -41
+      ],
+      "spawn_offset_from_actor_world_px": [
+        0.0,
+        -20.5
+      ],
+      "note": "Same painted final death pose at same scale, reanchored from feet pivot to corpse body center. Spawn at actor position + spawn_offset_from_actor_world_px to avoid a transition jump. No independent rescaling.",
+      "visible_extent_world_px": [
+        85.5,
+        41.0
+      ]
+    },
+    "enemy.flanker.walk_b": {
+      "target_path": "res://assets/art/enemies/flanker_walk_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "bbox_px": [
+        50,
+        58,
+        960,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "3307087da755938ee38b111d9f0ba64c6cbdef4d1d6b411e5e14b6f4e4ec0260",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.flanker.walk",
+      "original_target_path": "res://assets/art/enemies/flanker_walk.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.9204545454545454,
+        0.9610389610389611,
+        1.0161290322580645
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "401f1ebfcb258dfe7bc02b2c113fc441c73f2d4b5de72695478c347489070828",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            78,
+            58,
+            178,
+            208
+          ],
+          "rgba_sha256": "163171138ceef24db7b27f450853e1c34b0045628573978c3541a34d21465f21"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            80,
+            58,
+            176,
+            208
+          ],
+          "rgba_sha256": "aaf0c3a850edb1cd23211aeca3c8743f15bd509b73dfd89fdda80480800c6545"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            76,
+            58,
+            180,
+            208
+          ],
+          "rgba_sha256": "27ec60f4bc7e219043f55142e71db16235d42c80ea7d52333d17e589c75a43f7"
+        },
+        {
+          "direction": "S",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            78,
+            58,
+            179,
+            208
+          ],
+          "rgba_sha256": "1ebf7615aafb2719f086731398b327e266c7744b3413b7ceade3b592b74b3fc4"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            50,
+            65,
+            207,
+            208
+          ],
+          "rgba_sha256": "c5c682a8b441ea92b0a45b77e594690aa98f962e6b252da10fc0fd0ade193131"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            63,
+            63,
+            193,
+            208
+          ],
+          "rgba_sha256": "6978bc3e0b6b7f213fa2fbf8156c2e5b60714e0f48c2c2d76686785159e077da"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            49,
+            67,
+            208,
+            208
+          ],
+          "rgba_sha256": "735676310591136135f79d5b3164f110c4867b0cdd3cf064499d695aeade925a"
+        },
+        {
+          "direction": "E",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            65,
+            68,
+            192,
+            208
+          ],
+          "rgba_sha256": "6941f4aa1733c576169b4984302124718182aa44a70148645ad999a4a2208b11"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            79,
+            59,
+            178,
+            208
+          ],
+          "rgba_sha256": "ecd452f1f8badbb0d9e23e1aa99cda796b18735921c824014d01ed1359919b8d"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 9,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            83,
+            58,
+            174,
+            208
+          ],
+          "rgba_sha256": "1f249339da9a8984d7d520da6bf743b9fc0b77a95e5d115f17ea54eebbca9f1b"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 10,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            79,
+            59,
+            177,
+            208
+          ],
+          "rgba_sha256": "8ce544e6c7118623d76d3ef50d9b7eaabb24a11626abe800fc177cf9ac1b770f"
+        },
+        {
+          "direction": "N",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 11,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            81,
+            59,
+            176,
+            208
+          ],
+          "rgba_sha256": "42d00ff6f5e7d3b46dbf5467f28ad84b16c293b00959d79b18efc38a661fc248"
+        }
+      ],
+      "layout": "4x3_S_E_N",
+      "frame_count": 12,
+      "reference_height_px_by_direction": [
+        150,
+        142,
+        149
+      ],
+      "animation": "walk",
+      "loop": true,
+      "fps_hint": 8,
+      "visible_extent_world_px": [
+        455.0,
+        331.0
+      ],
+      "max_frame_extent_world_px": [
+        79.5,
+        75.0
+      ]
+    },
+    "enemy.flanker.attack_b": {
+      "target_path": "res://assets/art/enemies/flanker_attack_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        768
+      ],
+      "bbox_px": [
+        64,
+        58,
+        723,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        768,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "de5129107e4878f805d6de5a2a23d5470aec1fef32aeadbe1d810965c3cd34bc",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.flanker.attack",
+      "original_target_path": "res://assets/art/enemies/flanker_attack.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.9204545454545454,
+        0.9610389610389611,
+        1.0161290322580645
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "12917f4ac4907ef244ed17f9e46767080abb4eec6ddd050d5c1e5cbed3cff35b",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            68,
+            58,
+            188,
+            208
+          ],
+          "rgba_sha256": "e62eba2145cb448a78dd2f91720e78e61989e597b336dfdf2342f3f26b88fb09"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            52,
+            67,
+            205,
+            208
+          ],
+          "rgba_sha256": "a5f1bbbdc7cf764d133da7418897d1abbdad9fc7088969d036de96cf7e961117"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            70,
+            65,
+            186,
+            208
+          ],
+          "rgba_sha256": "933337422853c5f1bbd64a61492f770b173cdba3a745f1e9e94551b038ecceee"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            64,
+            66,
+            193,
+            208
+          ],
+          "rgba_sha256": "f5c242736b8daf5bfa5377d529034f0ef19ba674798fe9f4a2483e850f8c2c5f"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            32,
+            67,
+            224,
+            208
+          ],
+          "rgba_sha256": "73098da9add8ab9f2229fd5d872f80c6f544433b01e0be83aec708c7411ca9d2"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            46,
+            68,
+            211,
+            208
+          ],
+          "rgba_sha256": "cf0e2fc9251576e17719e48f1dd3e27db9e46432aa31d071f27239acf180d7cc"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            70,
+            59,
+            187,
+            208
+          ],
+          "rgba_sha256": "afe333e3020a73a5dbd90e8d057c4d2f9a3eb843cbbbf2c5a0453bb743a9cf25"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            41,
+            63,
+            215,
+            208
+          ],
+          "rgba_sha256": "d12fd08d3864340e705b0c59eb9879ee27216c51e72841e7248ac2cd0271838e"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            68,
+            58,
+            189,
+            208
+          ],
+          "rgba_sha256": "fdb4cca7a47456ba4381a40171e6a0e3b72673d754ad853de6d60f62e21cfcf3"
+        }
+      ],
+      "layout": "3x3_S_E_N",
+      "frame_count": 9,
+      "reference_height_px_by_direction": [
+        150,
+        142,
+        149
+      ],
+      "animation": "attack",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        329.5,
+        331.0
+      ],
+      "max_frame_extent_world_px": [
+        96.0,
+        75.0
+      ]
+    },
+    "enemy.flanker.death_b": {
+      "target_path": "res://assets/art/enemies/flanker_death_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "bbox_px": [
+        69,
+        58,
+        993,
+        208
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "75486aa85c64b45b6b1c69c753d035c5cc9bb916ba210a27ba7a76c007afb270",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.flanker.death",
+      "original_target_path": "res://assets/art/enemies/flanker_death.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.9204545454545454,
+        0.9610389610389611,
+        1.0161290322580645
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "491a0412125f66313d08485f47f00df1db6950a856d23dac82b09d1a13c248af",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            69,
+            58,
+            187,
+            208
+          ],
+          "rgba_sha256": "b8eb9a4d999de70ff2315e7a018f78e5a4d8087cf70db75f7c89487a97876330"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            57,
+            88,
+            199,
+            208
+          ],
+          "rgba_sha256": "25e8f795b842c7287a53bd0ae8b6cc1e247a8113f2d40d062454d9cabfb566f5"
+        },
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            38,
+            118,
+            218,
+            208
+          ],
+          "rgba_sha256": "125c7e3d2bd19d7dd1f30f71cf94e6d989ec025e0a821eb80115c5f2db44287c"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            32,
+            154,
+            225,
+            208
+          ],
+          "rgba_sha256": "cf52d5caa37e78965c9126082aa308f3942688edbe61372f641a87472b3a7bf1"
+        }
+      ],
+      "layout": "4x1_shared",
+      "frame_count": 4,
+      "reference_height_px_by_direction": [
+        150,
+        142,
+        149
+      ],
+      "animation": "death",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        462.0,
+        75.0
+      ],
+      "max_frame_extent_world_px": [
+        96.5,
+        75.0
+      ]
+    },
+    "corpse.flanker_b": {
+      "target_path": "res://assets/art/corpses/flanker_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        32,
+        133,
+        225,
+        187
+      ],
+      "pivot_px": [
+        128,
+        160
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "034fa1565079b7280c153adc80fdbfb73a2c7d2641e196f4591ee25769f8bebb",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "corpse.flanker",
+      "original_target_path": "res://assets/art/corpses/flanker.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.9204545454545454,
+        0.9610389610389611,
+        1.0161290322580645
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "7ab97ca2abd8e077d9e5db8a2148fb096f1ff97c1943ebbe37ab0b2d881cc388",
+      "frame": 3,
+      "spawn_offset_from_actor_px": [
+        0,
+        -27
+      ],
+      "spawn_offset_from_actor_world_px": [
+        0.0,
+        -13.5
+      ],
+      "note": "Same painted final death pose at same scale, reanchored from feet pivot to corpse body center. Spawn at actor position + spawn_offset_from_actor_world_px to avoid a transition jump. No independent rescaling.",
+      "visible_extent_world_px": [
+        96.5,
+        27.0
+      ]
+    },
+    "enemy.carrier.walk_b": {
+      "target_path": "res://assets/art/enemies/carrier_walk_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        768
+      ],
+      "bbox_px": [
+        37,
+        68,
+        988,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "67f4bae9bd8e3a9a828005ccbce34e9324b07bc860994b28764ab69ccc0bf1e5",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.carrier.walk",
+      "original_target_path": "res://assets/art/enemies/carrier_walk.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.8484848484848485,
+        0.8414634146341462,
+        0.8153846153846155
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "ebf26f96495aef9cf4d8f6b42f8ab053a880aea106127fbaa19288b62e6059b8",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            71,
+            70,
+            185,
+            208
+          ],
+          "rgba_sha256": "8a33b5576e1ea21be9ec3962ae04404cd92f0502bab2252c88cbaadc9ddcf8f5"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            72,
+            76,
+            185,
+            208
+          ],
+          "rgba_sha256": "156f0fe8fd399889aee6fe68bc4ba35c0d1e922cb59911c27963740a99d682ec"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            71,
+            68,
+            185,
+            208
+          ],
+          "rgba_sha256": "0ee007f46daf97cbc170d026cd0c1b1b7d1a77b8c0ee65099f2e7678dc7d6108"
+        },
+        {
+          "direction": "S",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            73,
+            76,
+            184,
+            208
+          ],
+          "rgba_sha256": "cb36e00bf3d0ced4607d9ad2f48a67c3c1c9acae71d4b5fe37741277f7dbb553"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            37,
+            79,
+            220,
+            208
+          ],
+          "rgba_sha256": "7eb88816b93d8369324fd450209179ac5fb75abf7876a651595a0f8c5a7e3314"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            46,
+            77,
+            211,
+            208
+          ],
+          "rgba_sha256": "8e263e2267a61214b14f11bc907ca908cf508a48296b4edbbba1aabd73788040"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            36,
+            79,
+            220,
+            208
+          ],
+          "rgba_sha256": "3d64f817e2d0ceeac1433e4eb2b056bbc66f533ac17cdbac5597193bf7f2231c"
+        },
+        {
+          "direction": "E",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            37,
+            75,
+            220,
+            208
+          ],
+          "rgba_sha256": "af9d73322e24d979a2469fd4fbcdef59a5fa20a57d3500df0592b2c9a85cf24f"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            73,
+            74,
+            184,
+            208
+          ],
+          "rgba_sha256": "cc34e6868267ef7ae1912a1a7dd8705a6ca2bbcdee93aee46eff5af7d4f6b804"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 9,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            74,
+            76,
+            183,
+            208
+          ],
+          "rgba_sha256": "035c67f6a225656d4490bd9e6b968db71848953c6b50b3e98b5c944ad9a940e8"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 10,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            73,
+            72,
+            183,
+            208
+          ],
+          "rgba_sha256": "dda3a808921d83a9e84f010b7a3d007ba82c932c7ef3fa0d55e75e4c860c134a"
+        },
+        {
+          "direction": "N",
+          "pose": 3,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 11,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            74,
+            70,
+            183,
+            208
+          ],
+          "rgba_sha256": "807c16c98f1f692a08452274334a100e05b552f3862b81d51854ff45ec11b625"
+        }
+      ],
+      "layout": "4x3_S_E_N",
+      "frame_count": 12,
+      "reference_height_px_by_direction": [
+        135,
+        130,
+        135
+      ],
+      "animation": "walk",
+      "loop": true,
+      "fps_hint": 8,
+      "visible_extent_world_px": [
+        475.5,
+        326.0
+      ],
+      "max_frame_extent_world_px": [
+        92.0,
+        70.0
+      ]
+    },
+    "enemy.carrier.attack_b": {
+      "target_path": "res://assets/art/enemies/carrier_attack_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        768,
+        768
+      ],
+      "bbox_px": [
+        44,
+        61,
+        725,
+        720
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        768,
+        768
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "e064e3eb346bea2e78da6274896811e0365500cfd127d7d176dcd7b34c0ced32",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.carrier.attack",
+      "original_target_path": "res://assets/art/enemies/carrier_attack.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.8484848484848485,
+        0.8414634146341462,
+        0.8153846153846155
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "c0963cf31301d8520a1a9c317323a6538d6736ca963e1edfb1a80a25da84924c",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "S",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            68,
+            73,
+            189,
+            208
+          ],
+          "rgba_sha256": "83fdf53757c736cfc8a6f63b48853c950a78597677137066790f4b0fcebac82d"
+        },
+        {
+          "direction": "S",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            54,
+            61,
+            202,
+            208
+          ],
+          "rgba_sha256": "c584a6dea34a392bd428c75c5d8a2834e52e2a19600513a5d166eb6fd9d487f7"
+        },
+        {
+          "direction": "S",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            66,
+            73,
+            190,
+            208
+          ],
+          "rgba_sha256": "1843e3e5c7cd5e482d2864a3dcf75bf80b8737e56558f9a7983956183b286871"
+        },
+        {
+          "direction": "E",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            44,
+            78,
+            213,
+            208
+          ],
+          "rgba_sha256": "890139e35131db2fbf481ba18ee424a8f863e4588aac7e8d39c6d92b7afbee0a"
+        },
+        {
+          "direction": "E",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 4,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            38,
+            69,
+            219,
+            208
+          ],
+          "rgba_sha256": "09af1eb2ed9e28e059b18db8186f5943bbecae2e118a52b8f2c1ed36582cf686"
+        },
+        {
+          "direction": "E",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 5,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            44,
+            80,
+            213,
+            208
+          ],
+          "rgba_sha256": "741e842e94044f454be9476c14def774fe82fda16a0ce382d6d12ad950e14b3e"
+        },
+        {
+          "direction": "N",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 6,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            71,
+            73,
+            185,
+            208
+          ],
+          "rgba_sha256": "3fce6d2e37face00b986e8e607da6c783dbd43a13c96032fa10d65b919a8a282"
+        },
+        {
+          "direction": "N",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 7,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            57,
+            59,
+            200,
+            208
+          ],
+          "rgba_sha256": "39233f62ac934ad2d2d34ff0dbbbdc4493424b3a2d3f0311d6f6cc763193e8e4"
+        },
+        {
+          "direction": "N",
+          "pose": 2,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 8,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            69,
+            71,
+            187,
+            208
+          ],
+          "rgba_sha256": "409f7222f1ca131549d1393a02cfc2742984870d52b9500b178dae52366f3b8b"
+        }
+      ],
+      "layout": "3x3_S_E_N",
+      "frame_count": 9,
+      "reference_height_px_by_direction": [
+        135,
+        130,
+        135
+      ],
+      "animation": "attack",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        340.5,
+        329.5
+      ],
+      "max_frame_extent_world_px": [
+        90.5,
+        74.5
+      ]
+    },
+    "enemy.carrier.death_b": {
+      "target_path": "res://assets/art/enemies/carrier_death_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        1024,
+        256
+      ],
+      "bbox_px": [
+        63,
+        73,
+        985,
+        208
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1024,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "3f82653f56bb97c66fb9676acc84103a1ce98c615dd886cb798c1728de76b558",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "enemy.carrier.death",
+      "original_target_path": "res://assets/art/enemies/carrier_death.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.8484848484848485,
+        0.8414634146341462,
+        0.8153846153846155
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "6f80e6c5806ef71f4e3a73a2c769392d77b49d1227dcd612ac00cf1bd9991f62",
+      "frame_px": [
+        256,
+        256
+      ],
+      "frames": [
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            63,
+            73,
+            193,
+            208
+          ],
+          "rgba_sha256": "8596c65c3cf56f85e41e4500d2e2b402609da915ee864702d38658cc2e1203a2"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            52,
+            94,
+            205,
+            208
+          ],
+          "rgba_sha256": "7959aef9a75f19d256cc313b9aae83c0a659df95c0a05683018f307c9cf2a650"
+        },
+        {
+          "direction": "shared",
+          "pose": 0,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            54,
+            106,
+            202,
+            208
+          ],
+          "rgba_sha256": "c0e1f6698c9963a7564ae79abfe265e9b146d0f9674a44c6460aab17da619649"
+        },
+        {
+          "direction": "shared",
+          "pose": 1,
+          "pivot_px": [
+            128,
+            208
+          ],
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            40,
+            122,
+            217,
+            208
+          ],
+          "rgba_sha256": "16a6a9881849d36942c77679c6f55ecc713a6db6d73deac37d1c5a8fe145ba4c"
+        }
+      ],
+      "layout": "4x1_shared",
+      "frame_count": 4,
+      "reference_height_px_by_direction": [
+        135,
+        130,
+        135
+      ],
+      "animation": "death",
+      "loop": false,
+      "fps_hint": 6,
+      "visible_extent_world_px": [
+        461.0,
+        67.5
+      ],
+      "max_frame_extent_world_px": [
+        88.5,
+        67.5
+      ]
+    },
+    "corpse.carrier_b": {
+      "target_path": "res://assets/art/corpses/carrier_b.png",
+      "priority": 3,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        40,
+        117,
+        217,
+        203
+      ],
+      "pivot_px": [
+        128,
+        160
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        256
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "31a22bf1375f99438f3770168d073d423871a24e524aba75ee752f880300e3d4",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "corpse.carrier",
+      "original_target_path": "res://assets/art/corpses/carrier.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.8484848484848485,
+        0.8414634146341462,
+        0.8153846153846155
+      ],
+      "palette_guide_size_px": [
+        1448,
+        1086
+      ],
+      "original_rgba_sha256": "e4bf302933b7d02f8e0c3bf40a3802c10c271fda79b5b5d2f94ea46d37041069",
+      "frame": 3,
+      "spawn_offset_from_actor_px": [
+        0,
+        -43
+      ],
+      "spawn_offset_from_actor_world_px": [
+        0.0,
+        -21.5
+      ],
+      "note": "Same painted final death pose at same scale, reanchored from feet pivot to corpse body center. Spawn at actor position + spawn_offset_from_actor_world_px to avoid a transition jump. No independent rescaling.",
+      "visible_extent_world_px": [
+        88.5,
+        43.0
+      ]
     }
   },
   "priorities": {
@@ -1593,6 +7753,11 @@
     "2": {
       "status": "prepared",
       "png_count": 4,
+      "runtime_verified": false
+    },
+    "3": {
+      "status": "prepared",
+      "png_count": 32,
       "runtime_verified": false
     }
   },

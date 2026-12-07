@@ -1,9 +1,9 @@
 {
   "batch": 8,
   "status": "passed",
-  "png_count": 37,
-  "frame_count": 26,
-  "variants_exact_alpha_and_bbox": 0,
+  "png_count": 69,
+  "frame_count": 226,
+  "variants_exact_alpha_and_bbox": 32,
   "old_manifest_entries_preserved": true,
   "existing_files_unchanged_except_manifest": true,
   "no_upscaling": true,
