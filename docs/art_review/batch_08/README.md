@@ -73,6 +73,14 @@
 | 3 | `enemy.carrier.attack_b` | `res://assets/art/enemies/carrier_attack_b.png` | 768×768 | [128, 208] |
 | 3 | `enemy.carrier.death_b` | `res://assets/art/enemies/carrier_death_b.png` | 1024×256 | [128, 208] |
 | 3 | `corpse.carrier_b` | `res://assets/art/corpses/carrier_b.png` | 256×256 | [128, 160] |
+| 4 | `hero.body.skin_desert` | `res://assets/art/characters/hero/body_skin_desert.png` | 1536×1024 | [128, 208] |
+| 4 | `hero.body.skin_night` | `res://assets/art/characters/hero/body_skin_night.png` | 1536×1024 | [128, 208] |
+| 4 | `weapon.pistol.skin_gold` | `res://assets/art/weapons/pistol_skin_gold.png` | 256×128 | [64, 64] |
+| 4 | `weapon.carbine.skin_gold` | `res://assets/art/weapons/carbine_skin_gold.png` | 256×128 | [64, 64] |
+| 4 | `weapon.shotgun.skin_gold` | `res://assets/art/weapons/shotgun_skin_gold.png` | 256×128 | [64, 64] |
+| 4 | `icon.skin.hero_desert` | `res://assets/art/ui/skins/hero_desert.png` | 256×256 | None |
+| 4 | `icon.skin.hero_night` | `res://assets/art/ui/skins/hero_night.png` | 256×256 | None |
+| 4 | `icon.skin.weapon_gold` | `res://assets/art/ui/skins/weapon_gold.png` | 256×256 | None |
 
 ## Файлы просмотра
 
@@ -82,3 +90,5 @@
 - [priority_03_animation_preview.gif](priority_03_animation_preview.gif)
 - [priority_03_contact.png](priority_03_contact.png)
 - [priority_03_original_vs_b.png](priority_03_original_vs_b.png)
+- [priority_04_animation_preview.gif](priority_04_animation_preview.gif)
+- [priority_04_contact.png](priority_04_contact.png)

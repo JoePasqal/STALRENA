@@ -481,5 +481,61 @@
     "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset enemy.carrier.walk_b. Color variant B of the exact reference sprite atlas: dark moss-gray body with muted violet-brown infected sacs and rust straps. Preserve every original frame, pose, anatomy, prop and small painted detail, all shading and lighting, every silhouette and transparent boundary. Change ONLY surface pigment colors; no added external equipment or effects, no shifted pixels, no new poses. All frames in the same row-major arrangement. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
     "generator": "built-in imagegen",
     "export": "palette-transfer preserving original alpha"
+  },
+  "hero.body.skin_desert": {
+    "id": "hero.body.skin_desert",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-d85d0ad5-5e60-40f6-9ca7-ada385165795.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset hero.body.skin_desert. Recolor the exact hero atlas to desert sand-beige cloth and khaki fabric, dull copper buckles and brown leather; preserve natural skin and dark boots. Preserve every original pose, direction, death frame, empty cells, hands and details. NO weapon painted into body. Change only surface pigment; keep silhouette and alpha boundaries exact. Keep complete reference layout. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "hero.body.skin_night": {
+    "id": "hero.body.skin_night",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-686cecf3-0b8b-462b-bd37-c6fa3f73eb0d.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset hero.body.skin_night. Recolor the exact hero atlas to dark slate blue-gray cloth and graphite gear, muted cold gray highlights, visible enough against an olive floor; preserve natural skin and boots. Preserve every original pose, direction, death frame, empty cells, hands and details. NO weapon painted into body. Change only surface pigment; keep silhouette and alpha boundaries exact. Keep complete reference layout. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "weapon.pistol.skin_gold": {
+    "id": "weapon.pistol.skin_gold",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-a21debc4-398a-46b0-8705-669bd15e15af.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset weapon.pistol.skin_gold. Purely cosmetic color study for an existing nonfunctional 2D video-game inventory sprite: recolor only the visible surface to warm brushed brass/gold, preserve dark handle and original shape. No functional modifications, instructions, diagram, labels or added parts. This is only painted pixel art. Keep complete reference layout. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "weapon.carbine.skin_gold": {
+    "id": "weapon.carbine.skin_gold",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-ea2f5f3d-d784-48c8-9cf4-b510adfefa97.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset weapon.carbine.skin_gold. Purely cosmetic color study for an existing nonfunctional 2D video-game inventory sprite: recolor only the visible surface to warm brushed brass/gold, preserve dark handle and original shape. No functional modifications, instructions, diagram, labels or added parts. This is only painted pixel art. Keep complete reference layout. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "weapon.shotgun.skin_gold": {
+    "id": "weapon.shotgun.skin_gold",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-e1dcb41a-4453-485f-8019-623994cd70e3.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset weapon.shotgun.skin_gold. Purely cosmetic color study for an existing nonfunctional 2D video-game inventory sprite: recolor only the visible surface to warm brushed brass/gold, preserve dark handle and original shape. No functional modifications, instructions, diagram, labels or added parts. This is only painted pixel art. Keep complete reference layout. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "palette-transfer preserving original alpha"
+  },
+  "icon.skin.hero_desert": {
+    "id": "icon.skin.hero_desert",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-0911e4f3-8c12-4b54-a58a-d7cdfe90bffa.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.skin.hero_desert. Portrait of the existing male masked hero in desert sand-beige and khaki gear. Match actual reference hero identity, brown hair, respirator, no weapon painted onto torso. No rectangular card frame, text, letters or numbers. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.skin.hero_night": {
+    "id": "icon.skin.hero_night",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-915648cb-38e1-4820-a1f0-fb5dce0f9f51.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.skin.hero_night. Portrait of existing male masked hero in dark slate blue-gray and graphite gear, brown hair and respirator. Match hero reference. No rectangular card frame, text, letters or numbers. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.skin.weapon_gold": {
+    "id": "icon.skin.weapon_gold",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-aa78052a-57e1-4f35-a0d4-530cae39fb53.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.skin.weapon_gold. The original pistol, carbine and shotgun with restrained brushed gold/brass metal and black grips, compact arrangement of three guns as a single cosmetic preview emblem, each pointing right. No rectangular card frame, text, letters or numbers. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background. For a sky layer ONLY, sky pixels can form the painted background; all extracted object layers must have clear alpha.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
   }
 }

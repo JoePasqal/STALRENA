@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 362,
+  "asset_count": 370,
   "assets": [
     {
       "id": "hero.body",
@@ -6610,6 +6610,148 @@
         128,
         160
       ]
+    },
+    {
+      "id": "hero.body.skin_desert",
+      "target_path": "res://assets/art/characters/hero/body_skin_desert.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1536,
+        1024
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 22
+    },
+    {
+      "id": "hero.body.skin_night",
+      "target_path": "res://assets/art/characters/hero/body_skin_night.png",
+      "kind": "actor_atlas",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        1536,
+        1024
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        128,
+        208
+      ],
+      "frame_px": [
+        256,
+        256
+      ],
+      "frame_count": 22
+    },
+    {
+      "id": "weapon.pistol.skin_gold",
+      "target_path": "res://assets/art/weapons/pistol_skin_gold.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "weapon.carbine.skin_gold",
+      "target_path": "res://assets/art/weapons/carbine_skin_gold.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "weapon.shotgun.skin_gold",
+      "target_path": "res://assets/art/weapons/shotgun_skin_gold.png",
+      "kind": "sprite",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 0.5,
+      "pivot_px": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "icon.skin.hero_desert",
+      "target_path": "res://assets/art/ui/skins/hero_desert.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.skin.hero_night",
+      "target_path": "res://assets/art/ui/skins/hero_night.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.skin.weapon_gold",
+      "target_path": "res://assets/art/ui/skins/weapon_gold.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        256,
+        256
+      ],
+      "has_alpha": true,
+      "world_scale": 1
     }
   ]
 }

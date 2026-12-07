@@ -7742,6 +7742,1341 @@
         88.5,
         43.0
       ]
+    },
+    "hero.body.skin_desert": {
+      "target_path": "res://assets/art/characters/hero/body_skin_desert.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        1536,
+        1024
+      ],
+      "bbox_px": [
+        60,
+        58,
+        1463,
+        994
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "8a382f999b873d11cd3bc48f6e62d158eb36c2c2d98bde37bdfe6eb36b76b5d0",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "hero.body",
+      "original_target_path": "res://assets/art/characters/hero/body.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.26,
+        1.17,
+        0.98
+      ],
+      "palette_guide_size_px": [
+        1536,
+        1024
+      ],
+      "original_rgba_sha256": "e98a4169a94652d3cb942f88ea79415bb303617c6a10cd56ee5dfa82ae3df69c",
+      "frame_px": [
+        256,
+        256
+      ],
+      "rows": {
+        "S": 0,
+        "E": 1,
+        "N": 2,
+        "death": 3
+      },
+      "columns": {
+        "idle": [
+          0
+        ],
+        "walk": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "hit": [
+          5
+        ],
+        "death": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "walk_fps": 8,
+      "mirror_W_from": "E",
+      "weapon_socket_px": {
+        "S": [
+          128,
+          129
+        ],
+        "E": [
+          146,
+          125
+        ],
+        "N": [
+          173,
+          128
+        ]
+      },
+      "weapon_socket_frames_px": {
+        "N": {
+          "idle": [
+            173,
+            128
+          ],
+          "walk": [
+            [
+              175,
+              126
+            ],
+            [
+              177,
+              127
+            ],
+            [
+              174,
+              127
+            ],
+            [
+              175,
+              126
+            ]
+          ],
+          "hit": [
+            181,
+            120
+          ]
+        }
+      },
+      "frame_count": 22,
+      "layout": "6x4_S_E_N_death4",
+      "animations": {
+        "idle": [
+          0
+        ],
+        "walk": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "hit": [
+          5
+        ],
+        "death_shared": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "loop": false,
+      "frames": [
+        {
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            94,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "927870929acef39886d134d27868af139c279df7db76439f858f6fa7a29c304a"
+        },
+        {
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            94,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "505a484af26e7b0da83a0d41b65dcfa183f87686dba8ffc808d89f980d396c08"
+        },
+        {
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            96,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "3541f06d1a310a66ce006aa6a7ecb5543b0f29ad3bc88afd8977e60fc8985fbe"
+        },
+        {
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            96,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "69eb6ddf733d2596dd5dfc3ae43da0ff4ac750268878ff6b4d5098e1e12d6f22"
+        },
+        {
+          "index": 4,
+          "cell_xy": [
+            4,
+            0
+          ],
+          "bbox_px": [
+            97,
+            58,
+            159,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "6f3e83661adb6c0522d34d5664c8f7367052a879c85b19c666143c215dfbbc43"
+        },
+        {
+          "index": 5,
+          "cell_xy": [
+            5,
+            0
+          ],
+          "bbox_px": [
+            92,
+            58,
+            165,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "877f733a7c52760c2f296d9701b1864bd3727e070cb8a7952ede4d38d72ed1d9"
+        },
+        {
+          "index": 6,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            103,
+            58,
+            153,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "944a0d8b3a0724f6942a303d1ea2fd105d11c6632c8b7960c5ced0e62b4528bb"
+        },
+        {
+          "index": 7,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            92,
+            58,
+            164,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "042d61ddd874c365fe1149004751d5237a6b5677eb5b205485026f7da7c1c556"
+        },
+        {
+          "index": 8,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            94,
+            58,
+            162,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "106ea1efcd766fbd9eb4fa886da69dfadca5fc9b6005e5c0c9bd5b342dc8483c"
+        },
+        {
+          "index": 9,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            94,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "c26a11e5d21ef398475d78b97a261c0352300efe1d377c338d087ba37b5dd6f9"
+        },
+        {
+          "index": 10,
+          "cell_xy": [
+            4,
+            1
+          ],
+          "bbox_px": [
+            88,
+            58,
+            168,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "a281e007520ce01d8e4571ec2545ef2972fac939987830c62d8d20fe83be8c18"
+        },
+        {
+          "index": 11,
+          "cell_xy": [
+            5,
+            1
+          ],
+          "bbox_px": [
+            99,
+            58,
+            157,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "2499fedcfba4b537145b05ff0ac299a5d981bc37b1c9bdbd5634473ed9c86da7"
+        },
+        {
+          "index": 12,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            93,
+            58,
+            179,
+            209
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "22d113e51acd93c6c28194940aaf2c45bbd89a7952a98501c887bf50573e87ca"
+        },
+        {
+          "index": 13,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            91,
+            57,
+            181,
+            209
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "36b64b7bcd06cbadbcc09e0b1cf0902376db27b0c75c57210fa7f782974ed6dc"
+        },
+        {
+          "index": 14,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            93,
+            57,
+            180,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "c3284a9f4dde23183de675b8e8df9a38154d389df8c17ed4a8087f9d190dc97d"
+        },
+        {
+          "index": 15,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            94,
+            57,
+            181,
+            207
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "90fb3a364acbfd1b873ed447c5e53f03851b10722d3d89774a461cb1fdef4d4b"
+        },
+        {
+          "index": 16,
+          "cell_xy": [
+            4,
+            2
+          ],
+          "bbox_px": [
+            93,
+            55,
+            180,
+            206
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "d1fe273b1a48912d3da0948d46b8f6ff1e5e81073deadf64589d3cef613858bd"
+        },
+        {
+          "index": 17,
+          "cell_xy": [
+            5,
+            2
+          ],
+          "bbox_px": [
+            88,
+            61,
+            183,
+            206
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "f1956e316de8bc654482a5e1e9dba0e325924bd267667a8318676ea0221686f3"
+        },
+        {
+          "index": 18,
+          "cell_xy": [
+            0,
+            3
+          ],
+          "bbox_px": [
+            60,
+            57,
+            181,
+            207
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "c49ad1f7f5652caf95b76249bb92d3e9e3c26282836ffac92d4d01cfd84bef1e"
+        },
+        {
+          "index": 19,
+          "cell_xy": [
+            1,
+            3
+          ],
+          "bbox_px": [
+            44,
+            99,
+            152,
+            207
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "b4eba38a9654943cd150829224ce8e5d8b6b698ef665b1aac4fa7f90e49b41b9"
+        },
+        {
+          "index": 20,
+          "cell_xy": [
+            2,
+            3
+          ],
+          "bbox_px": [
+            7,
+            124,
+            146,
+            219
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "78ab2df99f772b85d30ee15cf7ed81cfb5d81374a25fa4ef08f581a7dc6b4a14"
+        },
+        {
+          "index": 21,
+          "cell_xy": [
+            3,
+            3
+          ],
+          "bbox_px": [
+            6,
+            173,
+            134,
+            226
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "4fe40f4ce3bb0e3df3e69ae83cb3c9ba7eb6be2036759b63242e98760ef00382"
+        }
+      ]
+    },
+    "hero.body.skin_night": {
+      "target_path": "res://assets/art/characters/hero/body_skin_night.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        1536,
+        1024
+      ],
+      "bbox_px": [
+        60,
+        58,
+        1463,
+        994
+      ],
+      "pivot_px": [
+        128,
+        208
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        1536,
+        1024
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "c6efd9f3e214b41870b7cdc9c7f32a158acc0d65c294524a63e597c9f53dd969",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "hero.body",
+      "original_target_path": "res://assets/art/characters/hero/body.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        0.64,
+        0.77,
+        1.03
+      ],
+      "palette_guide_size_px": [
+        1536,
+        1024
+      ],
+      "original_rgba_sha256": "e98a4169a94652d3cb942f88ea79415bb303617c6a10cd56ee5dfa82ae3df69c",
+      "frame_px": [
+        256,
+        256
+      ],
+      "rows": {
+        "S": 0,
+        "E": 1,
+        "N": 2,
+        "death": 3
+      },
+      "columns": {
+        "idle": [
+          0
+        ],
+        "walk": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "hit": [
+          5
+        ],
+        "death": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "walk_fps": 8,
+      "mirror_W_from": "E",
+      "weapon_socket_px": {
+        "S": [
+          128,
+          129
+        ],
+        "E": [
+          146,
+          125
+        ],
+        "N": [
+          173,
+          128
+        ]
+      },
+      "weapon_socket_frames_px": {
+        "N": {
+          "idle": [
+            173,
+            128
+          ],
+          "walk": [
+            [
+              175,
+              126
+            ],
+            [
+              177,
+              127
+            ],
+            [
+              174,
+              127
+            ],
+            [
+              175,
+              126
+            ]
+          ],
+          "hit": [
+            181,
+            120
+          ]
+        }
+      },
+      "frame_count": 22,
+      "layout": "6x4_S_E_N_death4",
+      "animations": {
+        "idle": [
+          0
+        ],
+        "walk": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "hit": [
+          5
+        ],
+        "death_shared": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "loop": false,
+      "frames": [
+        {
+          "index": 0,
+          "cell_xy": [
+            0,
+            0
+          ],
+          "bbox_px": [
+            94,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "e72e44c742d192a56f265d6e0663b3b9ab034f9420948d455688e195d3c8c8c3"
+        },
+        {
+          "index": 1,
+          "cell_xy": [
+            1,
+            0
+          ],
+          "bbox_px": [
+            94,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "acf2873d62e28ec11df650238de4518c865c4d90166a38db4fd549cb6d3bee9c"
+        },
+        {
+          "index": 2,
+          "cell_xy": [
+            2,
+            0
+          ],
+          "bbox_px": [
+            96,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "ba455b57d95604f20ea069c29f42a749303a6a9391a1ede60f34f1de26cb516a"
+        },
+        {
+          "index": 3,
+          "cell_xy": [
+            3,
+            0
+          ],
+          "bbox_px": [
+            96,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "a9ce84c114ae41bf8a97e117e7f14b73e44331c831c695428a3b9a568bdcb52d"
+        },
+        {
+          "index": 4,
+          "cell_xy": [
+            4,
+            0
+          ],
+          "bbox_px": [
+            97,
+            58,
+            159,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "534fc42eeef361215876ca23435d1d11ffe0629815beba997d73cde7db05b9b7"
+        },
+        {
+          "index": 5,
+          "cell_xy": [
+            5,
+            0
+          ],
+          "bbox_px": [
+            92,
+            58,
+            165,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "3827f8b669bc1a4b7a5d976c9b948683ca875e230e811c833930cd17f6e7182c"
+        },
+        {
+          "index": 6,
+          "cell_xy": [
+            0,
+            1
+          ],
+          "bbox_px": [
+            103,
+            58,
+            153,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "b2c9cb7d21aa97390a200fe61131efcfe777bd01c051f4316ba705aef8f24a7d"
+        },
+        {
+          "index": 7,
+          "cell_xy": [
+            1,
+            1
+          ],
+          "bbox_px": [
+            92,
+            58,
+            164,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "29b9cd188a01cd86366fff94ae906e8a794b62ca1d6eea572182951d6bd64f6e"
+        },
+        {
+          "index": 8,
+          "cell_xy": [
+            2,
+            1
+          ],
+          "bbox_px": [
+            94,
+            58,
+            162,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "07edabd63f965a918469f7b992931ae5c27c973f3fe6d572ee9039e41c532a32"
+        },
+        {
+          "index": 9,
+          "cell_xy": [
+            3,
+            1
+          ],
+          "bbox_px": [
+            94,
+            58,
+            161,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "f69a112a8529d12ea2ce553c04f48126e76f77aa90d0141cf7f6d28533e766f7"
+        },
+        {
+          "index": 10,
+          "cell_xy": [
+            4,
+            1
+          ],
+          "bbox_px": [
+            88,
+            58,
+            168,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "cebaee5a9e82c40e163fa095d76d6d2d41a8f54c5e0916f49233d3235e031baa"
+        },
+        {
+          "index": 11,
+          "cell_xy": [
+            5,
+            1
+          ],
+          "bbox_px": [
+            99,
+            58,
+            157,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "c6e43f7b19828b229be66c6c9fc954582827842f80325b0775d11d7b4be89cbb"
+        },
+        {
+          "index": 12,
+          "cell_xy": [
+            0,
+            2
+          ],
+          "bbox_px": [
+            93,
+            58,
+            179,
+            209
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "5917cf81e6e49d0247a71aeae0ed153afb460655384ae13b03d9000098c47c8c"
+        },
+        {
+          "index": 13,
+          "cell_xy": [
+            1,
+            2
+          ],
+          "bbox_px": [
+            91,
+            57,
+            181,
+            209
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "a103ad9b82a13c0fb6afea316600e92b8a96f65c0f5808e44770723952a6384a"
+        },
+        {
+          "index": 14,
+          "cell_xy": [
+            2,
+            2
+          ],
+          "bbox_px": [
+            93,
+            57,
+            180,
+            208
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "3974fab953d47168365382c73186d3ab42f281f2c3f80b84c97e515623a3931d"
+        },
+        {
+          "index": 15,
+          "cell_xy": [
+            3,
+            2
+          ],
+          "bbox_px": [
+            94,
+            57,
+            181,
+            207
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "82b1d25e63e730ab69cd92879290d245c355900dc22b9a6c31fc0019e18eb89a"
+        },
+        {
+          "index": 16,
+          "cell_xy": [
+            4,
+            2
+          ],
+          "bbox_px": [
+            93,
+            55,
+            180,
+            206
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "daf684e541204ff3e0ded031b897c5c77f356180134e57ba50b7587f0108fa1c"
+        },
+        {
+          "index": 17,
+          "cell_xy": [
+            5,
+            2
+          ],
+          "bbox_px": [
+            88,
+            61,
+            183,
+            206
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "dd759c91e91fb21356f74d610139517c0128148fbe1f6a8a32ac24dce8f031dd"
+        },
+        {
+          "index": 18,
+          "cell_xy": [
+            0,
+            3
+          ],
+          "bbox_px": [
+            60,
+            57,
+            181,
+            207
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "cf09249ab268e0f829115a0284de8601b14676f2b16bc9fb593e658a0ee46897"
+        },
+        {
+          "index": 19,
+          "cell_xy": [
+            1,
+            3
+          ],
+          "bbox_px": [
+            44,
+            99,
+            152,
+            207
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "c24aaca7dd2b835906f60cfa6db9fb774017173e6a4b51e7bc41b0d06509fa8b"
+        },
+        {
+          "index": 20,
+          "cell_xy": [
+            2,
+            3
+          ],
+          "bbox_px": [
+            7,
+            124,
+            146,
+            219
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "14c0cb93769e182f90e2ecc68af32445ec1edd4c98975aa23c544bd92b1d24d6"
+        },
+        {
+          "index": 21,
+          "cell_xy": [
+            3,
+            3
+          ],
+          "bbox_px": [
+            6,
+            173,
+            134,
+            226
+          ],
+          "pivot_px": [
+            128,
+            208
+          ],
+          "rgba_sha256": "6591e7c506cc216fe9122a4436c6403cc0ce16c690502a248806f8ca05743a56"
+        }
+      ]
+    },
+    "weapon.pistol.skin_gold": {
+      "target_path": "res://assets/art/weapons/pistol_skin_gold.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        128
+      ],
+      "bbox_px": [
+        40,
+        10,
+        224,
+        118
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        128
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "43388220642c4942b3064d6e8659fcf2b88622f2edd8e7023f1404a3b9c5458d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "weapon.pistol",
+      "original_target_path": "res://assets/art/weapons/pistol.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.5072463768115942,
+        1.15,
+        0.6071428571428571
+      ],
+      "palette_guide_size_px": [
+        1774,
+        887
+      ],
+      "original_rgba_sha256": "fcf96ec5db7fa437b653bf447475b5c5f284b59bd63687d159c89083c13d142a",
+      "grip_px": [
+        66,
+        76
+      ],
+      "muzzle_px": [
+        222,
+        33
+      ]
+    },
+    "weapon.carbine.skin_gold": {
+      "target_path": "res://assets/art/weapons/carbine_skin_gold.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        128
+      ],
+      "bbox_px": [
+        8,
+        25,
+        224,
+        102
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        128
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "5bd60d5054feba8da7a29f8df0056bde2e32ee9a3e79f6861fef64b1498e3b34",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "weapon.carbine",
+      "original_target_path": "res://assets/art/weapons/carbine.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.2784810126582278,
+        0.9315068493150686,
+        0.55
+      ],
+      "palette_guide_size_px": [
+        1774,
+        887
+      ],
+      "original_rgba_sha256": "9a075f6b19c9e14a8e8bccf42ae077c1dcaa23b1f78abbb8bc918d11cb38b9c1",
+      "grip_px": [
+        62,
+        78
+      ],
+      "muzzle_px": [
+        222,
+        50
+      ]
+    },
+    "weapon.shotgun.skin_gold": {
+      "target_path": "res://assets/art/weapons/shotgun_skin_gold.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        128
+      ],
+      "bbox_px": [
+        10,
+        46,
+        226,
+        117
+      ],
+      "pivot_px": [
+        64,
+        64
+      ],
+      "world_scale": 0.5,
+      "source_size_px": [
+        256,
+        128
+      ],
+      "source_to_png_scale": 1,
+      "upscaled": false,
+      "sha256": "4c471be7c303568e864ed850a07d4200f676d0bd3dec5feafdaf2911d502abe0",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "derived_from": "weapon.shotgun",
+      "original_target_path": "res://assets/art/weapons/shotgun.png",
+      "alpha_byte_identical": true,
+      "geometry_policy": "original RGB detail and alpha retained; generated palette transfer only",
+      "palette_rgb_factor": [
+        1.5357142857142856,
+        1.0857142857142856,
+        0.55
+      ],
+      "palette_guide_size_px": [
+        1774,
+        887
+      ],
+      "original_rgba_sha256": "0889946636bfb1a7d372be4ce0c26c11ed3f4e1fb465d59975c9913fb2992214",
+      "grip_px": [
+        76,
+        91
+      ],
+      "muzzle_px": [
+        225,
+        64
+      ]
+    },
+    "icon.skin.hero_desert": {
+      "target_path": "res://assets/art/ui/skins/hero_desert.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        25,
+        16,
+        231,
+        240
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.18035426731078905,
+      "upscaled": false,
+      "sha256": "b2d7bbed806d58cbc363bc159e55707ec2c237dd610ace2364c391e8edc6596f",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.skin.hero_night": {
+      "target_path": "res://assets/art/ui/skins/hero_night.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        25,
+        16,
+        230,
+        240
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.18241042345276873,
+      "upscaled": false,
+      "sha256": "9f83666176bbc1cc40ddd63677564db7452ce828a7009b33e065d715e912e36b",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.skin.weapon_gold": {
+      "target_path": "res://assets/art/ui/skins/weapon_gold.png",
+      "priority": 4,
+      "status": "prepared",
+      "canvas_px": [
+        256,
+        256
+      ],
+      "bbox_px": [
+        16,
+        29,
+        240,
+        227
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.1929371231696813,
+      "upscaled": false,
+      "sha256": "57406cb516a47171993f5d6bed2f35d4dbcdb59268a57d3d1f3811f38574709a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
     }
   },
   "priorities": {
@@ -7758,6 +9093,11 @@
     "3": {
       "status": "prepared",
       "png_count": 32,
+      "runtime_verified": false
+    },
+    "4": {
+      "status": "prepared",
+      "png_count": 8,
       "runtime_verified": false
     }
   },
