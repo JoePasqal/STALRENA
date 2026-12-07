@@ -1,0 +1,1027 @@
+{
+  "schema_version": 1,
+  "batch": 8,
+  "status": "prepared",
+  "runtime_verified": false,
+  "base_commit": "5961572e96e810bf3b32ac4c0ca127dca07ae535",
+  "coordinate_origin": "top_left",
+  "bbox_format": "[left,top,right_exclusive,bottom_exclusive]",
+  "assets": {
+    "ui.results_panel": {
+      "target_path": "res://assets/art/ui/kit/results_panel.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        640,
+        480
+      ],
+      "bbox_px": [
+        2,
+        2,
+        638,
+        478
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1448,
+        1086
+      ],
+      "source_to_png_scale": 0.4736318407960199,
+      "upscaled": false,
+      "sha256": "acc557e7b1e0687c6fecdf52962a43c70a3aae73fbb66cb812c943b96559138b",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "nine_slice_px": [
+        56,
+        56,
+        56,
+        56
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 255,
+      "content_safe_rect_px": [
+        56,
+        56,
+        584,
+        424
+      ]
+    },
+    "ui.stat_row": {
+      "target_path": "res://assets/art/ui/kit/stat_row.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        512,
+        40
+      ],
+      "bbox_px": [
+        2,
+        2,
+        510,
+        38
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.2465753424657534,
+      "upscaled": false,
+      "sha256": "df252d23362a066b15653637074a0664e336a0c93a5ff9afe4a2f001ea6aaf81",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "nine_slice_px": [
+        14,
+        14,
+        14,
+        14
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 255
+    },
+    "ui.record_ribbon": {
+      "target_path": "res://assets/art/ui/kit/record_ribbon.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        320,
+        64
+      ],
+      "bbox_px": [
+        2,
+        2,
+        318,
+        62
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.16806722689075632,
+      "upscaled": false,
+      "sha256": "a0b582e7d0e330573e02e13e868ee262d35ae1470bec045d723841970c82fb3a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "nine_slice_px": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 255
+    },
+    "ui.ach_toast": {
+      "target_path": "res://assets/art/ui/kit/ach_toast.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        384,
+        72
+      ],
+      "bbox_px": [
+        2,
+        2,
+        382,
+        70
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        2172,
+        724
+      ],
+      "source_to_png_scale": 0.17781937295273748,
+      "upscaled": false,
+      "sha256": "42a551ba51921d1f0634295a9b5ca04ff4be577b5b71dec48840e8996a20f1fe",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "nine_slice_edge_mode": "stretch",
+      "center_alpha": 255,
+      "icon_rect_px": [
+        20,
+        14,
+        64,
+        58
+      ],
+      "text_safe_rect_px": [
+        80,
+        18,
+        358,
+        54
+      ],
+      "rect_format": "ltrb_exclusive"
+    },
+    "icon.rank.1": {
+      "target_path": "res://assets/art/ui/achievements/rank_1.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        16,
+        28,
+        112,
+        99
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.09746192893401015,
+      "upscaled": false,
+      "sha256": "8defc6e79f89d15d41ff52f40ecf8b09f6dadfe66a60b8cbcf1168bc8ff6c6df",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.rank.2": {
+      "target_path": "res://assets/art/ui/achievements/rank_2.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        16,
+        16,
+        111,
+        112
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.10584343991179714,
+      "upscaled": false,
+      "sha256": "e0c1be53e6771cb57a5ec5a146e3611be385a5594160322c1c2ae446b788bfbb",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.rank.3": {
+      "target_path": "res://assets/art/ui/achievements/rank_3.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        24,
+        16,
+        103,
+        112
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.08480565371024736,
+      "upscaled": false,
+      "sha256": "9479b8254966b676ff4fd636fd55898a470c1d2801c4b34ad8fb959dbccde63b",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.rank.4": {
+      "target_path": "res://assets/art/ui/achievements/rank_4.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        27,
+        16,
+        100,
+        112
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.08240343347639485,
+      "upscaled": false,
+      "sha256": "d97004cd5a63b0961208ffa3dc03d6c2c03c5914a1de29f8025e8fdac29fd31e",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.rank.5": {
+      "target_path": "res://assets/art/ui/achievements/rank_5.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        128,
+        128
+      ],
+      "bbox_px": [
+        28,
+        16,
+        99,
+        112
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.08421052631578947,
+      "upscaled": false,
+      "sha256": "d2e92dee03cf860fd326af3e3ef764dd915654ca63a56adc481771167129e5ab",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_10_on": {
+      "target_path": "res://assets/art/ui/achievements/wave_10_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        15,
+        88,
+        81
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06802721088435375,
+      "upscaled": false,
+      "sha256": "05f28e80e43db74e55f21bc04d6fafc8554bee3151dc77c7b2e0b5bcf4392153",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_10_off": {
+      "target_path": "res://assets/art/ui/achievements/wave_10_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        15,
+        88,
+        81
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06779661016949153,
+      "upscaled": false,
+      "sha256": "67eadd184042a02da7143d77bd3b01d65f96df457d8950a02c7578e52be52721",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_30_on": {
+      "target_path": "res://assets/art/ui/achievements/wave_30_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        13,
+        88,
+        83
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06578947368421052,
+      "upscaled": false,
+      "sha256": "69a52a662d787fab71b65321a48f7c39015a84c448cfa405ec6ccb4c99ed6342",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_30_off": {
+      "target_path": "res://assets/art/ui/achievements/wave_30_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        12,
+        88,
+        83
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06584362139917696,
+      "upscaled": false,
+      "sha256": "6340aa339235633efb8c2e07285f2b4aee560ef471464cadada9cca368336c53",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_60_on": {
+      "target_path": "res://assets/art/ui/achievements/wave_60_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        8,
+        88,
+        87
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06552006552006552,
+      "upscaled": false,
+      "sha256": "7055f20a6b5818cdfb309aa7d8dfc6dde6a9f13cc9db91108d2a6d6d419440e0",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_60_off": {
+      "target_path": "res://assets/art/ui/achievements/wave_60_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        8,
+        88,
+        87
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.0653061224489796,
+      "upscaled": false,
+      "sha256": "06a671e2f7051ef7228ef4020ddefb9c16c2af885bdd2332f4d1fddb3cc0f972",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_100_on": {
+      "target_path": "res://assets/art/ui/achievements/wave_100_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        12,
+        8,
+        83,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06415396952686447,
+      "upscaled": false,
+      "sha256": "f6f0d1da4c6095e5e5811803ec90a27d57aa06c69527895e9f8952730fcc836d",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_100_off": {
+      "target_path": "res://assets/art/ui/achievements/wave_100_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        12,
+        8,
+        84,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06477732793522267,
+      "upscaled": false,
+      "sha256": "d15a832982c41101bd7f81b8359e246f58d78f3e25132ba1eae9ebdfdf15d67c",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_130_on": {
+      "target_path": "res://assets/art/ui/achievements/wave_130_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        9,
+        88,
+        86
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06519967400162999,
+      "upscaled": false,
+      "sha256": "21b5cb8150d43390907743c5c4286416031de69396893eef8363d33aaabfe9c8",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.wave_130_off": {
+      "target_path": "res://assets/art/ui/achievements/wave_130_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        9,
+        88,
+        86
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06498781478472786,
+      "upscaled": false,
+      "sha256": "dc3b9153f8c1a42fee474e1661ef8071894cabcf2d6560f1e05bb2e8b05b12a7",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.boss_cleaver_on": {
+      "target_path": "res://assets/art/ui/achievements/boss_cleaver_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        12,
+        8,
+        84,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.066006600660066,
+      "upscaled": false,
+      "sha256": "1cafb378c48b58c4891d17805e5fcf5801889fda35955a6b759583c37163601a",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.boss_cleaver_off": {
+      "target_path": "res://assets/art/ui/achievements/boss_cleaver_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        12,
+        8,
+        84,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06578947368421052,
+      "upscaled": false,
+      "sha256": "5ae786a37eb0e09431b1cd67dac44fdba620336f57df62e6fdf9351786271e69",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.boss_boilermaster_on": {
+      "target_path": "res://assets/art/ui/achievements/boss_boilermaster_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        11,
+        8,
+        85,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06722689075630252,
+      "upscaled": false,
+      "sha256": "4795608ba2b032a3d656267ffab8ec44e279291d7bd2bfcb57924790287e2933",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.boss_boilermaster_off": {
+      "target_path": "res://assets/art/ui/achievements/boss_boilermaster_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        11,
+        8,
+        85,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06700167504187604,
+      "upscaled": false,
+      "sha256": "24de7dbe9dc9ea05d51590674b8cacce10361142c04611fe29db8edf37c666ef",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.boss_broodmother_on": {
+      "target_path": "res://assets/art/ui/achievements/boss_broodmother_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        10,
+        8,
+        86,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06451612903225806,
+      "upscaled": false,
+      "sha256": "f3f27b1babf9f17666651db227acb6850ac79a272ab8110d637463ffa46d86c7",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.boss_broodmother_off": {
+      "target_path": "res://assets/art/ui/achievements/boss_broodmother_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        10,
+        8,
+        86,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.0642570281124498,
+      "upscaled": false,
+      "sha256": "42b104db19fcd32fe62a782dfcea4f2c609045d22b639ac248a365ab60f9898b",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.no_damage_wave_on": {
+      "target_path": "res://assets/art/ui/achievements/no_damage_wave_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        8,
+        87,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06896551724137931,
+      "upscaled": false,
+      "sha256": "e2178fb44ed06790da7d67da7766404b16acbeab1b4499ab40de0563bdcd53af",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.no_damage_wave_off": {
+      "target_path": "res://assets/art/ui/achievements/no_damage_wave_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        8,
+        87,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.0686106346483705,
+      "upscaled": false,
+      "sha256": "d617a04945fb54fed1bad7350b9333586364da23fce69780099bdfe263fb1e23",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.revive_used_on": {
+      "target_path": "res://assets/art/ui/achievements/revive_used_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        14,
+        88,
+        81
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06611570247933884,
+      "upscaled": false,
+      "sha256": "b8df84aa961d9bcc67976d3743a93b80c8d5b2a815ec850475d4c760fc88a731",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.revive_used_off": {
+      "target_path": "res://assets/art/ui/achievements/revive_used_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        8,
+        14,
+        88,
+        81
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.066006600660066,
+      "upscaled": false,
+      "sha256": "ae35f84266a16bf5d61163ebe6f4a8307f47ddea79d0a0c369a9cfabbc19e801",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.medkit_master_on": {
+      "target_path": "res://assets/art/ui/achievements/medkit_master_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        9,
+        8,
+        86,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.0709849157054126,
+      "upscaled": false,
+      "sha256": "bbf063444665dfdbd458436258f1af48557152dc15f2c2507c07181e01a8f466",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.medkit_master_off": {
+      "target_path": "res://assets/art/ui/achievements/medkit_master_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        9,
+        8,
+        86,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.0706713780918728,
+      "upscaled": false,
+      "sha256": "c9f5a3fe8829b35036fbb815897d882d606779d73811eedb85a7be36f059e0db",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.crit_streak_on": {
+      "target_path": "res://assets/art/ui/achievements/crit_streak_on.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        9,
+        8,
+        87,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06711409395973154,
+      "upscaled": false,
+      "sha256": "74565c2b04be806e619f64674c832ede26dbc94f5f2f483ce1ac3f1f3d4db5b8",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    },
+    "icon.achievement.crit_streak_off": {
+      "target_path": "res://assets/art/ui/achievements/crit_streak_off.png",
+      "priority": 1,
+      "status": "prepared",
+      "canvas_px": [
+        96,
+        96
+      ],
+      "bbox_px": [
+        9,
+        8,
+        86,
+        88
+      ],
+      "pivot_px": null,
+      "world_scale": 1,
+      "source_size_px": [
+        1254,
+        1254
+      ],
+      "source_to_png_scale": 0.06672226855713094,
+      "upscaled": false,
+      "sha256": "fa3050ba001d192a03331739549ea5148a4cf4a9f72dd6806764c6b7e8636d71",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "runtime_verified": false
+    }
+  },
+  "priorities": {
+    "1": {
+      "status": "prepared",
+      "png_count": 33,
+      "runtime_verified": false
+    }
+  },
+  "disputed": []
+}

@@ -1,0 +1,12 @@
+{
+  "batch": 8,
+  "status": "passed",
+  "png_count": 33,
+  "frame_count": 0,
+  "variants_exact_alpha_and_bbox": 0,
+  "old_manifest_entries_preserved": true,
+  "existing_files_unchanged_except_manifest": true,
+  "no_upscaling": true,
+  "rgba_and_hashes": true,
+  "runtime_verified": false
+}

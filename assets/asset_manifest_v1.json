@@ -3,7 +3,7 @@
   "art_contract": "ART_CONTRACT.md",
   "status_note": "No PNG files are supplied in this archive. All entries are planned, runtime must provide placeholders.",
   "coordinate_origin": "top_left",
-  "asset_count": 293,
+  "asset_count": 326,
   "assets": [
     {
       "id": "hero.body",
@@ -5336,6 +5336,492 @@
       "has_alpha": true,
       "world_scale": 1,
       "runtime_verified": false
+    },
+    {
+      "id": "ui.results_panel",
+      "target_path": "res://assets/art/ui/kit/results_panel.png",
+      "kind": "ui",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        640,
+        480
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "nine_slice_px": [
+        56,
+        56,
+        56,
+        56
+      ]
+    },
+    {
+      "id": "ui.stat_row",
+      "target_path": "res://assets/art/ui/kit/stat_row.png",
+      "kind": "ui",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        512,
+        40
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "nine_slice_px": [
+        14,
+        14,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "ui.record_ribbon",
+      "target_path": "res://assets/art/ui/kit/record_ribbon.png",
+      "kind": "ui",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        320,
+        64
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "nine_slice_px": [
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    {
+      "id": "ui.ach_toast",
+      "target_path": "res://assets/art/ui/kit/ach_toast.png",
+      "kind": "ui",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        384,
+        72
+      ],
+      "has_alpha": true,
+      "world_scale": 1,
+      "nine_slice_px": [
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "icon.rank.1",
+      "target_path": "res://assets/art/ui/achievements/rank_1.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.rank.2",
+      "target_path": "res://assets/art/ui/achievements/rank_2.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.rank.3",
+      "target_path": "res://assets/art/ui/achievements/rank_3.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.rank.4",
+      "target_path": "res://assets/art/ui/achievements/rank_4.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.rank.5",
+      "target_path": "res://assets/art/ui/achievements/rank_5.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        128,
+        128
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_10_on",
+      "target_path": "res://assets/art/ui/achievements/wave_10_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_10_off",
+      "target_path": "res://assets/art/ui/achievements/wave_10_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_30_on",
+      "target_path": "res://assets/art/ui/achievements/wave_30_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_30_off",
+      "target_path": "res://assets/art/ui/achievements/wave_30_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_60_on",
+      "target_path": "res://assets/art/ui/achievements/wave_60_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_60_off",
+      "target_path": "res://assets/art/ui/achievements/wave_60_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_100_on",
+      "target_path": "res://assets/art/ui/achievements/wave_100_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_100_off",
+      "target_path": "res://assets/art/ui/achievements/wave_100_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_130_on",
+      "target_path": "res://assets/art/ui/achievements/wave_130_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.wave_130_off",
+      "target_path": "res://assets/art/ui/achievements/wave_130_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.boss_cleaver_on",
+      "target_path": "res://assets/art/ui/achievements/boss_cleaver_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.boss_cleaver_off",
+      "target_path": "res://assets/art/ui/achievements/boss_cleaver_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.boss_boilermaster_on",
+      "target_path": "res://assets/art/ui/achievements/boss_boilermaster_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.boss_boilermaster_off",
+      "target_path": "res://assets/art/ui/achievements/boss_boilermaster_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.boss_broodmother_on",
+      "target_path": "res://assets/art/ui/achievements/boss_broodmother_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.boss_broodmother_off",
+      "target_path": "res://assets/art/ui/achievements/boss_broodmother_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.no_damage_wave_on",
+      "target_path": "res://assets/art/ui/achievements/no_damage_wave_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.no_damage_wave_off",
+      "target_path": "res://assets/art/ui/achievements/no_damage_wave_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.revive_used_on",
+      "target_path": "res://assets/art/ui/achievements/revive_used_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.revive_used_off",
+      "target_path": "res://assets/art/ui/achievements/revive_used_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.medkit_master_on",
+      "target_path": "res://assets/art/ui/achievements/medkit_master_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.medkit_master_off",
+      "target_path": "res://assets/art/ui/achievements/medkit_master_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.crit_streak_on",
+      "target_path": "res://assets/art/ui/achievements/crit_streak_on.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
+    },
+    {
+      "id": "icon.achievement.crit_streak_off",
+      "target_path": "res://assets/art/ui/achievements/crit_streak_off.png",
+      "kind": "icon",
+      "status": "prepared",
+      "runtime_verified": false,
+      "required_for_code_to_run": false,
+      "canvas_px": [
+        96,
+        96
+      ],
+      "has_alpha": true,
+      "world_scale": 1
     }
   ]
 }

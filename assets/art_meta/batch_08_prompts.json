@@ -1,0 +1,233 @@
+{
+  "ui.results_panel": {
+    "id": "ui.results_panel",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-a1786b3a-181d-4477-a144-6988e89bc213.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.results_panel. Large empty results screen panel, dark olive-gray painted metal field, restrained worn copper rim with small corner rivets. Quiet empty center for code-rendered statistics; no built in rows, icons, separators or text. Source canvas with aspect ratio 640:480, at least 640x480 native resolution. Border corners must support nine-slice margins 56px in final export. Straight quiet long edges, no complex decoration along stretchable areas. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "ui.stat_row": {
+    "id": "ui.stat_row",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-590c9551-c0b1-4636-aba6-0261d0ea1693.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.stat_row. One extremely wide low-profile statistic row inset, subtle copper edge and dark olive empty center. No icon, no text, no internal columns. Source canvas with aspect ratio 512:40, at least 512x40 native resolution. Border corners must support nine-slice margins 14px in final export. Straight quiet long edges, no complex decoration along stretchable areas. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "ui.record_ribbon": {
+    "id": "ui.record_ribbon",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-f86109be-2d2b-4539-9f4c-24c4c6e6d859.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.record_ribbon. One wide warm gold and aged copper reward ribbon with understated folded metallic ends. Empty dark amber center for runtime record label, no writing. Source canvas with aspect ratio 320:64, at least 320x64 native resolution. Border corners must support nine-slice margins 24px in final export. Straight quiet long edges, no complex decoration along stretchable areas. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "ui.ach_toast": {
+    "id": "ui.ach_toast",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-8413d923-637e-4b51-b5de-14dc439790c8.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset ui.ach_toast. One wide slim achievement notification panel, worn copper rim, dark olive field. Empty left square area reserved for a separately drawn icon and empty right field for runtime text. Do NOT draw the icon or divider or writing. Source canvas with aspect ratio 384:72, at least 384x72 native resolution. Border corners must support nine-slice margins 20px in final export. Straight quiet long edges, no complex decoration along stretchable areas. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.rank.1": {
+    "id": "icon.rank.1",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-d96a4c76-1dee-48bd-a15b-6ae7ff719c10.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.rank.1. One compact military progression insignia, tier 1. Exactly 1 simple short stacked brass chevrons, plain oxidized copper. No numerals or letters. Bold silhouette readable at 128px, isolated ornamental badge without a rectangular card frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.rank.2": {
+    "id": "icon.rank.2",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-83a99e15-df6f-4382-aa1d-a5ce11afe3a3.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.rank.2. One compact military progression insignia, tier 2. Exactly 2 simple short stacked brass chevrons, plain oxidized copper. No numerals or letters. Bold silhouette readable at 128px, isolated ornamental badge without a rectangular card frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.rank.3": {
+    "id": "icon.rank.3",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-9c3e083b-6f64-481b-ae3f-58ba2fee1c1f.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.rank.3. One compact military progression insignia, tier 3. Exactly 3 simple short stacked brass chevrons, polished warm brass with a small top star. No numerals or letters. Bold silhouette readable at 128px, isolated ornamental badge without a rectangular card frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.rank.4": {
+    "id": "icon.rank.4",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-cf478106-08f9-4840-9f4b-d21c600f130c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.rank.4. One compact military progression insignia, tier 4. Exactly 4 simple short stacked brass chevrons, polished warm brass with a small top star. No numerals or letters. Bold silhouette readable at 128px, isolated ornamental badge without a rectangular card frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.rank.5": {
+    "id": "icon.rank.5",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-0ff86239-7450-4866-b319-4851d59a85de.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.rank.5. One compact military progression insignia, tier 5. Exactly 5 simple short stacked brass chevrons, polished warm brass with a small top star. No numerals or letters. Bold silhouette readable at 128px, isolated ornamental badge without a rectangular card frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_10_on": {
+    "id": "icon.achievement.wave_10_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-1b2d451e-8726-42c9-ac12-cb2d161fe33c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_10_on. One achievement emblem: one simple defensive barricade with a small amber beacon. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_10_off": {
+    "id": "icon.achievement.wave_10_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-05482e37-3f8d-40f7-9729-1cf3fb7dfcdd.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_10_off. One achievement emblem: one simple defensive barricade with a small amber beacon. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_30_on": {
+    "id": "icon.achievement.wave_30_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-36cc8b21-fa1e-44e3-89fe-04bf851365af.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_30_on. One achievement emblem: two crossed defensive barricades and a pair of amber beacons. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_30_off": {
+    "id": "icon.achievement.wave_30_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-1808c445-f86a-446f-b9f5-55a42727bd1c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_30_off. One achievement emblem: two crossed defensive barricades and a pair of amber beacons. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_60_on": {
+    "id": "icon.achievement.wave_60_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-3dcee7d8-0071-4997-801b-1cf1e6569747.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_60_on. One achievement emblem: three fortified defensive barricades and a bright amber beacon. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_60_off": {
+    "id": "icon.achievement.wave_60_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-6922ebea-aed0-43d8-a928-042adf58e473.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_60_off. One achievement emblem: three fortified defensive barricades and a bright amber beacon. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_100_on": {
+    "id": "icon.achievement.wave_100_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-8681f3df-a97d-4151-b521-ad38f50c8d1c.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_100_on. One achievement emblem: a robust fortified gate behind a gold shield with laurel sprigs. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_100_off": {
+    "id": "icon.achievement.wave_100_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-65491204-8de9-406a-929f-ffe2490de22a.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_100_off. One achievement emblem: a robust fortified gate behind a gold shield with laurel sprigs. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_130_on": {
+    "id": "icon.achievement.wave_130_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-475f2ff1-600a-4982-8c87-f335e22ae2dc.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_130_on. One achievement emblem: a fortified gate and radiant gold shield with a large star and full laurel wreath. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.wave_130_off": {
+    "id": "icon.achievement.wave_130_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-004dffcd-8a66-4501-aa30-8a6a65066c6a.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.wave_130_off. One achievement emblem: a fortified gate and radiant gold shield with a large star and full laurel wreath. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.boss_cleaver_on": {
+    "id": "icon.achievement.boss_cleaver_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-30d98308-7d61-4494-9650-565cb0fee2f3.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.boss_cleaver_on. One achievement emblem: armored mutant BOAR head with tusks and pale bony head crest, trophy emblem, not a humanoid butcher. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.boss_cleaver_off": {
+    "id": "icon.achievement.boss_cleaver_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-d7b11956-4c0f-42da-af98-e633fe2c7a7e.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.boss_cleaver_off. One achievement emblem: armored mutant BOAR head with tusks and pale bony head crest, trophy emblem, not a humanoid butcher. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.boss_boilermaster_on": {
+    "id": "icon.achievement.boss_boilermaster_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-31b6edac-7dad-4ef9-a4ee-ca3408d641a1.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.boss_boilermaster_on. One achievement emblem: bald gray scarred hulking mutant head with small rust boiler tank and pressure pipes, trophy emblem. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.boss_boilermaster_off": {
+    "id": "icon.achievement.boss_boilermaster_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-7cbc21e6-08b6-4a50-b471-507a982231cf.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.boss_boilermaster_off. One achievement emblem: bald gray scarred hulking mutant head with small rust boiler tank and pressure pipes, trophy emblem. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.boss_broodmother_on": {
+    "id": "icon.achievement.boss_broodmother_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-d60e1d34-acbd-44fb-8a78-99b79ed00aa9.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.boss_broodmother_on. One achievement emblem: broad toad-like swamp mutant face with lobed pustular sacs, trophy emblem, not an insect or woman. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.boss_broodmother_off": {
+    "id": "icon.achievement.boss_broodmother_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-2871eb25-aa37-4741-83c5-955a12fc880f.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.boss_broodmother_off. One achievement emblem: broad toad-like swamp mutant face with lobed pustular sacs, trophy emblem, not an insect or woman. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.no_damage_wave_on": {
+    "id": "icon.achievement.no_damage_wave_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-f863c8a5-8e66-4230-a2c2-ae83372a932e.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.no_damage_wave_on. One achievement emblem: unbroken steel shield with a small cyan glint, protection. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.no_damage_wave_off": {
+    "id": "icon.achievement.no_damage_wave_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-0dce62d6-b7f7-44a4-bfd5-e7bf08e06d1d.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.no_damage_wave_off. One achievement emblem: unbroken steel shield with a small cyan glint, protection. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.revive_used_on": {
+    "id": "icon.achievement.revive_used_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-742945ef-0b83-4609-9be1-0cd500a9208a.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.revive_used_on. One achievement emblem: golden heart with short wings and a circular return arrow, rebirth. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.revive_used_off": {
+    "id": "icon.achievement.revive_used_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-3de4ca28-8bc9-4c45-9251-7f8f29c20814.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.revive_used_off. One achievement emblem: golden heart with short wings and a circular return arrow, rebirth. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.medkit_master_on": {
+    "id": "icon.achievement.medkit_master_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-a9bcb5f2-836b-48e7-905e-cf79494b6887.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.medkit_master_on. One achievement emblem: weathered field medical pouch with a simple cyan healing cross, healing. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.medkit_master_off": {
+    "id": "icon.achievement.medkit_master_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-14ffc312-6589-4135-b050-190fb3d82d1f.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.medkit_master_off. One achievement emblem: weathered field medical pouch with a simple cyan healing cross, healing. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.crit_streak_on": {
+    "id": "icon.achievement.crit_streak_on",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-4395cc50-fffd-45bc-9c87-20ba117273af.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.crit_streak_on. One achievement emblem: three tightly grouped red-orange impact sparks over a small gold target, critical hits. Unlocked state: warm brass/copper details with amber-gold highlights; healing may use cyan and danger red. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  },
+  "icon.achievement.crit_streak_off": {
+    "id": "icon.achievement.crit_streak_off",
+    "path": "/workspace/scratch/90a1c67de1d2/generated_images/exec-c5ee1110-6ca4-40a6-983d-4f3a7966d0e9.png",
+    "prompt": "Use case: stylized-concept. Production PNG RGBA raster art for STALRENA Godot mobile game. Asset icon.achievement.crit_streak_off. One achievement emblem: three tightly grouped red-orange impact sparks over a small gold target, critical hits. Locked state: same shape and details as unlocked reference, desaturated dark graphite and dull pewter, no padlock added. Strong simple silhouette, no text or numerals, no rectangular surrounding frame. One isolated emblem on square canvas, large source at least 768x768 for downsampling, transparent outer margin at least 12%. Strong readable subject. Detailed hand-painted dimensional 2D game art, coherent warm worn copper/rust, dark olive-gray, amber accents, top-left diffuse lighting. NO text, glyphs, letters, digits, prices, watermark, UI labels, background paper or long shadows. Genuinely transparent empty background.",
+    "generator": "built-in imagegen",
+    "export": "crop/downsample/register"
+  }
+}
