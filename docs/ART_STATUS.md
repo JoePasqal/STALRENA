@@ -1,6 +1,6 @@
 # Статус графики (генерируется tools/art_report.gd)
 
-Записей в manifest: 293. Файлы найдены: 293. Остальные заменяются процедурными заглушками того же логического размера (AssetRegistry).
+Записей в manifest: 378. Файлы найдены: 378. Остальные заменяются процедурными заглушками того же логического размера (AssetRegistry).
 
 Статусы интеграции: planned → source_received → prepared → integrated → verified. Здесь реально используются только `placeholder` и `source_received`; повышение статуса — ручная проверка размера, прозрачности, pivot и ракурсов (assets/art_status.json).
 
@@ -299,3 +299,88 @@
 | `ui.boss_card_cleaver` | ui_boss_card | `assets/art/ui/boss_cards/cleaver.png` | 768x256 | integrated |
 | `ui.boss_card_boilermaster` | ui_boss_card | `assets/art/ui/boss_cards/boilermaster.png` | 768x256 | integrated |
 | `ui.boss_card_broodmother` | ui_boss_card | `assets/art/ui/boss_cards/broodmother.png` | 768x256 | integrated |
+| `ui.results_panel` | ui | `assets/art/ui/kit/results_panel.png` | 640x480 | integrated |
+| `ui.stat_row` | ui | `assets/art/ui/kit/stat_row.png` | 512x40 | integrated |
+| `ui.record_ribbon` | ui | `assets/art/ui/kit/record_ribbon.png` | 320x64 | integrated |
+| `ui.ach_toast` | ui | `assets/art/ui/kit/ach_toast.png` | 384x72 | integrated |
+| `icon.rank.1` | icon | `assets/art/ui/achievements/rank_1.png` | 128x128 | prepared |
+| `icon.rank.2` | icon | `assets/art/ui/achievements/rank_2.png` | 128x128 | prepared |
+| `icon.rank.3` | icon | `assets/art/ui/achievements/rank_3.png` | 128x128 | integrated |
+| `icon.rank.4` | icon | `assets/art/ui/achievements/rank_4.png` | 128x128 | prepared |
+| `icon.rank.5` | icon | `assets/art/ui/achievements/rank_5.png` | 128x128 | prepared |
+| `icon.achievement.wave_10_on` | icon | `assets/art/ui/achievements/wave_10_on.png` | 96x96 | integrated |
+| `icon.achievement.wave_10_off` | icon | `assets/art/ui/achievements/wave_10_off.png` | 96x96 | integrated |
+| `icon.achievement.wave_30_on` | icon | `assets/art/ui/achievements/wave_30_on.png` | 96x96 | integrated |
+| `icon.achievement.wave_30_off` | icon | `assets/art/ui/achievements/wave_30_off.png` | 96x96 | integrated |
+| `icon.achievement.wave_60_on` | icon | `assets/art/ui/achievements/wave_60_on.png` | 96x96 | integrated |
+| `icon.achievement.wave_60_off` | icon | `assets/art/ui/achievements/wave_60_off.png` | 96x96 | integrated |
+| `icon.achievement.wave_100_on` | icon | `assets/art/ui/achievements/wave_100_on.png` | 96x96 | integrated |
+| `icon.achievement.wave_100_off` | icon | `assets/art/ui/achievements/wave_100_off.png` | 96x96 | integrated |
+| `icon.achievement.wave_130_on` | icon | `assets/art/ui/achievements/wave_130_on.png` | 96x96 | integrated |
+| `icon.achievement.wave_130_off` | icon | `assets/art/ui/achievements/wave_130_off.png` | 96x96 | integrated |
+| `icon.achievement.boss_cleaver_on` | icon | `assets/art/ui/achievements/boss_cleaver_on.png` | 96x96 | integrated |
+| `icon.achievement.boss_cleaver_off` | icon | `assets/art/ui/achievements/boss_cleaver_off.png` | 96x96 | integrated |
+| `icon.achievement.boss_boilermaster_on` | icon | `assets/art/ui/achievements/boss_boilermaster_on.png` | 96x96 | integrated |
+| `icon.achievement.boss_boilermaster_off` | icon | `assets/art/ui/achievements/boss_boilermaster_off.png` | 96x96 | integrated |
+| `icon.achievement.boss_broodmother_on` | icon | `assets/art/ui/achievements/boss_broodmother_on.png` | 96x96 | integrated |
+| `icon.achievement.boss_broodmother_off` | icon | `assets/art/ui/achievements/boss_broodmother_off.png` | 96x96 | integrated |
+| `icon.achievement.no_damage_wave_on` | icon | `assets/art/ui/achievements/no_damage_wave_on.png` | 96x96 | integrated |
+| `icon.achievement.no_damage_wave_off` | icon | `assets/art/ui/achievements/no_damage_wave_off.png` | 96x96 | integrated |
+| `icon.achievement.revive_used_on` | icon | `assets/art/ui/achievements/revive_used_on.png` | 96x96 | integrated |
+| `icon.achievement.revive_used_off` | icon | `assets/art/ui/achievements/revive_used_off.png` | 96x96 | integrated |
+| `icon.achievement.medkit_master_on` | icon | `assets/art/ui/achievements/medkit_master_on.png` | 96x96 | integrated |
+| `icon.achievement.medkit_master_off` | icon | `assets/art/ui/achievements/medkit_master_off.png` | 96x96 | integrated |
+| `icon.achievement.crit_streak_on` | icon | `assets/art/ui/achievements/crit_streak_on.png` | 96x96 | integrated |
+| `icon.achievement.crit_streak_off` | icon | `assets/art/ui/achievements/crit_streak_off.png` | 96x96 | integrated |
+| `fx.ui_sparkle` | fx_atlas | `assets/art/fx/ui/ui_sparkle.png` | 1024x128 | integrated |
+| `fx.ui_glow_recommend` | fx_atlas | `assets/art/fx/ui/ui_glow_recommend.png` | 1536x64 | prepared |
+| `fx.ui_coin_fly` | fx_atlas | `assets/art/fx/ui/ui_coin_fly.png` | 384x64 | integrated |
+| `fx.ui_press_ring` | fx_atlas | `assets/art/fx/ui/ui_press_ring.png` | 768x128 | integrated |
+| `enemy.drifter.walk_b` | actor_atlas | `assets/art/enemies/drifter_walk_b.png` | 1024x768 | integrated |
+| `enemy.drifter.attack_b` | actor_atlas | `assets/art/enemies/drifter_attack_b.png` | 768x768 | integrated |
+| `enemy.drifter.death_b` | actor_atlas | `assets/art/enemies/drifter_death_b.png` | 1024x256 | integrated |
+| `corpse.drifter_b` | sprite | `assets/art/corpses/drifter_b.png` | 256x256 | integrated |
+| `enemy.runner.walk_b` | actor_atlas | `assets/art/enemies/runner_walk_b.png` | 1024x768 | integrated |
+| `enemy.runner.attack_b` | actor_atlas | `assets/art/enemies/runner_attack_b.png` | 768x768 | integrated |
+| `enemy.runner.death_b` | actor_atlas | `assets/art/enemies/runner_death_b.png` | 1024x256 | integrated |
+| `corpse.runner_b` | sprite | `assets/art/corpses/runner_b.png` | 256x256 | integrated |
+| `enemy.brute.walk_b` | actor_atlas | `assets/art/enemies/brute_walk_b.png` | 1024x768 | integrated |
+| `enemy.brute.attack_b` | actor_atlas | `assets/art/enemies/brute_attack_b.png` | 768x768 | integrated |
+| `enemy.brute.death_b` | actor_atlas | `assets/art/enemies/brute_death_b.png` | 1024x256 | integrated |
+| `corpse.brute_b` | sprite | `assets/art/corpses/brute_b.png` | 256x256 | integrated |
+| `enemy.gunner.walk_b` | actor_atlas | `assets/art/enemies/gunner_walk_b.png` | 1024x768 | integrated |
+| `enemy.gunner.attack_b` | actor_atlas | `assets/art/enemies/gunner_attack_b.png` | 768x768 | integrated |
+| `enemy.gunner.death_b` | actor_atlas | `assets/art/enemies/gunner_death_b.png` | 1024x256 | integrated |
+| `corpse.gunner_b` | sprite | `assets/art/corpses/gunner_b.png` | 256x256 | integrated |
+| `enemy.charger.walk_b` | actor_atlas | `assets/art/enemies/charger_walk_b.png` | 1024x768 | integrated |
+| `enemy.charger.attack_b` | actor_atlas | `assets/art/enemies/charger_attack_b.png` | 768x768 | integrated |
+| `enemy.charger.death_b` | actor_atlas | `assets/art/enemies/charger_death_b.png` | 1024x256 | integrated |
+| `corpse.charger_b` | sprite | `assets/art/corpses/charger_b.png` | 256x256 | integrated |
+| `enemy.spitter.walk_b` | actor_atlas | `assets/art/enemies/spitter_walk_b.png` | 1024x768 | integrated |
+| `enemy.spitter.attack_b` | actor_atlas | `assets/art/enemies/spitter_attack_b.png` | 768x768 | integrated |
+| `enemy.spitter.death_b` | actor_atlas | `assets/art/enemies/spitter_death_b.png` | 1024x256 | integrated |
+| `corpse.spitter_b` | sprite | `assets/art/corpses/spitter_b.png` | 256x256 | integrated |
+| `enemy.flanker.walk_b` | actor_atlas | `assets/art/enemies/flanker_walk_b.png` | 1024x768 | integrated |
+| `enemy.flanker.attack_b` | actor_atlas | `assets/art/enemies/flanker_attack_b.png` | 768x768 | integrated |
+| `enemy.flanker.death_b` | actor_atlas | `assets/art/enemies/flanker_death_b.png` | 1024x256 | integrated |
+| `corpse.flanker_b` | sprite | `assets/art/corpses/flanker_b.png` | 256x256 | integrated |
+| `enemy.carrier.walk_b` | actor_atlas | `assets/art/enemies/carrier_walk_b.png` | 1024x768 | integrated |
+| `enemy.carrier.attack_b` | actor_atlas | `assets/art/enemies/carrier_attack_b.png` | 768x768 | integrated |
+| `enemy.carrier.death_b` | actor_atlas | `assets/art/enemies/carrier_death_b.png` | 1024x256 | integrated |
+| `corpse.carrier_b` | sprite | `assets/art/corpses/carrier_b.png` | 256x256 | integrated |
+| `hero.body.skin_desert` | actor_atlas | `assets/art/characters/hero/body_skin_desert.png` | 1536x1024 | integrated |
+| `hero.body.skin_night` | actor_atlas | `assets/art/characters/hero/body_skin_night.png` | 1536x1024 | integrated |
+| `weapon.pistol.skin_gold` | sprite | `assets/art/weapons/pistol_skin_gold.png` | 256x128 | integrated |
+| `weapon.carbine.skin_gold` | sprite | `assets/art/weapons/carbine_skin_gold.png` | 256x128 | integrated |
+| `weapon.shotgun.skin_gold` | sprite | `assets/art/weapons/shotgun_skin_gold.png` | 256x128 | integrated |
+| `icon.skin.hero_desert` | icon | `assets/art/ui/skins/hero_desert.png` | 256x256 | integrated |
+| `icon.skin.hero_night` | icon | `assets/art/ui/skins/hero_night.png` | 256x256 | integrated |
+| `icon.skin.weapon_gold` | icon | `assets/art/ui/skins/weapon_gold.png` | 256x256 | integrated |
+| `ui.menu_layer_sky` | menu_layer | `assets/art/ui/menu_layers/sky.png` | 1920x1080 | integrated |
+| `ui.menu_layer_far` | menu_layer | `assets/art/ui/menu_layers/far.png` | 1920x1080 | integrated |
+| `ui.menu_layer_mid` | menu_layer | `assets/art/ui/menu_layers/mid.png` | 1920x1080 | integrated |
+| `ui.menu_layer_fore` | menu_layer | `assets/art/ui/menu_layers/fore.png` | 1920x1080 | integrated |
+| `fx.menu_smoke` | fx_atlas | `assets/art/fx/ui/menu_smoke.png` | 2048x256 | integrated |
+| `ui.grade_night` | grade | `assets/art/ui/grades/night.png` | 1280x720 | integrated |
+| `ui.grade_dusk` | grade | `assets/art/ui/grades/dusk.png` | 1280x720 | integrated |
+| `ui.grade_rain` | grade | `assets/art/ui/grades/rain.png` | 1280x720 | integrated |

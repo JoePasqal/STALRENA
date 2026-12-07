@@ -54,9 +54,14 @@ for a in m["assets"]:
             for c in range(cols_m):
                 cell = im.crop((c * fw, r * fh, (c + 1) * fw, (r + 1) * fh))
                 bb = alpha_bbox(cell)
+                is_hero_atlas = "death4" in mlayout          # атлас героя 6x4: строки S/E/N + смерть (4 кадра), две пустые клетки по контракту
                 if bb is None:
-                    notes.append(f"клетка r{r}c{c}: пусто"); continue
-                if mlayout.startswith("4x1_shared"):
+                    if not is_hero_atlas:
+                        notes.append(f"клетка r{r}c{c}: пусто")
+                    continue
+                if is_hero_atlas and r == 3:
+                    pass                                         # лежащее тело: низ допускается ниже pivot
+                elif mlayout.startswith("4x1_shared"):
                     pass  # смерть: фигура ложится, низ допускается выше/ниже pivot в пределах клетки
                 elif abs(bb[3] - pivot_y) > 14:
                     notes.append(f"клетка r{r}c{c}: низ фигуры y={bb[3]} (pivot {pivot_y})")
@@ -112,6 +117,10 @@ for a in m["assets"]:
         info = f"{w}x{h}"
         hud = a["id"].startswith("icon.hud.")          # иконки HUD партии 6: 64x64, безопасное поле не менее 6 px
         want, field = ((64, 64), 6) if hud else ((256, 256), 16)
+        if a["id"].startswith("icon.rank."):           # партия 8: звания 128x128, поле >= 8 px
+            want, field = (128, 128), 8
+        elif a["id"].startswith("icon.achievement."):  # партия 8: достижения 96x96, поле >= 6 px
+            want, field = (96, 96), 6
         if a["id"] == "icon.hud.arrow_down":            # партия 7: стрелка списка 32x32 с полем >= 3 px по заказу
             want, field = (32, 32), 3
         if (w, h) != want: notes.append(f"ожидалось {want[0]}x{want[1]}, получено {w}x{h}")

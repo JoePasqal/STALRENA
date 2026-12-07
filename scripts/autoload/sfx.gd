@@ -3,7 +3,8 @@ extends Node
 ## Если есть файл res://assets/audio/<id>.ogg|.wav|.mp3 — он используется вместо синтеза.
 ## Громкость эффектов и музыки — из настроек. Отсутствие звука не ломает сцены.
 
-const RATE := 32000
+const RATE := 22050
+const GUN_RATE := 32000        # выстрелы — выше частота: больше «верха» (треск), остальные звуки хватает 22 кГц
 const MUSIC_RATE := 11025
 const POOL := 14
 
@@ -146,7 +147,7 @@ func _gun(p: Dictionary, variant: int) -> AudioStreamWAV:
 	if p.has("extra"):
 		layers.append_array(p.extra)
 	_rng.seed = 9100 + variant * 77 + int(p.crack_dur * 10000.0)
-	return _render(layers, RATE, {"drive": float(p.drive), "reverb": float(p.reverb), "room": float(p.get("room", 1.0)), "tail": float(p.reverb_tail), "peak": float(p.peak)})
+	return _render(layers, GUN_RATE, {"drive": float(p.drive), "reverb": float(p.reverb), "room": float(p.get("room", 1.0)), "tail": float(p.reverb_tail), "peak": float(p.peak)})
 
 
 const GUNS := {
@@ -334,12 +335,36 @@ func play(id: String, pitch: float = 1.0) -> void:
 	p.play()
 
 
-## Заранее собрать звуки боя (чтобы не было задержки при первом выстреле).
+## Заранее собрать звуки боя и интерфейса, но не одним рывком: очередь разбирается в _process с бюджетом ~5 мс на кадр,
+## чтобы загрузка сцены не «замирала» (особенно на телефоне). Звук, нужный раньше очереди, синтезируется при первом play().
+var _warm_queue: Array = []
+
+
 func warmup() -> void:
-	for id in ["shot_pistol", "shot_smg", "shot_carbine", "shot_shotgun", "shot_lmg", "shot_marksman", "hit", "hurt", "enemy_die", "tele", "reload", "reload_done", "medkit", "buy", "deny", "wave", "win", "lose", "click"]:
+	for id in ["shot_pistol", "shot_smg", "shot_carbine", "shot_shotgun", "shot_lmg", "shot_marksman", "hit", "hurt", "enemy_die", "tele", "reload", "reload_done", "medkit", "buy", "deny", "wave", "win", "lose", "click", "flip", "reveal", "reveal_major", "reveal_minor", "pick_buff", "pick_debuff", "case_open", "curse_open", "buff_done", "curse_done", "explosion", "levelup", "empty"]:
 		if GUNS.has(id):
 			for v in 3:
-				if not _cache.has("%s#%d" % [id, v]):
-					_cache["%s#%d" % [id, v]] = _gun(GUNS[id], v)
-		elif not _cache.has(id):
-			_cache[id] = _make(id)
+				_warm_queue.append(["%s#%d" % [id, v], id, v])
+		else:
+			_warm_queue.append([id, id, -1])
+
+
+## Дособрать очередь немедленно (тесты с замером времени анимаций, экран загрузки).
+func finish_warmup() -> void:
+	while not _warm_queue.is_empty():
+		_warm_step(1000000000)
+
+
+func _process(_delta: float) -> void:
+	_warm_step(5000)
+
+
+func _warm_step(budget_us: int) -> void:
+	if _warm_queue.is_empty():
+		return
+	var t0 := Time.get_ticks_usec()
+	while not _warm_queue.is_empty() and Time.get_ticks_usec() - t0 < budget_us:
+		var it: Array = _warm_queue.pop_front()
+		if _cache.has(it[0]):
+			continue
+		_cache[it[0]] = _gun(GUNS[it[1]], int(it[2])) if int(it[2]) >= 0 else _make(str(it[1]))

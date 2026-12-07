@@ -34,6 +34,10 @@ func _ready() -> void:
 	if mode in ["death", "all"]: await death_frames()
 	if mode == "locations": await locations_shots()
 	if mode == "pipes": await pipes_shots()
+	if mode == "b8": await b8_shots()
+	if mode == "b8b": await b8b_shots()
+	if mode == "b8c": await b8c_shots()
+	if mode == "b8d": await b8d_shots()
 	if mode == "boss7": await boss7_shots()
 	if mode == "fx7": await fx7_shots()
 	if mode == "widgets": await widgets_shot()
@@ -808,3 +812,162 @@ func fx7_shots() -> void:
 		await _f(2)
 		var img := get_viewport().get_texture().get_image()
 		img.save_png("%s/fx7_%d.png" % [out, k])
+
+
+## Партия 8: оттенки секторов, варианты B врагов, облики героя и оружия, плашка достижения, экран достижений, UI-анимации.
+func b8_shots() -> void:
+	Settings.data.hero_skin = ""
+	AchievementService.reset_cache()
+	# 1. оттенки: одна арена под тремя оттенками
+	await _begin({}, 0)
+	game.cam.zoom = Vector2(1.0, 1.0)
+	game.player.visible = true
+	game.hud.visible = true
+	game.hud.set_process(true)
+	for g in ["dusk", "night", "rain"]:
+		game.grade_tex.texture = AssetRegistry.get_texture("ui.grade_" + g)
+		game.grade_tex.visible = true
+		game.vignette.visible = true
+		await _f(4)
+		get_viewport().get_texture().get_image().save_png("%s/grade_%s.png" % [out, g])
+	game.grade_tex.visible = false
+	# 2. варианты врагов A/B рядом (для всех восьми): ходьба E, атака, смерть, труп
+	game.player.visible = false
+	game.hud.visible = false
+	game.cam.zoom = Vector2(1.6, 1.6)
+	var s: Vector2 = game.arena.start
+	var ids := ["drifter", "runner", "charger", "spitter", "gunner", "brute", "flanker", "carrier"]
+	var enemies: Array = []
+	for i in ids.size():
+		for v in 2:
+			var e: Enemy = game._spawn_enemy(ids[i], "", s + Vector2(-450 + i * 130, -60 + v * 160), false)
+			e.vsuf = "_b" if v == 1 else ""
+			e.state = Enemy.S.MOVE
+			e.sprite.visible = true
+			e.face = Vector2.DOWN
+			e.vel = Vector2(1, 0)
+			e._frame_key = ""
+			enemies.append(e)
+	for k in 3:
+		for e in enemies:
+			e._anim_t = 0.13 * k
+			e._frame_key = ""
+			e._update_visual(0.0)
+		await _f(3)
+		get_viewport().get_texture().get_image().save_png("%s/variants_walk_%d.png" % [out, k])
+	# замах (поза 1) вариантов B
+	for e in enemies:
+		e.state = Enemy.S.TELEGRAPH
+		e.telegraph_total = 1.0
+		e.t_state = 0.95
+		e.vel = Vector2.ZERO
+		e._frame_key = ""
+		e._update_visual(0.0)
+	await _f(3)
+	get_viewport().get_texture().get_image().save_png("%s/variants_attack.png" % out)
+	# смерть и труп вариантов
+	for e in enemies:
+		game.enemies.erase(e)
+		game._spawn_corpse(e)
+		e.queue_free()
+	for k in 3:
+		for i in 4:
+			game.sim_step(0.13)
+		await _f(2)
+		get_viewport().get_texture().get_image().save_png("%s/variants_death_%d.png" % [out, k])
+	for i in 80:
+		game.sim_step(0.1)
+	await _f(2)
+	get_viewport().get_texture().get_image().save_png("%s/variants_corpses.png" % out)
+
+
+## Облики: герой (обычный/пустынный/ночной) × 4 направления с оружием и золочёные пистолет/карабин/дробовик (хват и дуло).
+func b8b_shots() -> void:
+	AchievementService.reset_cache()
+	for id in ["wave_30", "wave_60", "wave_100"]:
+		AchievementService.load_data().unlocked[id] = 1
+	game.cam.zoom = Vector2(2, 2)
+	game.player.visible = true
+	var crops: Array = []
+	for skin in ["", "hero_desert", "hero_night"]:
+		Settings.data.hero_skin = skin
+		Settings.data.weapon_skin_gold = false
+		for dir in [Vector2.DOWN, Vector2.RIGHT, Vector2.UP, Vector2.LEFT]:
+			_setup_player("carbine", "field", dir)
+			game.player.debug_muzzle = false
+			await _f(3)
+			crops.append(_crop())
+	_sheet(crops, 4, "skins_hero_SENW")
+	crops = []
+	Settings.data.hero_skin = ""
+	Settings.data.weapon_skin_gold = true
+	for w in ["pistol", "carbine", "shotgun"]:
+		for dir in [Vector2.DOWN, Vector2.RIGHT, Vector2.UP, Vector2.LEFT]:
+			_setup_player(w, "", dir)
+			game.player.debug_muzzle = true
+			await _f(3)
+			crops.append(_crop())
+	_sheet(crops, 4, "skins_weapon_gold_SENW")
+	Settings.data.weapon_skin_gold = false
+	Settings.data.hero_skin = ""
+
+
+## Экран достижений и плашка достижения.
+func b8c_shots() -> void:
+	AchievementService.reset_cache()
+	for d in AchievementService.DEFS:
+		AchievementService.load_data().unlocked[d.id] = 1
+	var scr0 := AchievementsScreen.new()
+	var cl0 := CanvasLayer.new()
+	cl0.layer = 80
+	add_child(cl0)
+	cl0.add_child(scr0)
+	scr0.size = Vector2(1280, 720)
+	await _f(6)
+	get_viewport().get_texture().get_image().save_png("%s/achievements_all_on.png" % out)
+	scr0.queue_free()
+	cl0.queue_free()
+	AchievementService.reset_cache()
+	for id in ["wave_10", "wave_30", "boss_cleaver", "revive_used"]:
+		AchievementService.load_data().unlocked[id] = 1
+	var scr := AchievementsScreen.new()
+	var cl := CanvasLayer.new()
+	cl.layer = 80
+	add_child(cl)
+	cl.add_child(scr)
+	scr.size = Vector2(1280, 720)
+	await _f(6)
+	get_viewport().get_texture().get_image().save_png("%s/achievements_screen.png" % out)
+	scr.queue_free()
+	cl.queue_free()
+	AchievementService.pending_toasts.append("wave_30")
+	var tl := CanvasLayer.new()
+	tl.layer = 80
+	add_child(tl)
+	tl.add_child(AchievementToast.new())
+	await get_tree().create_timer(0.9).timeout
+	get_viewport().get_texture().get_image().save_png("%s/achievement_toast.png" % out)
+
+
+## Анимации магазина: полёт монет, искра покупки, кольцо «Начать волну», мерцание бейджа «Рекомендуем» (кадры серии).
+func b8d_shots() -> void:
+	var run: RunState = Session.run
+	run.coins = 300
+	run.waves_completed = 3
+	run.phase = "shop"
+	run.last_reward = {"wave": 3, "total": 40}
+	ShopService.generate_offers(run, false)
+	game.hud.visible = false
+	game._enter_shop()
+	await _f(6)
+	var ui = game.shop_ui
+	var vs := get_viewport().get_visible_rect().size
+	var fxl: UiFxLayer = ui._fx_ui
+	var n := 0
+	var go: Button = null
+	for k in 12:
+		if k == 4:
+			fxl.sparkle(Vector2(150, 290))
+			fxl.press_ring(Vector2(1060, 560), 1.4)
+		await get_tree().create_timer(0.09).timeout
+		get_viewport().get_texture().get_image().save_png("%s/shopfx_%02d.png" % [out, k])

@@ -297,5 +297,90 @@
 | `ui.boss_card_cleaver` | ui_boss_card | 768x256 | RGBA | ок |
 | `ui.boss_card_boilermaster` | ui_boss_card | 768x256 | RGBA | ок |
 | `ui.boss_card_broodmother` | ui_boss_card | 768x256 | RGBA | ок |
+| `ui.results_panel` | ui | 640x480 | RGBA | ок |
+| `ui.stat_row` | ui | 512x40 | RGBA | ок |
+| `ui.record_ribbon` | ui | 320x64 | RGBA | ок |
+| `ui.ach_toast` | ui | 384x72 | RGBA | ок |
+| `icon.rank.1` | icon | 128x128 | RGBA | ок |
+| `icon.rank.2` | icon | 128x128 | RGBA | ок |
+| `icon.rank.3` | icon | 128x128 | RGBA | ок |
+| `icon.rank.4` | icon | 128x128 | RGBA | ок |
+| `icon.rank.5` | icon | 128x128 | RGBA | ок |
+| `icon.achievement.wave_10_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.wave_10_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.wave_30_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.wave_30_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.wave_60_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.wave_60_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.wave_100_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.wave_100_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.wave_130_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.wave_130_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.boss_cleaver_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.boss_cleaver_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.boss_boilermaster_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.boss_boilermaster_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.boss_broodmother_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.boss_broodmother_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.no_damage_wave_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.no_damage_wave_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.revive_used_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.revive_used_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.medkit_master_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.medkit_master_off` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.crit_streak_on` | icon | 96x96 | RGBA | ок |
+| `icon.achievement.crit_streak_off` | icon | 96x96 | RGBA | ок |
+| `fx.ui_sparkle` | fx_atlas | 1024x128 | RGBA | ок |
+| `fx.ui_glow_recommend` | fx_atlas | 1536x64 | RGBA | ок |
+| `fx.ui_coin_fly` | fx_atlas | 384x64 | RGBA | ок |
+| `fx.ui_press_ring` | fx_atlas | 768x128 | RGBA | ок |
+| `enemy.drifter.walk_b` | actor_atlas | 4x3_S_E_N 1024x768 | RGBA | ок |
+| `enemy.drifter.attack_b` | actor_atlas | 3x3_S_E_N 768x768 | RGBA | ок |
+| `enemy.drifter.death_b` | actor_atlas | 4x1_shared 1024x256 | RGBA | ок |
+| `corpse.drifter_b` | sprite | 256x256 | RGBA | ок |
+| `enemy.runner.walk_b` | actor_atlas | 4x3_S_E_N 1024x768 | RGBA | ок |
+| `enemy.runner.attack_b` | actor_atlas | 3x3_S_E_N 768x768 | RGBA | ок |
+| `enemy.runner.death_b` | actor_atlas | 4x1_shared 1024x256 | RGBA | ок |
+| `corpse.runner_b` | sprite | 256x256 | RGBA | ок |
+| `enemy.brute.walk_b` | actor_atlas | 4x3_S_E_N 1024x768 | RGBA | ок |
+| `enemy.brute.attack_b` | actor_atlas | 3x3_S_E_N 768x768 | RGBA | ок |
+| `enemy.brute.death_b` | actor_atlas | 4x1_shared 1024x256 | RGBA | ок |
+| `corpse.brute_b` | sprite | 256x256 | RGBA | ок |
+| `enemy.gunner.walk_b` | actor_atlas | 4x3_S_E_N 1024x768 | RGBA | ок |
+| `enemy.gunner.attack_b` | actor_atlas | 3x3_S_E_N 768x768 | RGBA | ок |
+| `enemy.gunner.death_b` | actor_atlas | 4x1_shared 1024x256 | RGBA | ок |
+| `corpse.gunner_b` | sprite | 256x256 | RGBA | ок |
+| `enemy.charger.walk_b` | actor_atlas | 4x3_S_E_N 1024x768 | RGBA | ок |
+| `enemy.charger.attack_b` | actor_atlas | 3x3_S_E_N 768x768 | RGBA | ок |
+| `enemy.charger.death_b` | actor_atlas | 4x1_shared 1024x256 | RGBA | ок |
+| `corpse.charger_b` | sprite | 256x256 | RGBA | ок |
+| `enemy.spitter.walk_b` | actor_atlas | 4x3_S_E_N 1024x768 | RGBA | ок |
+| `enemy.spitter.attack_b` | actor_atlas | 3x3_S_E_N 768x768 | RGBA | ок |
+| `enemy.spitter.death_b` | actor_atlas | 4x1_shared 1024x256 | RGBA | ок |
+| `corpse.spitter_b` | sprite | 256x256 | RGBA | ок |
+| `enemy.flanker.walk_b` | actor_atlas | 4x3_S_E_N 1024x768 | RGBA | ок |
+| `enemy.flanker.attack_b` | actor_atlas | 3x3_S_E_N 768x768 | RGBA | ок |
+| `enemy.flanker.death_b` | actor_atlas | 4x1_shared 1024x256 | RGBA | ок |
+| `corpse.flanker_b` | sprite | 256x256 | RGBA | ок |
+| `enemy.carrier.walk_b` | actor_atlas | 4x3_S_E_N 1024x768 | RGBA | ок |
+| `enemy.carrier.attack_b` | actor_atlas | 3x3_S_E_N 768x768 | RGBA | ок |
+| `enemy.carrier.death_b` | actor_atlas | 4x1_shared 1024x256 | RGBA | ок |
+| `corpse.carrier_b` | sprite | 256x256 | RGBA | ок |
+| `hero.body.skin_desert` | actor_atlas | 6x4_S_E_N_death4 1536x1024 | RGBA | ок |
+| `hero.body.skin_night` | actor_atlas | 6x4_S_E_N_death4 1536x1024 | RGBA | ок |
+| `weapon.pistol.skin_gold` | sprite | 256x128 | RGBA | ок |
+| `weapon.carbine.skin_gold` | sprite | 256x128 | RGBA | ок |
+| `weapon.shotgun.skin_gold` | sprite | 256x128 | RGBA | ок |
+| `icon.skin.hero_desert` | icon | 256x256 | RGBA | ок |
+| `icon.skin.hero_night` | icon | 256x256 | RGBA | ок |
+| `icon.skin.weapon_gold` | icon | 256x256 | RGBA | ок |
+| `ui.menu_layer_sky` | menu_layer | 1920x1080 | RGBA | ок |
+| `ui.menu_layer_far` | menu_layer | 1920x1080 | RGBA | ок |
+| `ui.menu_layer_mid` | menu_layer | 1920x1080 | RGBA | ок |
+| `ui.menu_layer_fore` | menu_layer | 1920x1080 | RGBA | ок |
+| `fx.menu_smoke` | fx_atlas | 2048x256 | RGBA | ок |
+| `ui.grade_night` | grade | 1280x720 | RGBA | ок |
+| `ui.grade_dusk` | grade | 1280x720 | RGBA | ок |
+| `ui.grade_rain` | grade | 1280x720 | RGBA | ок |
 
-Итого записей: 293; файлов найдено: 293; с замечаниями: 0.
+Итого записей: 378; файлов найдено: 378; с замечаниями: 0.

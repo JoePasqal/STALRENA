@@ -62,6 +62,7 @@ var telegraph_total := 0.5
 
 var sprite: Sprite2D
 var _frame_dir := ""
+var vsuf := ""                    # вариант окраски: "" или "_b" (только вид; геометрия и хит-области те же)
 var _frame_key := ""
 var strike_t := 0.0                # короткий показ пика замаха (поза 1) после мгновенного удара
 var _anim_t := 0.0
@@ -81,6 +82,7 @@ func setup(g, p_id: String, p_trait: String, gw: int, pos: Vector2, p_summoned: 
 	dmg = float(def.base_damage) * WaveMath.damage_mult(gw)
 	speed = float(def.base_move_speed) * WaveMath.speed_mult(gw)
 	radius = float(def.hit_radius)
+	vsuf = game.visual_variant(p_id)
 	body_h = _body_h_for("S")
 	body_w = AssetRegistry.body_width(str(def.get("visual_id", "")), "S")
 	if elite_trait != "":
@@ -142,9 +144,12 @@ func _set_dir_frame(dname: String, kind: String = "idle", idx: int = 0) -> void:
 	var vid := str(def.visual_id)
 	var fr: Dictionary = {}
 	if kind != "idle":
-		fr = AssetRegistry.anim_frame(vid + "." + kind, dname, idx)
+		var aid := vid + "." + kind + vsuf
+		if vsuf != "" and not AssetRegistry.file_exists(aid):
+			aid = vid + "." + kind
+		fr = AssetRegistry.anim_frame(aid, dname, idx)
 		if not fr.is_empty():
-			fr["pivot"] = AssetRegistry.get_pivot(vid + "." + kind)
+			fr["pivot"] = AssetRegistry.get_pivot(aid)
 	var sc := AssetRegistry.get_scale(vid)
 	if fr.is_empty():
 		fr = AssetRegistry.get_actor_frame(vid, "idle", dname, 0)

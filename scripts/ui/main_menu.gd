@@ -13,13 +13,8 @@ func _ready() -> void:
 	bg.color = UiKit.BG
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(bg)
-	if AssetRegistry.file_exists("ui.menu_bg"):
-		var bgt := TextureRect.new()
-		bgt.texture = AssetRegistry.get_texture("ui.menu_bg")
-		bgt.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
-		bgt.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
-		bgt.set_anchors_preset(Control.PRESET_FULL_RECT)
-		add_child(bgt)
+	if AssetRegistry.file_exists("ui.menu_bg") or AssetRegistry.file_exists("ui.menu_layer_sky"):
+		add_child(MenuBackdrop.new())
 		var shade := ColorRect.new()
 		shade.color = Color(0, 0, 0, 0.45)
 		shade.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -53,6 +48,12 @@ func _ready() -> void:
 	var sb := UiKit.button("Настройки", Vector2(0, 52))
 	sb.pressed.connect(_on_settings)
 	vb.add_child(sb)
+	var ab := UiKit.button("Достижения и облики", Vector2(0, 52))
+	ab.pressed.connect(func():
+		var scr := AchievementsScreen.new()
+		scr.closed.connect(func(): scr.queue_free())
+		add_child(scr))
+	vb.add_child(ab)
 	var qb := UiKit.button("Выход", Vector2(0, 52))
 	qb.pressed.connect(func(): get_tree().quit())
 	vb.add_child(qb)

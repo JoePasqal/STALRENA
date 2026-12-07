@@ -52,6 +52,7 @@ var tutorial: Tutorial
 var bonus_ui: BonusCaseScreen
 var grade: CanvasModulate
 var vignette: ColorRect
+var grade_tex: TextureRect          # полупрозрачный оттенок сектора (ui.grade_*), только вид
 const GRADES := {"sawmill": Color(1.0, 0.96, 0.88), "pumping": Color(0.88, 0.95, 1.0), "flooded": Color(0.88, 1.0, 0.9)}
 var _kill_count_wave := 0
 var _damage_at_wave_start := 0.0
@@ -128,6 +129,17 @@ func _build_ui() -> void:
 	vignette.material = vm
 	vig_layer.add_child(vignette)
 	vignette.visible = false
+	grade_tex = TextureRect.new()
+	grade_tex.set_anchors_preset(Control.PRESET_FULL_RECT)
+	grade_tex.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	grade_tex.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	grade_tex.stretch_mode = TextureRect.STRETCH_SCALE
+	grade_tex.visible = false
+	vig_layer.add_child(grade_tex)
+	var toast_layer := CanvasLayer.new()
+	toast_layer.layer = 60
+	add_child(toast_layer)
+	toast_layer.add_child(AchievementToast.new())
 	var hud_layer := CanvasLayer.new()
 	hud_layer.layer = 5
 	add_child(hud_layer)
@@ -292,6 +304,7 @@ func _build_arena(info: Dictionary) -> void:
 		walls_nodes.append(wp)
 	_place_decor(info)
 	grade.color = GRADES.get(str(info.location_id), Color(1, 1, 1))
+	_apply_sector_grade(int(info.sector))
 	fx.ambient_kind = str(info.location_id)
 	fx.motes.clear()
 	cam.limit_left = 0
@@ -310,6 +323,7 @@ func _enter_shop() -> void:
 	fx.clear()
 	player.visible = false
 	vignette.visible = false
+	grade_tex.visible = false
 	grade.color = Color(1, 1, 1)
 	run.hp = StatCalc.max_hp(run)
 	Session.save()
@@ -334,7 +348,20 @@ func _on_start_wave() -> void:
 	_launch_wave()
 
 
+## Оттенок сектора: 1-й без оттенка, дальше по хешу сида — нет, закат, ночь или туман (по одному за раз). Не влияет на свет логики.
+func _apply_sector_grade(sector: int) -> void:
+	var picks: Array = ["", "dusk", "night", "rain"]
+	var pick: String = picks[absi(hash([run.seed_value, sector, "grade"])) % 4] if sector >= 2 else ""
+	var id: String = "ui.grade_" + pick
+	if pick != "" and AssetRegistry.file_exists(id):
+		grade_tex.texture = AssetRegistry.get_texture(id)
+		grade_tex.visible = true
+	else:
+		grade_tex.visible = false
+
+
 func _launch_wave() -> void:
+	_hurt_in_wave = false
 	gw = run.next_wave()
 	plan = WaveDirector.build_plan(run.seed_value, gw)
 	_build_arena(plan.sector_info)
@@ -657,6 +684,23 @@ func _spawn_batch() -> void:
 		n += 1
 
 
+var _variant_seq := 0
+
+
+## Вариант окраски врага (вид, не геймплей). Решается отдельным детерминированным хешем, а не боевым ГСЧ, чтобы бой не менялся.
+## С 8-й волны доля вариантов B растёт с 20% до 50% к 50-й; боссы без вариантов.
+func visual_variant(id: String) -> String:
+	if gw < 8 or id.begins_with("boss"):
+		return ""
+	_variant_seq += 1
+	var chance := clampf(0.2 + 0.3 * float(gw - 8) / 42.0, 0.2, 0.5)
+	var h := absi(hash([run.seed_value, gw, _variant_seq, id])) % 1000
+	var vid := str(GameData.enemies[id].get("visual_id", ""))
+	if float(h) / 1000.0 < chance and AssetRegistry.file_exists(vid + ".walk_b"):
+		return "_b"
+	return ""
+
+
 func _spawn_enemy(id: String, trait_id: String, pos: Vector2, summoned: bool) -> Enemy:
 	var e := Enemy.new()
 	e.setup(self, id, trait_id, gw, pos, summoned)
@@ -695,7 +739,11 @@ func request_relocate(e: Enemy) -> void:
 
 
 # ---- события -------------------------------------------------------------------
+var _hurt_in_wave := false
+
+
 func on_player_hurt(amount: float, source: String) -> void:
+	_hurt_in_wave = true
 	_last_hurt_source = source
 	Sfx.play("hurt")
 	hud.on_hurt()
@@ -770,6 +818,7 @@ func _explosion_tick(_dt: float) -> void:
 
 
 func _on_boss_killed(b: Enemy) -> void:
+	AchievementService.on_boss_killed(str(b.id))
 	# после смерти босса убираем незавершённые атаки, поля, снаряды и подкрепления
 	hazards.clear()
 	projectiles.clear_all()
@@ -813,6 +862,8 @@ func _on_wave_won(boss_killed: bool = true, timed_out: bool = false) -> void:
 	var shots := int(run.stats.get("shots", 0))
 	run.medkits = clampi(player.medkit.stock, 0, int(GameData.B.medkit.max_stock))     # неиспользованные аптечки сохраняются
 	var res := Economy.complete_wave(run, boss_killed)
+	if not res.is_empty():
+		AchievementService.on_wave_completed(int(res.wave), _hurt_in_wave)
 	if res.is_empty():
 		return
 	res["timeout"] = timed_out
@@ -846,6 +897,7 @@ func _log_wave(res: Dictionary) -> void:
 ## Возрождение: тратится одно, та же волна начинается заново (монеты/экипировка/аптечки как перед волной — в бою они не менялись).
 func _use_revive() -> void:
 	run.revives -= 1
+	AchievementService.on_revive_used()
 	run.stats["revives_used"] = int(run.stats.get("revives_used", 0)) + 1
 	Session.balance_log({"revive": true, "wave": run.next_wave(), "secs": snappedf(wave_time, 0.1)})
 	Session.save()

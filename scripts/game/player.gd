@@ -25,6 +25,8 @@ var flame_tick := 0.0
 var medkit := Medkit.new()
 var contact_guard_left := 0.0
 var _pulse_t := 0.0
+var crit_streak := 0
+var _hero_id := "hero.body"     # атлас героя с учётом выбранного облика (геометрия и сокеты те же)
 var regen_on := false          # идёт пассивная регенерация модуля (значок лечения над героем)
 var invuln_left := 0.0         # неуязвимость после возрождения (любой урон)
 var since_damage := 99.0
@@ -101,7 +103,8 @@ func _build_visuals(run: RunState) -> void:
 	hands_sprite.material = _hand_mat
 	add_child(hands_sprite)
 	var wid := str(weapon_def.world_sprite_id)
-	weapon_sprite.texture = AssetRegistry.get_texture(wid)
+	weapon_sprite.texture = AssetRegistry.get_texture(AchievementService.weapon_sprite_id(wid))      # золочёный облик — те же grip/muzzle
+	_hero_id = AchievementService.hero_body_id()
 	weapon_sprite.offset = -AssetRegistry.get_weapon_points(wid).grip
 	var ws := _wscale(wid)
 	weapon_sprite.scale = Vector2(ws, ws)
@@ -141,6 +144,8 @@ func use_medkit() -> bool:
 		game.fx.flash(position, Color(0.55, 0.85, 1.0), 26.0)
 		game.fx.heal_pulse(position)
 		_pulse_t = 1.0
+		game.run.stats["medkits_used"] = int(game.run.stats.get("medkits_used", 0)) + 1
+		AchievementService.on_medkits_used(int(game.run.stats.medkits_used))
 	return ok
 
 
@@ -294,6 +299,8 @@ func _fire() -> void:
 	cooldown = 1.0 / float(wstats.fire_rate)
 	var rng: RandomNumberGenerator = game.rng_combat
 	var crit := rng.randf() < float(wstats.crit_chance)   # крит — на выстрел, применяется ко всем дробинам
+	crit_streak = crit_streak + 1 if crit else 0
+	AchievementService.on_crit_streak(crit_streak)
 	var dmg := float(wstats.damage) * (float(wstats.crit_multiplier) if crit else 1.0)
 	var origin := position
 	var mz := muzzle_point()
@@ -379,9 +386,9 @@ func _update_visuals(dt: float) -> void:
 	var placeholder := true
 	if key != _frame_key:
 		_frame_key = key
-		var fr := AssetRegistry.get_actor_frame("hero.body", anim, _facing, idx)
+		var fr := AssetRegistry.get_actor_frame(_hero_id, anim, _facing, idx)
 		placeholder = fr.placeholder
-		_apply_frame(body, fr, "hero.body")
+		_apply_frame(body, fr, _hero_id)
 		armor_sprite.visible = game.run.equipped_armor != "" and not dead      # при смерти броню скрываем
 		if armor_sprite.visible:
 			var armor_id: String = "armor." + str(game.run.equipped_armor)
@@ -395,7 +402,7 @@ func _update_visuals(dt: float) -> void:
 			_apply_frame(armor_sprite, af, armor_id)
 		hands_sprite.visible = not placeholder and not dead      # рука поверх оружия всегда (с бронёй и без)
 		if hands_sprite.visible:
-			_apply_frame(hands_sprite, fr, "hero.body")
+			_apply_frame(hands_sprite, fr, _hero_id)
 			var sk := AssetRegistry.get_weapon_socket(_facing, anim, idx)
 			_hand_mat.set_shader_parameter("center_px", fr.region.position + sk)
 	var bob := (sin(walk_t * TAU) * 1.5 if (moving and _frame_is_placeholder()) else 0.0)

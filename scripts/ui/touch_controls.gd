@@ -21,6 +21,7 @@ var _right_o := Vector2.ZERO
 var _right_p := Vector2.ZERO
 var _btn := {}           # индекс пальца -> имя кнопки
 var _last_aim := Vector2.RIGHT
+var _rings: Array = []     # кольца нажатия на круглых кнопках: {pos, t}
 
 
 func _ready() -> void:
@@ -81,6 +82,8 @@ func _touch(idx: int, pos: Vector2, pressed: bool) -> void:
 		var b := _hit_button(pos)
 		if b != "":
 			_btn[idx] = b
+			var dd := _btn_defs()
+			_rings.append({"pos": dd[b].c, "t": 0.0, "r": float(dd[b].r)})
 			match b:
 				"medkit": game.player.use_medkit()
 				"reload": game.player.start_reload()
@@ -125,9 +128,12 @@ func _drag(idx: int, pos: Vector2) -> void:
 			_last_aim = aim_vec
 
 
-func _process(_d: float) -> void:
+func _process(delta: float) -> void:
 	position = Vector2.ZERO
 	size = get_viewport_rect().size
+	for rg in _rings:
+		rg.t += delta
+	_rings = _rings.filter(func(rg): return int(float(rg.t) * AssetRegistry.fps_hint("fx.ui_press_ring", 12.0)) < 6)
 	if visible:
 		queue_redraw()
 
@@ -151,6 +157,11 @@ func _draw() -> void:
 	var defs := _btn_defs()
 	var pl: Player = game.player
 	var f := UiKit.font("bold")
+	for rg in _rings:
+		var rfr := AssetRegistry.strip_frame("fx.ui_press_ring", int(float(rg.t) * AssetRegistry.fps_hint("fx.ui_press_ring", 12.0)))
+		if not rfr.is_empty():
+			var rs: float = float(rg.r) * 2.6 / 128.0
+			draw_texture_rect_region(rfr.texture, Rect2(rg.pos - Vector2(64, 64) * rs, Vector2(128, 128) * rs), rfr.region)
 	for k in defs:
 		var c: Vector2 = defs[k].c
 		var r: float = defs[k].r

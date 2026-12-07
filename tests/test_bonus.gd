@@ -102,6 +102,7 @@ func _ready() -> void:
 	var opts_before: Array = run2.bonus_case.options.duplicate()
 	var game: Node = load("res://scenes/game.tscn").instantiate()
 	add_child(game)
+	Sfx.finish_warmup()          # синтез звуков не должен попасть в замер времени анимаций
 	await get_tree().process_frame
 	await get_tree().process_frame
 	var ui: BonusCaseScreen = game.bonus_ui

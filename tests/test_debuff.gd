@@ -104,6 +104,7 @@ func _ready() -> void:
 	game = load("res://scenes/game.tscn").instantiate()
 	game.auto_open_ui = false
 	add_child(game)
+	Sfx.finish_warmup()
 	await get_tree().process_frame
 	ShopService.begin_wave(gr)
 	game._launch_wave()

@@ -11,6 +11,8 @@ var data := {
 	"quality": "high",           # low = меньше эффектов, 30 FPS-режим допустим
 	"autoaim": false,            # по умолчанию ручной прицел: правый стик/мышь целится и стреляет
 	"settings_ver": 2,
+	"hero_skin": "",             # выбранный облик героя ("", hero_desert, hero_night)
+	"weapon_skin_gold": false,   # золочёное оружие (pistol/carbine/shotgun)
 	"touch_ui": "auto",          # auto | on | off
 	"screen_shake": false,
 	"show_fps": false,

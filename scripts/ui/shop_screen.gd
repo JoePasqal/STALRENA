@@ -17,6 +17,8 @@ var _start_box: VBoxContainer
 var _right_panel: Control
 var _top_label: Label
 var _coins_label: Label
+var _fx_ui: UiFxLayer
+var _coin_icon: Control
 var _level_label: Label
 var _toast: Label
 var _toast_t := 0.0
@@ -62,6 +64,7 @@ func _ready() -> void:
 		coin.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 		coin.custom_minimum_size = Vector2(34, 34)
 		top.add_child(coin)
+		_coin_icon = coin
 	_coins_label = UiKit.label("", 28, Color(1.0, 0.9, 0.5))
 	top.add_child(_coins_label)
 	_level_label = UiKit.label("", 20, UiKit.FRIENDLY)
@@ -123,12 +126,25 @@ func _ready() -> void:
 	_confirm_menu.cancel_button_text = "Остаться"
 	_confirm_menu.confirmed.connect(func(): menu_requested.emit())
 	add_child(_confirm_menu)
+	_fx_ui = UiFxLayer.new()
+	add_child(_fx_ui)
+
+
+var _fly_wave := -1
 
 
 func open() -> void:
 	visible = true
 	_busy = false
 	refresh()
+	# награда за волну: монеты летят к счётчику (один раз на волну)
+	var run := _run()
+	if run != null and int(run.last_reward.get("wave", 0)) == run.waves_completed and run.waves_completed != _fly_wave and run.waves_completed > 0:
+		_fly_wave = run.waves_completed
+		await get_tree().process_frame
+		if _coin_icon != null and is_instance_valid(_fx_ui):
+			var vs := get_viewport_rect().size
+			_fx_ui.fly_coins(Vector2(vs.x * 0.5, vs.y * 0.55), _coin_icon.get_global_rect().get_center(), 7)
 
 
 func close() -> void:
@@ -232,6 +248,7 @@ func _make_card(run: RunState, o: Dictionary) -> Control:
 				hb.add_child(star)
 			hb.add_child(UiKit.label("Рекомендуем", 16, Color(1.0, 0.93, 0.7)))
 			badge.add_child(hb)
+			badge.add_child(LoopStrip.new("fx.ui_glow_recommend", 0.55))
 			v.add_child(badge)
 			var rsn := UiKit.label(str(rec.reason), 14, Color(1.0, 0.85, 0.4))
 			rsn.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -350,6 +367,11 @@ func _offer_desc(run: RunState, o: Dictionary) -> String:
 	return ""
 
 
+func _spark() -> void:
+	if _fx_ui != null:
+		_fx_ui.sparkle(get_viewport().get_mouse_position())
+
+
 func _buy(uid: int) -> void:
 	if _busy:
 		return
@@ -358,6 +380,7 @@ func _buy(uid: int) -> void:
 	var res := ShopService.buy(run, uid)
 	if res.ok:
 		Sfx.play("buy")
+		_spark()
 		Session.save()
 		var o: Dictionary = run.last_purchase
 		var msg := "Куплено: %s" % GameData.item_name(str(o.type), str(o.id)) if str(o.kind) != "complete" else "Куплено"
@@ -580,6 +603,7 @@ func _build_bottom(run: RunState) -> void:
 		var r := ShopService.buy_medkit(_run())
 		if r.ok:
 			Sfx.play("buy")
+			_spark()
 			Session.save()
 			toast("Аптечка куплена. В запасе: %d (неиспользованные сохраняются)" % int(r.stock), true)
 		else:
@@ -600,6 +624,7 @@ func _build_bottom(run: RunState) -> void:
 			var r2 := ShopService.buy_revive(_run())
 			if r2.ok:
 				Sfx.play("buy")
+				_spark()
 				Session.save()
 				toast("Возрождение куплено. В запасе: %d (при гибели волна начнётся заново)" % int(r2.stock), true)
 			else:
@@ -611,6 +636,8 @@ func _build_bottom(run: RunState) -> void:
 	UiKit.primary(go)
 	go.add_theme_color_override("font_color", Color(1.0, 0.9, 0.7))
 	go.pressed.connect(func():
+		if _fx_ui != null:
+			_fx_ui.press_ring(go.get_global_rect().get_center(), 1.4)
 		go.disabled = true
 		start_requested.emit())
 	_start_box.add_child(go)
